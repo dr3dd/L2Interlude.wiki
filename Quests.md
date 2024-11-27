@@ -1,6 +1,6 @@
 |Id|Quest name|
 |-|-|
-|1|### Letters of Love|
+|1|Letters of Love|
 |2|What Women Want|
 |3|Will the Seal be Broken?|
 |4|Long live the Pa'agrio Lord!|
