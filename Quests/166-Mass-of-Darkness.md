@@ -1,0 +1,24 @@
+﻿## Info
+|166|Mass of Darkness|
+|-|-|
+|Type|3|
+|Level limit|2 - 5|
+|Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
+|Requirement|Dark Elf|
+|Start location|67|
+|Start position|25856.0;10832.0;-3724.0|
+|Start npc 🗨️|Undrias [30130]|
+> The Mass of Darkness is performed in honor of Shilen, the mother of all Dark Elves. Let's all work together to make this the best festival ever!
+## Stages
+### 1 - Items Needed for the Mass of Darkness.
+|NpcName|Position|
+|-|-|
+||0.0;0.0;0.0|
+> Abyssal Celebrant Undrias is busily preparing for the ceremony of Shilen and Gran Kain. He asks you to go to the village and obtain several items that he will need for the Mass of Darkness. He asks for the following: a ceremonial dagger from Trader Iria in the Weapons Shop, dreviant wine from Warehouse Keeper Dorankus, and Garmiel's scripture from Master Trudy of the Elder Council.
+### 2 - Return to Abyssal Celebrant Undrias
+|NpcName|Position|
+|-|-|
+|Abyssal Celebrant Undrias|25856.0;10832.0;-3724.0|
+> You've obtained the ceremonial dagger, the dreviant wine and Garmiel's scripture that are needed for the Mass. Take them to Abyssal Celebrant Undrias.
+## Additional
+> 🌐 Information taken from the game client

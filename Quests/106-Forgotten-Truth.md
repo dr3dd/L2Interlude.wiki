@@ -1,0 +1,34 @@
+﻿## Info
+|106|Forgotten Truth|
+|-|-|
+|Type|3|
+|Level limit|10 - 15|
+|Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
+|Requirement|Dark Elf|
+|Start location|67|
+|Start position|10775.0;14190.0;-4242.0|
+|Start npc 🗨️|Thifiell [30358]|
+> The infamous Orc Brigand has stolen Kaysha's Revelations! Retrieve this vital document to secure the future of all Dark Elves!
+## Stages
+### 1 - "Kaysha's Revelations"
+|NpcName|Position|
+|-|-|
+|Abyssal Celebrant Kartia|27921.0;12991.0;-3728.0|
+> Dark Elven Tetrarch Thifiell asked Abyssal Celebrant Kartia to translate an ancient manuscript. He now asks you to retrieve the translated copy of "Kaysha's Revelations". You must be very discreet.
+### 2 - In Search of the Stolen Revelations
+|NpcName|Position|
+|-|-|
+|Tumran Orc Brigand|-48785.0;76841.0;-3632.0|
+> You hear that "Kaysha's Revelations" was stolen by Tumran Orcs! Kill the Tumran Orc brigands that were last seen camping near the Altar of Rites, and recover the original copy of "Kaysha's Revelations" and a clay tablet.
+### 3 - Return to Abyssal Celebrant Kartia
+|NpcName|Position|
+|-|-|
+|Abyssal Celebrant Kartia|27921.0;12991.0;-3728.0|
+> You have recovered the ancient scroll and clay tablet. Abyssal Celebrant Kartia is waiting for you.
+### 4 - Translation of the Completed Revelations
+|NpcName|Position|
+|-|-|
+|Tetrarch Thifiell|10775.0;14190.0;-4242.0|
+> The translation of "Kaysha's Revelations" is complete. Tetrarch Thifiell is waiting for you.
+## Additional
+> 🌐 Information taken from the game client

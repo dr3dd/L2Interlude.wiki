@@ -1,0 +1,49 @@
+﻿## Info
+|621|Egg Delivery|
+|-|-|
+|Type|2|
+|Level limit|68 - 73|
+|Class limit||
+|Requirement|No Requirements|
+|Start location|180|
+|Start position|149520.0;-112704.0;-2065.0|
+|Start npc 🗨️|Jeremy [31521]|
+> Chef Jeremy is looking for someone to deliver boiled eggs to his customers.
+## Stages
+### 1 - Delivery of Eggs - Pulin
+|NpcName|Position|
+|-|-|
+|Pulin|157648.0;-115360.0;-1904.0|
+> You've decided to become Jeremy's eggman. Deliver the boiled eggs to Pulin in the northeast part of the hot springs area.
+### 2 - Delivery of Eggs - Naff
+|NpcName|Position|
+|-|-|
+|Naff|155616.0;-105696.0;-2755.0|
+> You've decided to become Jeremy's eggman. Deliver the boiled eggs to Naff in the center of the hot springs area.
+### 3 - Delivery of Eggs - Crocus
+|NpcName|Position|
+|-|-|
+|Crocus|140656.0;-105488.0;-3632.0|
+> You've decided to become Jeremy's eggman. Deliver the boiled eggs to Crocus in the west of the hot springs area.
+### 4 - Delivery of Eggs - Kuber
+|NpcName|Position|
+|-|-|
+|Kuber|141632.0;-109424.0;-3591.0|
+> You've decided to become Jeremy's eggman. Deliver the boiled eggs to Kuber in the northwest of the hot springs area.
+### 5 - Delivery of Eggs - Beolin
+|NpcName|Position|
+|-|-|
+|Beolin|147504.0;-113296.0;-2113.0|
+> You've decided to become Jeremy's eggman. Deliver the boiled eggs to Beolin in the north of the hot springs area.
+### 6 - Delivery of Eggs - To Jeremy
+|NpcName|Position|
+|-|-|
+|Chef Jeremy|149520.0;-112704.0;-2065.0|
+> You've worked hard and finished all of Jeremy's deliveries. Return to him and get your wages.
+### 7 - Delivery of Eggs – To Valentine
+|NpcName|Position|
+|-|-|
+|Valentine|149352.0;-57452.0;-2966.0|
+> Chef Jeremy says he doesn't have money and tells you to ask Valentine in the Town of Goddard for payment.
+## Additional
+> 🌐 Information taken from the game client
