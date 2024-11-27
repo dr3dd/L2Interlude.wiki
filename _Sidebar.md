@@ -1,1 +1,1 @@
-[Quests](Quests)
+## [Quest List](Quests)
