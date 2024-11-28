@@ -1,7 +1,7 @@
 ﻿## Info
 |629|Clean up the Swamp of Screams|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|66 - 80|
 |Class limit||
 |Requirement|Golden Ram Badge – Recruit or Golden Ram Badge - Soldier|

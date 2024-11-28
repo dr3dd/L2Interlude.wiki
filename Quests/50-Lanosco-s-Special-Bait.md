@@ -1,7 +1,7 @@
 ﻿## Info
 |50|Lanosco's Special Bait|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|27 - 29|
 |Class limit||
 |Requirement|No Requirements|

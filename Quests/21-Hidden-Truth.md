@@ -1,7 +1,7 @@
 ﻿## Info
 |21|Hidden Truth|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|63 +|
 |Class limit||
 |Requirement|No Requirements|

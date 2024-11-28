@@ -1,7 +1,7 @@
 ﻿## Info
 |15|Sweet Whispers|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|60 +|
 |Class limit||
 |Requirement|No Requirements|

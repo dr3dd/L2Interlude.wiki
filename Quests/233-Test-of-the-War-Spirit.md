@@ -1,7 +1,7 @@
 ﻿## Info
 |233|Test of the War Spirit|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Shaman** [50], |
 |Requirement|Orc Shaman|

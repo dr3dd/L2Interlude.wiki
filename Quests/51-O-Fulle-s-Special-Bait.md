@@ -1,7 +1,7 @@
 ﻿## Info
 |51|O'Fulle's Special Bait|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|36 - 38|
 |Class limit||
 |Requirement|No Requirements|

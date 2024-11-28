@@ -1,7 +1,7 @@
 ﻿## Info
 |89|Saga of the Mystic Muse|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Spellsinger** [27], |
 |Requirement|Spellsinger|

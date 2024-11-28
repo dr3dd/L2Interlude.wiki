@@ -1,7 +1,7 @@
 ﻿## Info
 |343|Under the Shadow of the Ivory Tower|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|40 - 47|
 |Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], **Sorcerer** [12], **Necromancer** [13], **Warlock** [14], **Spellsinger** [27], **Elemental Summoner** [28], **Spell Howler** [40], **Phantom Summoner** [41], |
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard, SOrcerer/ss, Necromancer, Warlock, Spellsinger, Elemental Summoner, Spellhowler, Phantom Summoner|

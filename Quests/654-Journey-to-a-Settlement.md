@@ -1,7 +1,7 @@
 ﻿## Info
 |654|Journey to a Settlement|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Completion of the "Last Imperial Prince" quest|

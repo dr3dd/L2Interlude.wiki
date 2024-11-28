@@ -1,7 +1,7 @@
 ﻿## Info
 |618|Into the Flame|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|60 - 80|
 |Class limit||
 |Requirement|No Requirements|

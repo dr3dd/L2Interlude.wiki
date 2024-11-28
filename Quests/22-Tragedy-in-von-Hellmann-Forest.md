@@ -1,7 +1,7 @@
 ﻿## Info
 |22|Tragedy in von Hellmann Forest|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|63 +|
 |Class limit||
 |Requirement|Completion of "Hidden Truth" quest.|

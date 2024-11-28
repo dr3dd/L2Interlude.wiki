@@ -1,7 +1,7 @@
 ﻿## Info
 |234|Fate's Whisper|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|No Requirements|

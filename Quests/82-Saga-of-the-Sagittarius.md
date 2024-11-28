@@ -1,7 +1,7 @@
 ﻿## Info
 |82|Saga of the Sagittarius|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Hawkeye** [9], |
 |Requirement|Hawkeye|

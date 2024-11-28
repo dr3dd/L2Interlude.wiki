@@ -1,7 +1,7 @@
 ﻿## Info
 |632|Necromancer's Request|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|63 - 77|
 |Class limit||
 |Requirement|No Requirements|

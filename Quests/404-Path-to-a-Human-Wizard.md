@@ -1,7 +1,7 @@
 ﻿## Info
 |404|Path to a Human Wizard|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Human Mage** [10], |
 |Requirement|Human Mystic|

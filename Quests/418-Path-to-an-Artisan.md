@@ -1,7 +1,7 @@
 ﻿## Info
 |418|Path to an Artisan|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Dwarf Fighter** [53], |
 |Requirement|Dwarven Fighter|

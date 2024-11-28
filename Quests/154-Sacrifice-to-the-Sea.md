@@ -1,7 +1,7 @@
 ﻿## Info
 |154|Sacrifice to the Sea|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|2 - 7|
 |Class limit||
 |Requirement|No Requirements|

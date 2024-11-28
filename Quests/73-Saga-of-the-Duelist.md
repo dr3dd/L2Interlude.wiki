@@ -1,7 +1,7 @@
 ﻿## Info
 |73|Saga of the Duelist|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Gladiator** [2], |
 |Requirement|Gladiator|

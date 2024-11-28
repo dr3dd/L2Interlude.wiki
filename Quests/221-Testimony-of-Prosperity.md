@@ -1,7 +1,7 @@
 ﻿## Info
 |221|Testimony of Prosperity|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|37 +|
 |Class limit|**Scavenger** [54], **Artisan** [56], |
 |Requirement|Scavenger, Artisan|

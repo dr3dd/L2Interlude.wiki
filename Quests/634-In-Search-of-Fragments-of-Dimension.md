@@ -1,7 +1,7 @@
 ﻿## Info
 |634|In Search of Fragments of Dimension|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|20 +|
 |Class limit||
 |Requirement|No Requirements|

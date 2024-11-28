@@ -1,7 +1,7 @@
 ﻿## Info
 |78|Saga of the Doomcryer|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Warcryer** [52], |
 |Requirement|Warcryer|

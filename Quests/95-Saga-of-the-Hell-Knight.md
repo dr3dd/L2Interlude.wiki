@@ -1,7 +1,7 @@
 ﻿## Info
 |95|Saga of the Hell Knight|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Dark Avenger** [6], |
 |Requirement|Dark Avenger|

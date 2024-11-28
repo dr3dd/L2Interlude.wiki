@@ -1,7 +1,7 @@
 ﻿## Info
 |642|A Powerful Primeval Creature|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|

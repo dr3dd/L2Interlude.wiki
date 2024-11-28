@@ -1,7 +1,7 @@
 ﻿## Info
 |97|Saga of the Shillien Templar|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Shillien Knight** [33], |
 |Requirement|Shillien Knight|

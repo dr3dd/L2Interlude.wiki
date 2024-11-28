@@ -1,7 +1,7 @@
 ﻿## Info
 |42|Help the Uncle! |
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|25 +|
 |Class limit||
 |Requirement|No Requirements|

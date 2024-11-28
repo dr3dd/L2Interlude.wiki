@@ -1,7 +1,7 @@
 ﻿## Info
 |45|To Talking Island|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|3 - 10|
 |Class limit||
 |Requirement|Traveler's Mark, Completion of the First Step towards the Future Quest|

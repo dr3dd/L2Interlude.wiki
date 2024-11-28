@@ -1,7 +1,7 @@
 ﻿## Info
 |220|Testimony of Glory|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|37 +|
 |Class limit|**Raider** [45], **Monk** [47], **Shaman** [50], |
 |Requirement|Orc Raider, Orc Monk, Orc Shaman|

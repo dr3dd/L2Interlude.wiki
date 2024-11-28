@@ -1,7 +1,7 @@
 ﻿## Info
 |218|Testimony of Life|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|37 +|
 |Class limit|**Elf Knight** [19], **Scout** [22], **Elf Wizard** [26], **Oracle** [29], |
 |Requirement|Elven Knight, Elven Scout, Elven Wizard, Elven Oracle|

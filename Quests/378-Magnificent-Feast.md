@@ -1,7 +1,7 @@
 ﻿## Info
 |378|Magnificent Feast|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|20 - 30|
 |Class limit||
 |Requirement|Fantasy Wine, adept of Taste, Bring out the Flavor of Ingredients Quest has been fulfilled|

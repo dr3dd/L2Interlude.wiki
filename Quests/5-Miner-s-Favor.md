@@ -1,7 +1,7 @@
 ﻿## Info
 |5|Miner's Favor|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|2 - 5|
 |Class limit||
 |Requirement|No Requirements|

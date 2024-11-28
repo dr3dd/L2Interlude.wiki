@@ -1,7 +1,7 @@
 ﻿## Info
 |235|Mimir's Elixir|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|Star of Destiny|

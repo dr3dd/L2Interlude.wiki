@@ -1,7 +1,7 @@
 ﻿## Info
 |12|Secret Meeting With Varka Silenos|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|

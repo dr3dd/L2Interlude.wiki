@@ -1,7 +1,7 @@
 ﻿## Info
 |371|Shriek of Ghosts|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|59 - 71|
 |Class limit||
 |Requirement|No Requirements|

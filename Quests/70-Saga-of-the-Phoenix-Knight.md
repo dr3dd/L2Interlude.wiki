@@ -1,7 +1,7 @@
 ﻿## Info
 |70|Saga of the Phoenix Knight|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Paladin** [5], |
 |Requirement|Paladin|

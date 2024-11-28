@@ -1,7 +1,7 @@
 ﻿## Info
 |109|In Search of the Nest|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|66 +|
 |Class limit||
 |Requirement|Golden Ram Badge – Recruit or Golden Ram Badge - Soldier|

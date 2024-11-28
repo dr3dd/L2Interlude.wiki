@@ -1,7 +1,7 @@
 ﻿## Info
 |226|Test of the Healer|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Human Knight** [4], **Elf Knight** [19], **Cleric** [15], **Oracle** [29], |
 |Requirement|Human Knight, Elven Knight, Cleric, Oracle|

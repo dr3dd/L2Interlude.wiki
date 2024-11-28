@@ -1,7 +1,7 @@
 ﻿## Info
 |510|A Clan's Reputation|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 5 and above|

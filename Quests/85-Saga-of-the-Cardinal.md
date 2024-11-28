@@ -1,7 +1,7 @@
 ﻿## Info
 |85|Saga of the Cardinal|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Bishop** [16], |
 |Requirement|Bishop|

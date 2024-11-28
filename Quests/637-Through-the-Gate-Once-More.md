@@ -1,7 +1,7 @@
 ﻿## Info
 |637|Through the Gate Once More|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|Faded Visitor's Mark|

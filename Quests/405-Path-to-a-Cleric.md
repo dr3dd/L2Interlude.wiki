@@ -1,7 +1,7 @@
 ﻿## Info
 |405|Path to a Cleric|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Human Mage** [10], |
 |Requirement|Human Mystic|

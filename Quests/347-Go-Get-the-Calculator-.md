@@ -1,7 +1,7 @@
 ﻿## Info
 |347|Go Get the Calculator.|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|12 +|
 |Class limit||
 |Requirement|No Requirements|

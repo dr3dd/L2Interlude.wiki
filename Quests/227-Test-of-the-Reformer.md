@@ -1,7 +1,7 @@
 ﻿## Info
 |227|Test of the Reformer|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Cleric** [15], **Shillien Oracle** [42], |
 |Requirement|Cleric, Shillien Oracle|

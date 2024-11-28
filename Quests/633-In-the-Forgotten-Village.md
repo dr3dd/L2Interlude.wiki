@@ -1,7 +1,7 @@
 ﻿## Info
 |633|In the Forgotten Village|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|65 - 73|
 |Class limit||
 |Requirement|No Requirements|

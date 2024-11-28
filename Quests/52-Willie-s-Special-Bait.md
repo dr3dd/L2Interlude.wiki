@@ -1,7 +1,7 @@
 ﻿## Info
 |52|Willie's Special Bait|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|48 - 50|
 |Class limit||
 |Requirement|No Requirements|

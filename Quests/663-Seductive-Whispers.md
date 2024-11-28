@@ -1,7 +1,7 @@
 ﻿## Info
 |663|Seductive Whispers|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|50 +|
 |Class limit||
 |Requirement|No requirements|

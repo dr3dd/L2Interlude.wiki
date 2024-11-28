@@ -1,7 +1,7 @@
 ﻿## Info
 |157|Recover Smuggled Goods|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|5 - 9|
 |Class limit||
 |Requirement|No Requirements|

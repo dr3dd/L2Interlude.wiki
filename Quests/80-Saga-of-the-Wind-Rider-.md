@@ -1,7 +1,7 @@
 ﻿## Info
 |80|Saga of the Wind Rider |
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Plains Walker** [23], |
 |Requirement|Plains Walker|

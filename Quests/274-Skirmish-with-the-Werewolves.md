@@ -1,7 +1,7 @@
 ﻿## Info
 |274|Skirmish with the Werewolves|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|9 - 18|
 |Class limit|**Orc Fighter** [44], **Raider** [45], **Destroyer** [46], **Monk** [47], **Tyrant** [48], **Orc Mage** [49], **Shaman** [50], **Overlord** [51], **Warcryer** [52], **Titan** [113], **Grand Khauatari** [114], **Dominator** [115], **Doomcryer** [116], |
 |Requirement|Orc|

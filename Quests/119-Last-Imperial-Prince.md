@@ -1,7 +1,7 @@
 ﻿## Info
 |119|Last Imperial Prince|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Antique Brooch|

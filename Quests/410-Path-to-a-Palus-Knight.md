@@ -1,7 +1,7 @@
 ﻿## Info
 |410|Path to a Palus Knight|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**DarkElf Fighter** [31], |
 |Requirement|Dark Fighter|

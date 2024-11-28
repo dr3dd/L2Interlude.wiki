@@ -1,7 +1,7 @@
 ﻿## Info
 |408|Path to an Elven Wizard|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Elf Mage** [25], |
 |Requirement|Elven Mystic|

@@ -1,7 +1,7 @@
 ﻿## Info
 |406|Path to an Elven Knight|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Elf Fighter** [18], |
 |Requirement|Elven Fighter|

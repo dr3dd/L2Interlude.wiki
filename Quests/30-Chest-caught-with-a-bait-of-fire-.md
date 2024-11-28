@@ -1,7 +1,7 @@
 ﻿## Info
 |30|Chest caught with a bait of fire. |
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|60 - 62|
 |Class limit||
 |Requirement|Completion of "Linnaeus' Special Bait" quest|

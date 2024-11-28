@@ -1,7 +1,7 @@
 ﻿## Info
 |76|Saga of the Grand Khavatari|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Tyrant** [48], |
 |Requirement|Tyrant|

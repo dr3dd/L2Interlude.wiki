@@ -1,7 +1,7 @@
 ﻿## Info
 |242|Possessor of a Precious Soul  - 2|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|60 - 75|
 |Class limit||
 |Requirement|This quest can only be fulfilled while a character is in a sub-class.  In addition, a character must have also completed  "Possessor of a Precious Soul – 1."|

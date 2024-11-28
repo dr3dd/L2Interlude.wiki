@@ -1,7 +1,7 @@
 ﻿## Info
 |416|Path to an Orc Shaman|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Orc Mage** [49], |
 |Requirement|Orc Mystic|

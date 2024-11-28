@@ -1,7 +1,7 @@
 ﻿## Info
 |292|Brigands Sweep|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|5 - 18|
 |Class limit|**Dwarf Fighter** [53], **Scavenger** [54], **Bounty Hunter** [55], **Artisan** [56], **Warsmith** [57], **Fortune Seeker** [117], **Maestro** [118], |
 |Requirement|Dwarf|

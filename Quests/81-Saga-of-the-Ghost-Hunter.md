@@ -1,7 +1,7 @@
 ﻿## Info
 |81|Saga of the Ghost Hunter|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Abyss Walker** [36], |
 |Requirement|Abyssal Walker|

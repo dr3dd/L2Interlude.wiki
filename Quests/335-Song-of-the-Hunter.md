@@ -1,7 +1,7 @@
 ﻿## Info
 |335|Song of the Hunter|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|35 - 59|
 |Class limit||
 |Requirement|No Requirements|

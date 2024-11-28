@@ -1,7 +1,7 @@
 ﻿## Info
 |619|Relics of the Old Empire|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |348|An Arrogant Search|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|60 - 75|
 |Class limit||
 |Requirement|No Requirements|

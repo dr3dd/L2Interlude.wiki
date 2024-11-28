@@ -1,7 +1,7 @@
 ﻿## Info
 |120|Pavel's Research|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|50 - 58|
 |Class limit||
 |Requirement|Completion of the "Resurrection of an Old Manager" quest|

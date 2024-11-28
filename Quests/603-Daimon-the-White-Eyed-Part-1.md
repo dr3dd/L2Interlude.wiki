@@ -1,7 +1,7 @@
 ﻿## Info
 |603|Daimon the White-Eyed - Part 1|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|73 - 78|
 |Class limit||
 |Requirement|No Requirements|

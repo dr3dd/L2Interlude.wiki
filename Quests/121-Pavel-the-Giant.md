@@ -1,7 +1,7 @@
 ﻿## Info
 |121|Pavel the Giant|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|46 +|
 |Class limit||
 |Requirement|No Requirements|

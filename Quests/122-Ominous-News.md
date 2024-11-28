@@ -1,7 +1,7 @@
 ﻿## Info
 |122|Ominous News|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|20 - 36|
 |Class limit||
 |Requirement|No Requirements|

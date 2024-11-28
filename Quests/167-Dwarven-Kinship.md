@@ -1,7 +1,7 @@
 ﻿## Info
 |167|Dwarven Kinship|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|

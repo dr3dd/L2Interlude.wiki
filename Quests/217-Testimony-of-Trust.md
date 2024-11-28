@@ -1,7 +1,7 @@
 ﻿## Info
 |217|Testimony of Trust|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|37 +|
 |Class limit|**Warrior** [1], **Human Knight** [4], **Rogue** [7], **Human Wizard** [11], **Cleric** [15], |
 |Requirement|Warrior, Human Knight, Rogue, Human Wizard, Cleric|

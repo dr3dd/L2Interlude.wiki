@@ -1,7 +1,7 @@
 ﻿## Info
 |662|A Game of Cards|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|61 - 80|
 |Class limit||
 |Requirement|No requirements|

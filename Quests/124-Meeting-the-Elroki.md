@@ -1,7 +1,7 @@
 ﻿## Info
 |124|Meeting the Elroki|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |215|Trial of the Pilgrim|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|35 +|
 |Class limit|**Cleric** [15], **Oracle** [29], **Shillien Oracle** [42], **Shaman** [50], |
 |Requirement|Cleric, Elven Oracle, Shillien Oracle, Orc Shaman|

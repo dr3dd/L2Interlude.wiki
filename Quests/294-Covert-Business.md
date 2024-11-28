@@ -1,7 +1,7 @@
 ﻿## Info
 |294|Covert Business|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|10 - 16|
 |Class limit|**Dwarf Fighter** [53], **Scavenger** [54], **Bounty Hunter** [55], **Artisan** [56], **Warsmith** [57], **Fortune Seeker** [117], **Maestro** [118], |
 |Requirement|Dwarf|

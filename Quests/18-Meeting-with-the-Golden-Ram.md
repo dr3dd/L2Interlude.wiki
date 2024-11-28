@@ -1,7 +1,7 @@
 ﻿## Info
 |18|Meeting with the Golden Ram|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|66 - 76|
 |Class limit||
 |Requirement|No Requirements|

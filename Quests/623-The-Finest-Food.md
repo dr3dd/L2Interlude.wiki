@@ -1,7 +1,7 @@
 ﻿## Info
 |623|The Finest Food|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|71 - 78|
 |Class limit||
 |Requirement|No Requirements|

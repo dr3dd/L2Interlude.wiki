@@ -1,7 +1,7 @@
 ﻿## Info
 |414|Path to an Orc Raider|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Orc Fighter** [44], |
 |Requirement|Orc Fighter|

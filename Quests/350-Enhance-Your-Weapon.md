@@ -1,7 +1,7 @@
 ﻿## Info
 |350|Enhance Your Weapon|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|40 - 80|
 |Class limit||
 |Requirement|No Requirements|

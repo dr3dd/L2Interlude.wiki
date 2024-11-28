@@ -1,7 +1,7 @@
 ﻿## Info
 |13|Parcel Delivery|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|

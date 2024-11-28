@@ -1,7 +1,7 @@
 ﻿## Info
 |111|Elrokian Hunter's Proof|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|

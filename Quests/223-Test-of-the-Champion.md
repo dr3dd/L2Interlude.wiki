@@ -1,7 +1,7 @@
 ﻿## Info
 |223|Test of the Champion|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Warrior** [1], **Raider** [45], |
 |Requirement|Warrior, Orc Raider|

@@ -1,7 +1,7 @@
 ﻿## Info
 |421|Little Wing's Big Adventure|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|45 +|
 |Class limit||
 |Requirement|At least Hatchling Level 55, One Dragonflute|

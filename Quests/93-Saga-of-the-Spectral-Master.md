@@ -1,7 +1,7 @@
 ﻿## Info
 |93|Saga of the Spectral Master|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Phantom Summoner** [41], |
 |Requirement|Phantom Summoner|

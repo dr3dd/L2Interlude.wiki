@@ -1,7 +1,7 @@
 ﻿## Info
 |168|Deliver Supplies|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|3 - 6|
 |Class limit|**DarkElf Fighter** [31], **Palus Knight** [32], **Shillien Knight** [33], **Bladedancer** [34], **Assassin** [35], **Abyss Walker** [36], **Phantom Ranger** [37], **DarkElf Mage** [38], **DarkElf Wizard** [39], **Spell Howler** [40], **Phantom Summoner** [41], **Shillien Oracle** [42], **Shillien Elder** [43], **Shillien Templar** [106], **Spectral Dancer** [107], **Ghost Hunter** [108], **Ghost Sentinel** [109], **Storm Screamer** [110], **Spectral Master** [111], **Shillen Saint** [112], |
 |Requirement|Dark Elf|

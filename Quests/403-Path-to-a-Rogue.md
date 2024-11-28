@@ -1,7 +1,7 @@
 ﻿## Info
 |403|Path to a Rogue|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Human Fighter** [0], |
 |Requirement|Human Fighter|

@@ -1,7 +1,7 @@
 ﻿## Info
 |53|Linnaeus' Special Bait|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|60 - 62|
 |Class limit||
 |Requirement|No Requirements|

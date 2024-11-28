@@ -1,7 +1,7 @@
 ﻿## Info
 |79|Saga of the Adventurer|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Treasure Hunter** [8], |
 |Requirement|No Requirements|

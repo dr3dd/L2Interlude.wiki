@@ -1,7 +1,7 @@
 ﻿## Info
 |229|Test of Witchcraft|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], |
 |Requirement|Human Knight, Wizard, Palus Knight|

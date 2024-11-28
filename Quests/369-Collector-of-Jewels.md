@@ -1,7 +1,7 @@
 ﻿## Info
 |369|Collector of Jewels|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|25 - 37|
 |Class limit||
 |Requirement|No Requirements|

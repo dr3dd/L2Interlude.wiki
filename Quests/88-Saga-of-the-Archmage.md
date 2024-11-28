@@ -1,7 +1,7 @@
 ﻿## Info
 |88|Saga of the Archmage|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Sorcerer** [12], |
 |Requirement|Sorcerer|

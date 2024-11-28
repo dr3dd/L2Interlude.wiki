@@ -1,7 +1,7 @@
 ﻿## Info
 |46|Once More In the Arms of the Mother Tree|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|3 - 10|
 |Class limit||
 |Requirement|Traveler's Mark, Completion of the "Beginning of Trip" quest|

@@ -1,7 +1,7 @@
 ﻿## Info
 |376|Exploration of the Giants' Cave, Part I|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|51 - 63|
 |Class limit||
 |Requirement|No Requirements|

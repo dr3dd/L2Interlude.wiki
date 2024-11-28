@@ -1,7 +1,7 @@
 ﻿## Info
 |299|Gather Ingredients for Pie|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|34 - 40|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |640|The Zero Hour|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|66 +|
 |Class limit||
 |Requirement|Completion of the In Search of the Nest Quest|

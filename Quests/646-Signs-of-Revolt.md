@@ -1,7 +1,7 @@
 ﻿## Info
 |646|Signs of Revolt|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|40 - 51|
 |Class limit||
 |Requirement|No Requirements|

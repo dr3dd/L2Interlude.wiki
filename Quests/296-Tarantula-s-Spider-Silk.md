@@ -1,7 +1,7 @@
 ﻿## Info
 |296|Tarantula's Spider Silk|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|Ring of Racoon or Ring of Firefly|

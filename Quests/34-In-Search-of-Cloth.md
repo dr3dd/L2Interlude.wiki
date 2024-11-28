@@ -1,7 +1,7 @@
 ﻿## Info
 |34|In Search of Cloth|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|

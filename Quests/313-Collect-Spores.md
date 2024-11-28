@@ -1,7 +1,7 @@
 ﻿## Info
 |313|Collect Spores|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|8 - 13|
 |Class limit||
 |Requirement|No Requirements|

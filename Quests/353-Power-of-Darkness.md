@@ -1,7 +1,7 @@
 ﻿## Info
 |353|Power of Darkness|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|55 - 60|
 |Class limit||
 |Requirement|No Requirements|

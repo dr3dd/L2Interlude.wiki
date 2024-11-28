@@ -1,7 +1,7 @@
 ﻿## Info
 |636|Truth Beyond the Gate|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|

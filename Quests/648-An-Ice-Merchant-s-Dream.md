@@ -1,7 +1,7 @@
 ﻿## Info
 |648|An Ice Merchant's Dream|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|53 - 63|
 |Class limit||
 |Requirement|No Requirements|

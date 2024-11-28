@@ -1,7 +1,7 @@
 ﻿## Info
 |649|A Looter and a Railroad Man|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |231|Test of the Maestro|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Artisan** [56], |
 |Requirement|Artisan|

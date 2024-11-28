@@ -1,7 +1,7 @@
 ﻿## Info
 |212|Trial of Duty|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|35 +|
 |Class limit|**Human Knight** [4], **Elf Knight** [19], **Palus Knight** [32], |
 |Requirement|Human Knight, Elven Knight, Palus Knight|

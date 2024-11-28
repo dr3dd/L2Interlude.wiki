@@ -1,7 +1,7 @@
 ﻿## Info
 |365|Devil's Legacy|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|39 - 56|
 |Class limit||
 |Requirement|No Requirements|

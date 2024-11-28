@@ -1,7 +1,7 @@
 ﻿## Info
 |219|Testimony of Fate|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|37 +|
 |Class limit|**Palus Knight** [32], **Assassin** [35], **DarkElf Wizard** [39], **Shillien Oracle** [42], |
 |Requirement|Palus Knight, Assassin, Dark Wizard, Shillien Oracle|

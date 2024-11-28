@@ -1,7 +1,7 @@
 ﻿## Info
 |71|Saga of Eva's Templar|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Temple Knight** [20], |
 |Requirement|Temple Knight|

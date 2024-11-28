@@ -1,7 +1,7 @@
 ﻿## Info
 |363|Sorrowful Sound of Flute|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|

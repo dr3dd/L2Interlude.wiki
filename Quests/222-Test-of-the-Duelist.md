@@ -1,7 +1,7 @@
 ﻿## Info
 |222|Test of the Duelist|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Warrior** [1], **Elf Knight** [19], **Palus Knight** [32], **Monk** [47], |
 |Requirement|Warrior, Elven Knight, Palus Knight, Orc Monk|

@@ -1,7 +1,7 @@
 ﻿## Info
 |370|An Elder Sows Seeds|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|28 - 42|
 |Class limit||
 |Requirement|No Requirements|

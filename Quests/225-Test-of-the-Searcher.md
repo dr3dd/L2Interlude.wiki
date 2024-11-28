@@ -1,7 +1,7 @@
 ﻿## Info
 |225|Test of the Searcher|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Rogue** [7], **Scout** [22], **Assassin** [35], **Scavenger** [54], |
 |Requirement|Rogue, Elven Scout, Assassin, Scavenger|

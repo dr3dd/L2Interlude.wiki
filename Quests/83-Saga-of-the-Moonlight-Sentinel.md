@@ -1,7 +1,7 @@
 ﻿## Info
 |83|Saga of the Moonlight Sentinel|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Silver Ranger** [24], |
 |Requirement|Silver Ranger|

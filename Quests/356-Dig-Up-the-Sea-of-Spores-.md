@@ -1,7 +1,7 @@
 ﻿## Info
 |356|Dig Up the Sea of Spores!|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|43 - 51|
 |Class limit||
 |Requirement|No Requirements|

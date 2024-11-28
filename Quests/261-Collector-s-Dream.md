@@ -1,7 +1,7 @@
 ﻿## Info
 |261|Collector's Dream|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |213|Trial of the Seeker|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|35 +|
 |Class limit|**Rogue** [7], **Scout** [22], **Assassin** [35], |
 |Requirement|Rogue, Elven Scout, Assassin|

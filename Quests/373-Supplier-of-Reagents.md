@@ -1,7 +1,7 @@
 ﻿## Info
 |373|Supplier of Reagents|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|57 - 75|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |610|Magical Power of Water - Part 2|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|75 - 80|
 |Class limit||
 |Requirement| Mark of Ketra's Alliance – Level 2 or Higher. In addition, only a character who has fulfilled the "Magical Power of Water - Part 1" quest can pursue this quest.|

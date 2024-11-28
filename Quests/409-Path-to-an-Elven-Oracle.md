@@ -1,7 +1,7 @@
 ﻿## Info
 |409|Path to an Elven Oracle|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**Elf Mage** [25], |
 |Requirement|Elven Mystic|

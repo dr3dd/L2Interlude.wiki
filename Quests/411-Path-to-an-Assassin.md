@@ -1,7 +1,7 @@
 ﻿## Info
 |411|Path to an Assassin|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**DarkElf Fighter** [31], |
 |Requirement|Dark Fighter|

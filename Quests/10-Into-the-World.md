@@ -1,7 +1,7 @@
 ﻿## Info
 |10|Into the World|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|3 - 10|
 |Class limit|**Dwarf Fighter** [53], **Scavenger** [54], **Bounty Hunter** [55], **Artisan** [56], **Warsmith** [57], **Fortune Seeker** [117], **Maestro** [118], |
 |Requirement|Dwarf|

@@ -1,7 +1,7 @@
 ﻿## Info
 |48|To the Immortal Plateau|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|3 - 10|
 |Class limit||
 |Requirement|Traveler's Mark, Completion of the Towards the City of Humans Quest|

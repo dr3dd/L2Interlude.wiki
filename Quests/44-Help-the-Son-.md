@@ -1,7 +1,7 @@
 ﻿## Info
 |44|Help the Son!|
 |-|-|
-|Type|Одноразовый [1]|
+|Type|One-time [1]|
 |Level limit|24 +|
 |Class limit||
 |Requirement|No Requirements|

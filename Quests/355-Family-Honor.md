@@ -1,7 +1,7 @@
 ﻿## Info
 |355|Family Honor|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|36 - 49|
 |Class limit||
 |Requirement|No Requirements|

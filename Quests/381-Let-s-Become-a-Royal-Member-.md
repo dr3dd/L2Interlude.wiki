@@ -1,7 +1,7 @@
 ﻿## Info
 |381|Let's Become a Royal Member!|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|55 - 65|
 |Class limit||
 |Requirement|Coin Collector Membership - 1, Completion of the Coins of Magic Quest|

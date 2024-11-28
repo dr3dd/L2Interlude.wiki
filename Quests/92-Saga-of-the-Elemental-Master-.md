@@ -1,7 +1,7 @@
 ﻿## Info
 |92|Saga of the Elemental Master |
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Elemental Summoner** [28], |
 |Requirement|Elemental Summoner|

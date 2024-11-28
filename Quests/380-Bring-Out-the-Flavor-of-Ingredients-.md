@@ -1,7 +1,7 @@
 ﻿## Info
 |380|Bring Out the Flavor of Ingredients!|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|24 - 29|
 |Class limit||
 |Requirement|No Requirements|

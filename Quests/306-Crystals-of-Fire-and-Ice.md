@@ -1,7 +1,7 @@
 ﻿## Info
 |306|Crystals of Fire and Ice|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|17 - 23|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |211|Trial of the Challenger|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|35 +|
 |Class limit|**Warrior** [1], **Elf Knight** [19], **Palus Knight** [32], **Monk** [47], **Raider** [45], |
 |Requirement|Warrior, Elven Knight, Palus Knight, Orc Monk, Orc Raider |

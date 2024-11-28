@@ -1,7 +1,7 @@
 ﻿## Info
 |94|Saga of the Soultaker|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Necromancer** [13], |
 |Requirement|Necromancer|

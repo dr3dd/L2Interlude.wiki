@@ -1,7 +1,7 @@
 ﻿## Info
 |501|Proof of Clan Alliance|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 3|

@@ -1,7 +1,7 @@
 ﻿## Info
 |232|Test of the Lord|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|39 +|
 |Class limit|**Shaman** [50], |
 |Requirement|Orc Shaman|

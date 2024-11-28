@@ -1,7 +1,7 @@
 ﻿## Info
 |99|Saga of the Fortune Seeker|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Bounty Hunter** [55], |
 |Requirement|Bounty Hunter|

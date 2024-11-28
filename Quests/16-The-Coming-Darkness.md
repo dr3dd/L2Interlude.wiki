@@ -1,7 +1,7 @@
 ﻿## Info
 |16|The Coming Darkness|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|62 +|
 |Class limit||
 |Requirement|Completion of the "Light and Darkness" quest|

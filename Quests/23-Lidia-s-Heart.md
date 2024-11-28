@@ -1,7 +1,7 @@
 ﻿## Info
 |23|Lidia's Heart|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|64 +|
 |Class limit||
 |Requirement|Completion of "Tragedy of the Hellmann Forest" quest.|

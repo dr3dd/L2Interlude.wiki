@@ -1,7 +1,7 @@
 ﻿## Info
 |384|Warehouse Keeper's Pastime|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|40 - 52|
 |Class limit||
 |Requirement|No Requirements|

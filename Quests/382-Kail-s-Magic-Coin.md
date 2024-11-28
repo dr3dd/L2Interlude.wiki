@@ -1,7 +1,7 @@
 ﻿## Info
 |382|Kail's Magic Coin|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|55 - 60|
 |Class limit||
 |Requirement|Royal Membership|

@@ -1,7 +1,7 @@
 ﻿## Info
 |422|Repent Your Sins|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit| +|
 |Class limit||
 |Requirement|Must have 1+ PK count|

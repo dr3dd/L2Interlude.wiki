@@ -1,7 +1,7 @@
 ﻿## Info
 |412|Path to a Dark Wizard|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|19 +|
 |Class limit|**DarkElf Mage** [38], |
 |Requirement|Dark Mystic|

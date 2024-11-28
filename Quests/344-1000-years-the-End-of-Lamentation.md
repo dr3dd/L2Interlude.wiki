@@ -1,7 +1,7 @@
 ﻿## Info
 |344|1000 years, the End of Lamentation|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|48 - 55|
 |Class limit||
 |Requirement|No Requirements|

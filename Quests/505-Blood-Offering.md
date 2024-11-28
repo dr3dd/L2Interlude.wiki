@@ -1,7 +1,7 @@
 ﻿## Info
 |505|Blood Offering|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit| +|
 |Class limit||
 |Requirement|Level appropriate group.  Only available during SSQ Competition Period.|

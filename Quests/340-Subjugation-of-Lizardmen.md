@@ -1,7 +1,7 @@
 ﻿## Info
 |340|Subjugation of Lizardmen|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|17 - 21|
 |Class limit||
 |Requirement|No Requirements|

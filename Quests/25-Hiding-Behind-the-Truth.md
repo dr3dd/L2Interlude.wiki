@@ -1,7 +1,7 @@
 ﻿## Info
 |25|Hiding Behind the Truth|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|66 +|
 |Class limit||
 |Requirement|Completion of the "Inhabitants of the Forest of the Dead" quest.|

@@ -1,7 +1,7 @@
 ﻿## Info
 |87|Saga of Eva's Saint|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Elder** [30], |
 |Requirement|Elven Elder|

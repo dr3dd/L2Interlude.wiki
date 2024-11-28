@@ -1,7 +1,7 @@
 ﻿## Info
 |77|Saga of the Dominator|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|76 +|
 |Class limit|**Overlord** [51], |
 |Requirement|Overlord|

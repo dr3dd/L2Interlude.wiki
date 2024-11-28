@@ -1,7 +1,7 @@
 ﻿## Info
 |366|Silver Haired Shaman|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|48 - 58|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |622|Specialty Liquor Delivery|
 |-|-|
-|Type|Повторяющийся [2]|
+|Type|Repeating [2]|
 |Level limit|68 - 73|
 |Class limit||
 |Requirement|No Requirements|

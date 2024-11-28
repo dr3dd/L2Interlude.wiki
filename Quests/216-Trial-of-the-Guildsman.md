@@ -1,7 +1,7 @@
 ﻿## Info
 |216|Trial of the Guildsman|
 |-|-|
-|Type|Одноразовый [3]|
+|Type|One-time [3]|
 |Level limit|35 +|
 |Class limit|**Scavenger** [54], **Artisan** [56], |
 |Requirement|Scavenger, Artisan|

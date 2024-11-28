@@ -1,7 +1,7 @@
 ﻿## Info
 |300|Hunting Leto Lizardman|
 |-|-|
-|Type|Повторяющийся [0]|
+|Type|Repeating [0]|
 |Level limit|34 - 39|
 |Class limit||
 |Requirement|No Requirements|
