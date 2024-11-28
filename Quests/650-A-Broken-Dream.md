@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit||
 |Requirement|Completion of the "Ocean of Distant Stars" quest|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|122192.0;-140528.0;-1542.0|
 |Start npc 🗨️|Ghost of a Railroad Engineer [32054]|
 > The Dwarves of the Sky Wagon Relic eventually went mad. Can they be saved?

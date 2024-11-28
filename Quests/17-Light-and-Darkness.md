@@ -5,7 +5,7 @@
 |Level limit|61 +|
 |Class limit||
 |Requirement|Completion of the "Sweet Whispers" quest|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|-|
 |Start npc 🗨️|Hierarch [31517]|
 > The Hierarch is attempting to make it possible to perform his ritual on the Altar of Saints.

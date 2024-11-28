@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|11;26;39|
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|16680.0;142368.0;-2688.0|
 |Start npc 🗨️|Rukal [30629]|
 > Bard Rukal is searching for a mysterious song that he believes is the origin of elemental magic. He believes that this song will allow him to practice the ultimate magic!

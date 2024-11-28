@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|1;19;32;47|
 |Requirement|Warrior, Elven Knight, Palus Knight, Orc Monk|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|79610.0;56717.0;-1510.0|
 |Start npc 🗨️|Kaien [30623]|
 > Only the best Fighters in the kingdom earn the title of "Duelist". They must conquer the most powerful evil spirit in each territory!

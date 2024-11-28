@@ -5,7 +5,7 @@
 |Level limit|3 - 10|
 |Class limit||
 |Requirement|Traveler's Mark, Completion of the First Step towards the Future Quest|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|79599.0;145522.0;-3494.0|
 |Start npc 🗨️|Galladucci [30097]|
 > Leave the hustle and bustle of Giran far behind and return to peaceful Talking Island!

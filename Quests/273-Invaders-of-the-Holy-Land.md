@@ -5,7 +5,7 @@
 |Level limit|6 - 14|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-46802.0;-114011.0;-112.0|
 |Start npc 🗨️|Varkees [30566]|
 > Imps are invading the Immortal Plateau, the ancestral Orcish homeland! Those impetus and foolish imps don't stand a chance against us! In the sacred name of Pa'agrio, the Lord of Flame! Arise, Orc warriors! Drive this scourge from our land!

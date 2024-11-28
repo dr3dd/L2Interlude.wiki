@@ -5,7 +5,7 @@
 |Level limit|25 - 34|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-85700.0;106591.0;-3555.0|
 |Start npc 🗨️|Piotur [30597]|
 > All that awaited the farmers returning home from the long war was burned land and evil barbarians!

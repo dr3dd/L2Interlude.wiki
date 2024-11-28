@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|146980.0;-67483.0;-3656.0|
 |Start npc 🗨️|Wahkan [31371]|
 > Messenger Wahkan asks you to be an ally of Ketra Orcs and join them in fighting Varka Silenos, the sworn enemy of Ketra Orcs...

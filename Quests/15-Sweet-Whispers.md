@@ -5,7 +5,7 @@
 |Level limit|60 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|44704.0;-47472.0;-800.0|
 |Start npc 🗨️|Vladimir [31302]|
 > Vladimir is looking for assistants to help the mysterious organization to which he belongs. It's a request you can't refuse.

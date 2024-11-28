@@ -5,7 +5,7 @@
 |Level limit|63 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|51878.0;-54796.0;-3167.0|
 |Start npc 🗨️|Mysterious Wizard [31522]|
 > The Forest of the Dead. A sleepless ghost lives in the deep darkness. The conspiracy is born.

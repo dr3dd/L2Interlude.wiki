@@ -5,7 +5,7 @@
 |Level limit|40 - 51|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|70256.0;-113744.0;-1740.0|
 |Start npc 🗨️|Torrant [32016]|
 > Torrant says that the Ragna Orcs are preparing to revolt and asks you to undermine their fighting power before the troops arrive.

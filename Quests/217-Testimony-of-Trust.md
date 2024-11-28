@@ -5,7 +5,7 @@
 |Level limit|37 +|
 |Class limit|1;4;7;11;15|
 |Requirement|Warrior, Human Knight, Rogue, Human Wizard, Cleric|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|83634.0;52927.0;-1443.0|
 |Start npc 🗨️|Hollint [30191]|
 > Humans have proudly dominated this continent for millennia. But, as has been said, pride goes before the fall.. If they are to survive, they must restore the trust of the other races.

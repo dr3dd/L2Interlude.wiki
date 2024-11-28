@@ -5,7 +5,7 @@
 |Level limit|6 - 15|
 |Class limit|53;54;55;56;57;117;118|
 |Requirement|Dwarf|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116103.0;-178407.0;-948.0|
 |Start npc 🗨️|Filaur [30535]|
 > Elder Filaur, an expert in the construction and mining business, has learned that Otuk Orcs have recently discovered a long-lost chrysolite mine...

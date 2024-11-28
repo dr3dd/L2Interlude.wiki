@@ -5,7 +5,7 @@
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|18378.0;145052.0;-3074.0|
 |Start npc 🗨️|Swan [30957]|
 > Music is the most beautiful form of expression!. A certain young man, shy and blinded by love, knows this all too well...

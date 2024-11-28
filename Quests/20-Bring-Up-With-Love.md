@@ -5,7 +5,7 @@
 |Level limit|65 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|53712.0;-83936.0;-2728.0|
 |Start npc 🗨️|Tunatun [31537]|
 > A kindhearted beast may possess a Jewel of Innocence. Where can you find one?

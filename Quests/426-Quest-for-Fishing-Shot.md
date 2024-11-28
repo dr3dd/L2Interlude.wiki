@@ -5,7 +5,7 @@
 |Level limit|1 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|179|
+|Area|Border [179]|
 |Start position|-|
 |Start npc 🗨️| -|
 > Members of the Fishermen's Guild in each village are known for making fishing shots from a sweet fluid that the water spirits like.

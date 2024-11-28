@@ -5,7 +5,7 @@
 |Level limit|60 - 71|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|68064.0;-71712.0;-3712.0|
 |Start npc 🗨️|Mysterious Necromancer [31518]|
 > The Mysterious Necromancer stands morosely near the entrance of the Valley of Saints. He says that he's gathering materials for his research into increased power.

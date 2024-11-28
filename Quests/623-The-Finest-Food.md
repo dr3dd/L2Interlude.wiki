@@ -5,7 +5,7 @@
 |Level limit|71 - 78|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149520.0;-112704.0;-2065.0|
 |Start npc 🗨️|Jeremy [31521]|
 > Chef Jeremy asks you to gather the ingredients so he can develop a special regional dish.

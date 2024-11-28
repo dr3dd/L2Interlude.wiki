@@ -5,7 +5,7 @@
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|13763.0;17501.0;-4542.0|
 |Start npc 🗨️|Carlon [30350]|
 > Warehouse Keeper Carlon hasn't seen his family since he was captured by Dark Elves ten years ago. He seeks someone to deliver a message to his brother Haprock in the Town of Gludio.

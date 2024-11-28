@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|50|
 |Requirement|Orc Shaman|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-46768.0;-113610.0;-3.0|
 |Start npc 🗨️|Kakai [30565]|
 > Overlords are born, not made. to become an Overlord who also holds the position of Chief, the candidate must pass the Test of the Lord. The test to determine if you are worthy to become an Overlord has begun!

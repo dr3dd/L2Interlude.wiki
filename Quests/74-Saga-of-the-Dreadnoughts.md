@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|3|
 |Requirement|Warlord|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|148960.0;25120.0;-2121.0|
 |Start npc 🗨️|Aiken [30850]|
 > Warlords are the storm of the battlefield. A girl has arisen in the land of Elmore who is known as the greatest Warlord who has ever lived! It's said that she's protected by a dragon! Why has she come back?

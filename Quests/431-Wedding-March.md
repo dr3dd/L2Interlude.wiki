@@ -5,7 +5,7 @@
 |Level limit|38 - 43|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|106955.0;216987.0;-3600.0|
 |Start npc 🗨️|Kantabilon [31042]|
 > Melody Maestro Kantabilon has found the musical score for a wedding march and asks you to get a special echo crystal to contain the song.

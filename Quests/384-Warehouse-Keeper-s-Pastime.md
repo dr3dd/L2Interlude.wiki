@@ -5,7 +5,7 @@
 |Level limit|40 - 52|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|81318.0;54995.0;-1508.0|
 |Start npc 🗨️|Cliff [30182]|
 > Trading is mind-numbing work! Freightmen must make up their own ways to kill time.

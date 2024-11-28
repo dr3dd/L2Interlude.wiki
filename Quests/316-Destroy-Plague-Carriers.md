@@ -5,7 +5,7 @@
 |Level limit|18 - 24|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|45725.0;52105.0;-2795.0|
 |Start npc 🗨️|Ellenia [30155]|
 > The Elves have never forgiven the ratmen for introducing plague into their sacred Elven Forest... Not to mention their unholy alliance with the Dark Elves that resulted in the deaths of thousands of Elves! Master Ellenia is recruiting volunteers to destroy the filthy beasts...

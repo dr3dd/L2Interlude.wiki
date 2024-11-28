@@ -5,7 +5,7 @@
 |Level limit|21 - 32|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-16832.0;210256.0;-3661.0|
 |Start npc 🗨️|Sarien [30436]|
 > Legends speak of a hidden treasure in the Wastelands... How could such a desolate place hold treasure?

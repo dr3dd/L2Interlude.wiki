@@ -5,7 +5,7 @@
 |Level limit|33 - 38|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-17312.0;208976.0;-3661.0|
 |Start npc 🗨️|Rolento [30437]|
 > Dwarves are naturally curious, but Rolento is even more curious than most! He's looking for some like-minded individuals to join him...

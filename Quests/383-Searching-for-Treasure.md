@@ -5,7 +5,7 @@
 |Level limit|42 - 50|
 |Class limit||
 |Requirement|Pirate's Treasure Map|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|115799.0;217684.0;-3580.0|
 |Start npc 🗨️|Espen [30890]|
 > The legendary Pirate Captain Zaken left many legends and even more bodies in his wake! One story tells of his treasure, and it seems to be the one most people want to hear... Trader Espen can tell you more!

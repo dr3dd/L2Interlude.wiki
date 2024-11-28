@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Must have 1+ PK count|
-|Start location|179|
+|Area|Border [179]|
 |Start position|6.02147E-36;0.0;0.0|
 |Start npc 🗨️|Black Judge [30981]|
 > The Black Judge gives sinners a chance for redemption. Will you follow the path of penitence, sinner? Be warned, it is sure to be filled with trials and tribulations!

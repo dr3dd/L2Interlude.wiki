@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Mark of Ketra's Alliance – Level 1 or higher.|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149980.0;-82204.0;-5579.0|
 |Start npc 🗨️|Kadun Zu Ketra [31370]|
 > Kadun Zu Ketra, the chief of Ketra Orcs is looking for a brave fighter who will defeat Varka Silenos, their sworn enemy...

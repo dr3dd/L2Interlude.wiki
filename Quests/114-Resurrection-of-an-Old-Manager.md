@@ -5,7 +5,7 @@
 |Level limit|49 - 58|
 |Class limit||
 |Requirement|Completion of the "Pavel the Giant" quest|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|91374.0;-116884.0;-3920.0|
 |Start npc 🗨️|Yumi [32041]|
 > Riddles are hidden within the Pavel Ruins.  What great mystery lies there?

@@ -5,7 +5,7 @@
 |Level limit|50 - 64|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|81296.0;149728.0;-3469.0|
 |Start npc 🗨️|Gabrielle [30753]|
 > The land dragon Antharas has rampaged throughout the entire kingdom of Giran since he awoke from his ancient slumber. Gabrielle is  looking for a warrior to rid the land of this scourge.

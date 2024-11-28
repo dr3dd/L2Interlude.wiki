@@ -5,7 +5,7 @@
 |Level limit|25 - 39|
 |Class limit||
 |Requirement|Black Lion Mark|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19264.0;144672.0;-3098.0|
 |Start npc 🗨️|Sophya [30735]|
 > Evil spirits have taken advantage of Aden's weakness after the Gracian War to wreak havoc all over the kingdom. The Lords from each territory have called upon the Black Lion Mercenaries to drive the evil spirits away...

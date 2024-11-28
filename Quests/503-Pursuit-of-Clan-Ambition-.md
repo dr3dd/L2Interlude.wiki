@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 4|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|80036.0;56568.0;-1557.0|
 |Start npc 🗨️|Sir Gustav Athebaldt [30760]|
 > Sir Gustav Athebaldt has grave concerns about the future of the kingdom. He wants nothing more than to help the young and courageous leaders to bring peace to the land! If you join forces with him in the Town of Oren, he'll give you a  proof of expectation, increasing the power of the clan!

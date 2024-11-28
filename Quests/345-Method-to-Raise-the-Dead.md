@@ -5,7 +5,7 @@
 |Level limit|35 - 42|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|114939.0;223293.0;-3736.0|
 |Start npc 🗨️|Dorothy [30970]|
 > After many hardships, Locksmith Dorothy and her friends succeeded in stealing the treasure of the legendary pirate, Zaken! The shining fang awaited them near the village.

@@ -5,7 +5,7 @@
 |Level limit|37 +|
 |Class limit|32;35;39;42|
 |Requirement|Palus Knight, Assassin, Dark Wizard, Shillien Oracle|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|78928.0;149041.0;-3596.0|
 |Start npc 🗨️|Kaira [30476]|
 > Dark Elves believe they are descendents of their abyssal mother, Shilen. They seek her dark truths regarding the chaotic times to come.

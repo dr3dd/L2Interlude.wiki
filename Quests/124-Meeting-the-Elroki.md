@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|11712.0;-23616.0;-3644.0|
 |Start npc 🗨️|Marquez [32113]|
 > The old Primeval Isle explorer Marquez has received a letter from his friend, the Elroki chief Mushika. The chief asks Marquez to send him a brave young adventurer who can search the island for a cure for his mysterious illness.

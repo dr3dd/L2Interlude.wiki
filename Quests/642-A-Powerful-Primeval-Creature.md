@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|11952.0;-24016.0;-3644.0|
 |Start npc 🗨️|Dinn [32105]|
 > The discovery of powerful primitive creatures on the Primeval Isle has sparked interest from the magicians, who are curious about the creatures' origin, and from the blacksmiths, who are interested in what items can be crafted from the creatures. Both groups are eager to find adventurers willing to brave the dangers of Primeval Isle to bring back the research ingredients they need. 

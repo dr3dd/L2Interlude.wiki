@@ -5,7 +5,7 @@
 |Level limit|27 - 29|
 |Class limit||
 |Requirement|Completion of "Lanosco's Special Bait" quest.|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19539.0;145987.0;-3068.0|
 |Start npc 🗨️|Lanosco [31570]|
 > Lanosco asks you to look for a lost treasure chest. He thinks it was probably dropped into the water. You should try fishing for it. When you find it, open it up to see what it contains and then return it to its original owner. One time quest.

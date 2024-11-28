@@ -5,7 +5,7 @@
 |Level limit|24 - 29|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|16236.0;142153.0;-2688.0|
 |Start npc 🗨️|Rollant [30069]|
 > Dion is always packed for its monthly cooking contest. One magister who likes to cook plans to embarrass the other cooks with his expert technique!

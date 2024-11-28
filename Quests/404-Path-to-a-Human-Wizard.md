@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|10|
 |Requirement|Human Mystic|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-80430.0;150694.0;-3040.0|
 |Start npc 🗨️|Parina [30391]|
 > Wizards must have a deep understanding of the power and meanings of each of the four elements. A token of fire is essential if you are to follow the Path to a Wizard!

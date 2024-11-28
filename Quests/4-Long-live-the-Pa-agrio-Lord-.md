@@ -5,7 +5,7 @@
 |Level limit|2 - 5|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-47360.0;-113791.0;-237.0|
 |Start npc 🗨️|Nakusin [30578]|
 > Pa'agrio Lord Kakai, the leader of all the Orcs, is sick! The elders have decided that each tribe will need to deliver a present to him to ensure he has a speedy recovery.

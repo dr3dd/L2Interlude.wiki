@@ -5,7 +5,7 @@
 |Level limit|6 - 16|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-82236.0;241573.0;-3728.0|
 |Start npc 🗨️|Gilbert [30039]|
 > Talking Island's immigration policy has been relaxed in order to give refuge to those who have fled the violence of the Gracian War. But it's still quite a dangerous place!

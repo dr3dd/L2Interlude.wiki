@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|14|
 |Requirement|Warlock|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85728.0;16416.0;-2802.0|
 |Start npc 🗨️|Kinsley [31605]|
 > To refine his summoning technique to its highest level, that of Arcana Lord, a Warlock must absorb the knowledge from the six Tablets of Vision!

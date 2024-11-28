@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|12|
 |Requirement|Sorcerer|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-2799.0|
 |Start npc 🗨️|Valleria [30176]|
 > A Sorcerer must obtain the power sealed in the Tablets of Vision to become an Archmage.

@@ -5,7 +5,7 @@
 |Level limit|15 - 19|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-85301.0;244587.0;-3725.0|
 |Start npc 🗨️|Lilith [30368]|
 > The ramifications of the ancient battle with the devil, Beleth, still linger in this land. Lilith still grieves for her lost lover, Theon, at Einhasad Temple. His body wasn't recovered, so she's never truly accepted his death. She's waited for him for 1000 years at their agreed-upon meeting place on Talking Island...

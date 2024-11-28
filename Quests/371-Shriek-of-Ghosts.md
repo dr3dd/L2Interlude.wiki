@@ -5,7 +5,7 @@
 |Level limit|59 - 71|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|143856.0;25696.0;-2125.0|
 |Start npc 🗨️|Reva [30867]|
 > The Tower of Insolence was built with the blood and bones of its many innocent victims. That place is haunted by the souls of those wrongly executed there! Would you pacify them?

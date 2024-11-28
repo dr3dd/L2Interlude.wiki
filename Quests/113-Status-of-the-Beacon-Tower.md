@@ -5,7 +5,7 @@
 |Level limit|40 - 51|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|89988.0;-143176.0;-1519.0|
 |Start npc 🗨️|Moira [31979]|
 > Moira wants the box containing the flame of the holy spirit taken to the Beacon Tower because the power of Pa'agrio is growing weaker there. 

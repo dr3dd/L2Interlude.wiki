@@ -5,7 +5,7 @@
 |Level limit|8 - 13|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|42766.0;50037.0;-2984.0|
 |Start npc 🗨️|Herbiel [30150]|
 > The Sea of Spores was created by an evil magic set loose in the Great War over 2000 years ago! The evil poison has endured through the millenia, and even now is crossing the mountains, making its way straight towards the Elven Forest! The Elves are frantically trying to find a way to stop it.

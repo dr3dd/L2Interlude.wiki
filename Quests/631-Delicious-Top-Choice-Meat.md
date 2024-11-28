@@ -5,7 +5,7 @@
 |Level limit|65 - 73|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|53712.0;-83936.0;-2728.0|
 |Start npc 🗨️|Tunatun [31537]|
 > The best meat comes from a mature animal, but with no one left to raise them, those animals have become too fierce to approach!

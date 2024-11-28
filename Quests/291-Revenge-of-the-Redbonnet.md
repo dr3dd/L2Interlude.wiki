@@ -5,7 +5,7 @@
 |Level limit|4 - 8|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116852.0;-183595.0;-1566.0|
 |Start npc 🗨️|Maryse Redbonnet [30553]|
 > As a child, Maryse Redbonnet narrowly escaped being eaten by wolves. Her family was not so lucky. She has sworn revenge on all wolves!

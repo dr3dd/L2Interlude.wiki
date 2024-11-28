@@ -5,7 +5,7 @@
 |Level limit|26 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-81199.0;151904.0;-3118.0|
 |Start npc 🗨️|Galatea [30634]|
 > Collect the breath of Wind Sylph, the wind fairy, on Windy Hill.

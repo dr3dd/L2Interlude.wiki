@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|181611.0;-75293.0;-2728.0|
 |Start npc 🗨️|Ghost of Adventurer [31538]|
 > The Ghost of Adventurer collects relics of the nobles who were killed when they came to the cemetery to pay their respects. Take him 1000 relics and he'll give you a reward.

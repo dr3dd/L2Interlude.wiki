@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149312.0;-57360.0;-2966.0|
 |Start npc 🗨️|Liesel [31263]|
 > Liesel asks you to deliver a letter to her Archaeologist friend who left the town a few years ago.

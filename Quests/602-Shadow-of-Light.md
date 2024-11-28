@@ -5,7 +5,7 @@
 |Level limit|68 - 75|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|183584.0;-53552.0;-1903.0|
 |Start npc 🗨️|Eye of Argos [31683]|
 > When Daimon the White-Eyed tries to control the monsters here, the Eye of Argos sought soldiers to defeat him.

@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|0|
 |Requirement|Human Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-82437.0;150282.0;-3129.0|
 |Start npc 🗨️|Sir Klaus Vasper [30417]|
 > To become a Knight you must endure the legendary quest known as Path to a Human Knight.

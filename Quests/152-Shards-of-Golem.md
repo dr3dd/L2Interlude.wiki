@@ -5,7 +5,7 @@
 |Level limit|10 - 17|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84965.0;245222.0;-3726.0|
 |Start npc 🗨️|Harrys [30035]|
 > The roof of Einhasad Temple has collapsed! Help Magister Harrys restore the temple!

@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|6|
 |Requirement|Dark Avenger|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|104840.0;113260.0;-3190.0|
 |Start npc 🗨️|Mordred [31582]|
 > Mordred, The Dark Knight asks you to investigate Dark Avenger Waldstein, who's been spotted lurking around the Tablets of Vision.

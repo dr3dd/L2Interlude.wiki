@@ -5,7 +5,7 @@
 |Level limit|16 - 26|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|11012.0;14128.0;-4242.0|
 |Start npc 🗨️|Talloth [30141]|
 > The Human has betrayed the secret that's kept Hierarch Mitraell sealed for centuries! Help Tettrarch Talloth break the seal that binds Mitraell!

@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Over Clan Level 4, 1hour before the Clan Hall War|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|86228.0;-19620.0;-1904.0|
 |Start npc 🗨️|Messenger [35437]|
 > A holy war has broken out over the position of ol mahum chief of the Bandit Stronghold! The competition has become so fierce that it's been opened up to outsiders!

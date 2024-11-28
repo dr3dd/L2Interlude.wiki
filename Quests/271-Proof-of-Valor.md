@@ -5,7 +5,7 @@
 |Level limit|4 - 8|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-46576.0;-117311.0;-242.0|
 |Start npc 🗨️|Rukain [30577]|
 > Are you a real Orc Fighter or just a wannabe? Prove yourself!    

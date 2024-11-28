@@ -5,7 +5,7 @@
 |Level limit|18 - 23|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|12328.0;14947.0;-4574.0|
 |Start npc 🗨️|Astaron [30351]|
 > Dark Elves are very fond of drevient wine, a drink made from the venom of spiders. Astaron, a master brewer, offers to make some for you if you'll bring him the ingredients he needs.

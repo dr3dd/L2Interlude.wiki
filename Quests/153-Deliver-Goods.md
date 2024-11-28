@@ -5,7 +5,7 @@
 |Level limit|2 - 5|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-82319.0;244709.0;-3727.0|
 |Start npc 🗨️|Arnold [30041]|
 > Cargo that was presumed lost in a recent shipwreck has been recovered. Help Guard Arnold deliver the cargo to its recipients.

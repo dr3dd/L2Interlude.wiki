@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|41|
 |Requirement|Phantom Summoner|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-1769.0|
 |Start npc 🗨️|Fairen [30175]|
 > To become a Spectral Master, a Phantom Summoner must receive the visions of six stone tablets.

@@ -5,7 +5,7 @@
 |Level limit|63 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|44704.0;-47472.0;-800.0|
 |Start npc 🗨️|Vladimir [31302]|
 > Vladimir says that his recent order of meat from the Pastureland was mushy. He asks you to return it for him.  

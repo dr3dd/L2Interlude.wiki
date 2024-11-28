@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 5 and above|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|147456.0;27488.0;-2204.0|
 |Start npc 🗨️|Sir Eric Rodemai [30868]|
 > Sir Eric Rodemai in Aden Castle Town is looking for a brave adventurer to raise the clan's reputation.

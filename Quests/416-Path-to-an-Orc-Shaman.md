@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|49|
 |Requirement|Orc Mystic|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45328.0;-114736.0;-237.0|
 |Start npc 🗨️|Tataru Zu Hestui [30585]|
 > Orc Shamans must master the language of fire in order to communicate with souls on the battlefield.

@@ -5,7 +5,7 @@
 |Level limit|3 - 10|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|46926.0;51511.0;-2977.0|
 |Start npc 🗨️|Mirabel [30146]|
 > One road is open to all who wish to see the world!

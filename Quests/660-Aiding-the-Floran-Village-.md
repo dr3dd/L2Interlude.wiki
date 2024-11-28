@@ -5,7 +5,7 @@
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19041.0;145964.0;-3068.0|
 |Start npc 🗨️|Maria [30608]|
 > The Floran Village is a farmers' commune. The village has been growing, but needs some extra help these days. 

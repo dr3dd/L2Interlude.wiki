@@ -5,7 +5,7 @@
 |Level limit|27 - 32|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-83520.0;149262.0;-3120.0|
 |Start npc 🗨️|Alvah [30381]|
 > Menacing evil spirits increasingly threaten the peace of Gludio! Unmask and destroy the conspiracy between the Turek Orcs and the ol mahums in the nothern part of the territory! 

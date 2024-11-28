@@ -5,7 +5,7 @@
 |Level limit|10 - 17|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|10580.0;17574.0;-4554.0|
 |Start npc 🗨️|Karrod [30307]|
 > Karrod from the Dark Elf Village is the best of all Elven blacksmiths. In spite of his awesome skill, he still cannot refine oriharukon ore. Summon a Dwarf Warsmith to discover the secret!

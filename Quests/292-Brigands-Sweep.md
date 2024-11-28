@@ -5,7 +5,7 @@
 |Level limit|5 - 18|
 |Class limit|53;54;55;56;57;117;118|
 |Requirement|Dwarf|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116190.0;-178441.0;-948.0|
 |Start npc 🗨️|Spiron [30532]|
 > Convoys of the Golden Wheel Guild have recently come under daring attacks from goblin bandits. For the sake of Maphr, this outrage must be avenged! Let's give those goblins a dose of Dwarven justice!

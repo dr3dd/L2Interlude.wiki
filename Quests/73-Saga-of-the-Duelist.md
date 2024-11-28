@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|2|
 |Requirement|Gladiator|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|149216.0;24960.0;-2122.0|
 |Start npc 🗨️|Sedrick [30849]|
 > Only the best Gladiators may be called Duelists. What secret things must they sacrifice for victory? What unknown knowledge do they possess?

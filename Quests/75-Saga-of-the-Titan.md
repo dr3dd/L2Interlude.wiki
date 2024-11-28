@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|46|
 |Requirement|Destroyer|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|37648.0;-46920.0;-1135.0|
 |Start npc 🗨️|Tazki [31327]|
 > In ancient times, Orcish warriors were as powerful as giants! One Orc Warrior is bringing that power to life once again.

@@ -5,7 +5,7 @@
 |Level limit|25 - 34|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-16623.0;124028.0;-3118.0|
 |Start npc 🗨️|Praga [30333]|
 > The Maille Lizardmen slowly and menacingly approach the castle. Their secret power will soon be revealed.

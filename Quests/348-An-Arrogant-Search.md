@@ -5,7 +5,7 @@
 |Level limit|60 - 75|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|144096.0;23584.0;-2117.0|
 |Start npc 🗨️|Hanellin [30864]|
 > Above the Tower of Insolence swirls a mysterious vortex. There the gods have sealed Baium, the arrogant creator of the tower. What can you learn there?

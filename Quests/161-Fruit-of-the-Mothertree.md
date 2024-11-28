@@ -5,7 +5,7 @@
 |Level limit|3 - 7|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|46475.0;50495.0;-3058.0|
 |Start npc 🗨️|Andellia [30362]|
 > Elves owe their long lifespans to their consumption of the fruit of the Mother Tree. The caretakers of the tree are quite concerned about the recent decline in production of fruit.

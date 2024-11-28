@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit|1;19;32;47;45|
 |Requirement|Warrior, Elven Knight, Palus Knight, Orc Monk, Orc Raider |
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19831.0;144514.0;-3098.0|
 |Start npc 🗨️|Kash [30644]|
 > Many Warriors seek the challenger's mark as proof of their valor. A conspiracy of darkness surrounds the mark.

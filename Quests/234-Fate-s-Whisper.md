@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|92743.0;55523.0;-3370.0|
 |Start npc 🗨️|Reorin [31002]|
 > Many travelers looking for new hope follow the whispers of the lady of the wind!  Keep heart! You shall soon acquire the flame of purgatory!

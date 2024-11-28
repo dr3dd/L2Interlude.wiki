@@ -5,7 +5,7 @@
 |Level limit|3 - 6|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-82659.0;244992.0;-3717.0|
 |Start npc 🗨️|Abellos [30042]|
 > An important letter has arrived for Sir Colin Windawood, the Consul of Talking Island. Sir Windawood, more likely to be found out on a stroll  than in his office, hasn't seen it. Find Sir Windawood and deliver the letter to him. 

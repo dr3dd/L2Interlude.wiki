@@ -5,7 +5,7 @@
 |Level limit|3 - 7|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|46048.0;41200.0;-3504.0|
 |Start npc 🗨️|Nerupa [30370]|
 > Nerupa, the caretaker of the Mother Tree, is seeking a volunteer to visit the village on her behalf. The Hierarch will not permit her to go there.

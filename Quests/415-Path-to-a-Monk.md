@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|44|
 |Requirement|Orc Fighter|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-44624.0;-111873.0;-238.0|
 |Start npc 🗨️|Gantaki Zu Urutu [30587]|
 > Orc Monks are masters of the traditional Orc martial art, kabart. The path of Monk requires that they receive scrolls from two masters.

@@ -5,7 +5,7 @@
 |Level limit|10 - 14|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-83175.0;243065.0;-3718.0|
 |Start npc 🗨️|Minia [30029]|
 > Minia is a collector of odd weapons from diverse cultures. She's recently begun collecting the weaponry of Turak Orcs, native to Talking Island...

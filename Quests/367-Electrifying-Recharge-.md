@@ -5,7 +5,7 @@
 |Level limit|37 - 47|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|16460.0;113488.0;-3575.0|
 |Start npc 🗨️|Lorain [30673]|
 > All the best discoveries are accidental! What scientific secrets might we learn from the ancient giants?

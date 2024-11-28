@@ -5,7 +5,7 @@
 |Level limit|2 - 5|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84436.0;242793.0;-3729.0|
 |Start npc 🗨️|Darin [30048]|
 > Darin, a young man on Talking Island, carries a torch for Gatekeeper Roxxy, who doesn't return his affections. Darin is not so easily dissuaded, however.

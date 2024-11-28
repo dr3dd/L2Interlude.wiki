@@ -5,7 +5,7 @@
 |Level limit|37 +|
 |Class limit|45;47;50|
 |Requirement|Orc Raider, Orc Monk, Orc Shaman|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|80399.0;144254.0;-3520.0|
 |Start npc 🗨️|Vokian [30514]|
 > An eternal winter is coming! To survive the imminent chaos you must be able to unite the power of all the Orc tribes. Are you ready for such a task?

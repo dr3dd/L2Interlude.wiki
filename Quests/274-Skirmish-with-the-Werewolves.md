@@ -5,7 +5,7 @@
 |Level limit|9 - 18|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45952.0;-114784.0;-199.0|
 |Start npc 🗨️|Brukurse [30569]|
 > The fiendish Maraku Werewolves will pay for murdering a messenger of the Lord of Flame! In the name of Pa'agrio, kill them all!

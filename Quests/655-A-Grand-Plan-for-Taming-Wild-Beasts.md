@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Over Clan Level 4, 1hour before the Clan Hall War|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|53508.0;-93776.0;-1588.0|
 |Start npc 🗨️|Messenger [35627]|
 > The clan that can best tame the wild beasts can obtain a clan hall. 

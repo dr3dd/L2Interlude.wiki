@@ -5,7 +5,7 @@
 |Level limit|17 - 21|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-77291.0;155983.0;-3191.0|
 |Start npc 🗨️|Weisz [30385]|
 > Whilst beset from all directions, yet another force has begun threatening Gludio! Lizardmen have begun looting and pillaging throughout the land! Destroy them and restore the peace!

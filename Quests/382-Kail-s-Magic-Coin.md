@@ -5,7 +5,7 @@
 |Level limit|55 - 60|
 |Class limit||
 |Requirement|Royal Membership|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117649.0;75415.0;-2646.0|
 |Start npc 🗨️|Vergara [30687]|
 > Kail, known as th right hand of the devil Beleth, had a habit of making weird coins. There is a certain collector who collects no others...

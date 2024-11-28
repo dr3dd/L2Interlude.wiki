@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|44|
 |Requirement|Orc Fighter|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45952.0;-114496.0;-199.0|
 |Start npc 🗨️|Karukia [30570]|
 > Orc Raiders inspire fear in their enemies with their death-defying courage and royal bearing.

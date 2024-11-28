@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|7;22;35|
 |Requirement|Rogue, Elven Scout, Assassin|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|
 |Start npc 🗨️|Bernard [30702]|
 > Hamil is an amazing archer! He was named Sagittarius at the age of 20! Defeat him and you'll gain his title, the best archer in the whole kingdom!

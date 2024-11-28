@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|43|
 |Requirement|Shillien Elder|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|106636.0;113392.0;-3193.0|
 |Start npc 🗨️|Anastia [31581]|
 > Anastia tells you to go see the Saint of Light who came to Goddard and listen to her advice on your future.

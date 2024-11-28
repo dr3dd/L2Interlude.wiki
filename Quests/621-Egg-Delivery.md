@@ -5,7 +5,7 @@
 |Level limit|68 - 73|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149520.0;-112704.0;-2065.0|
 |Start npc 🗨️|Jeremy [31521]|
 > Chef Jeremy is looking for someone to deliver boiled eggs to his customers.

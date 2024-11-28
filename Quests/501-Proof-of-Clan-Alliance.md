@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 3|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|84521.0;146372.0;-3404.0|
 |Start npc 🗨️|Sir Kristof Rodemai [30756]|
 > The winds of destiny have brought you to this place! The chaotic chronicle must cease! When we accomplish this, our clan will be stronger than ever! Arise!

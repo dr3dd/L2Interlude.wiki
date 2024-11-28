@@ -5,7 +5,7 @@
 |Level limit|11 - 15|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116103.0;-178653.0;-948.0|
 |Start npc 🗨️|Arin [30536]|
 > Arin of the Black Anvil Guild has long dreamed of flying, and is now studying the ancient technology of the Titans in pursuit of his goal... But he must first find a monster with a floating stone...

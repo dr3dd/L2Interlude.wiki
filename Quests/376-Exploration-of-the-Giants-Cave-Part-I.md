@@ -5,7 +5,7 @@
 |Level limit|51 - 63|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|174473.0;52854.0;-4360.0|
 |Start npc 🗨️|Sobling [31147]|
 > Dwarf Sobling solved the puzzle of the past and revealed the truth. There's still something else he needs to do at Giants Cave.

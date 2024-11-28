@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit|4;19;32|
 |Requirement|Human Knight, Elven Knight, Palus Knight|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|85655.0;146471.0;-3399.0|
 |Start npc 🗨️|Hannavalt [30109]|
 > Why do Knights fight? For personal gain or public acclaim? This question must be answered by all who are called to knighthood!

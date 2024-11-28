@@ -5,7 +5,7 @@
 |Level limit|77 +|
 |Class limit||
 |Requirement|Completion of "The Name of Evil – 1" Quest|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|6375.0;-2527.0;-2944.0|
 |Start npc 🗨️|Asamah [32115]|
 > Asamah suspects that there is some link between the axe Gazkh's magical seal and the strange events occurring on the island. In order to discover the cause, he asks you to seek out the three Kaimus and to bring back their wisdom on the matter.

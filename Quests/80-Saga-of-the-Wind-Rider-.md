@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|23|
 |Requirement|Plains Walker|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117536.0;77264.0;-2592.0|
 |Start npc 🗨️|Black Cat [31603]|
 > The Third Class Transfer Quest for a Plains Walker to become a Wind Rider.

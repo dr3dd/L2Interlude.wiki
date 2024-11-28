@@ -5,7 +5,7 @@
 |Level limit|75 - 80|
 |Class limit||
 |Requirement|Mark of Varka's Alliance – Level 2 or Higher. In addition, only a character who has fulfilled the "Magical Power of Fire - Part 1" quest can pursue this quest.|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|109156.0;-53392.0;-2672.0|
 |Start npc 🗨️|Udan Mardui [31379]|
 > You must use the totem you stole from the shaman of Ketra Orcs to summon the Spirit of Water and slay it...

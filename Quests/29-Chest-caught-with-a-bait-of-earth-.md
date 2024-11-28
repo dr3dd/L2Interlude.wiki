@@ -5,7 +5,7 @@
 |Level limit|48 - 50|
 |Class limit||
 |Requirement|Completion of "Willie's Special Bait" quest|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|79774.0;54746.0;-1545.0|
 |Start npc 🗨️|Willie [31574]|
 > You got a strange bait from Willie. What's inside the box?

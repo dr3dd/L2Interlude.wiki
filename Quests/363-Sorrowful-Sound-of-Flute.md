@@ -5,7 +5,7 @@
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|17025.0;146070.0;-3074.0|
 |Start npc 🗨️|Nanarin [30956]|
 > Music is the most beautiful form of expression! Even a certain lady of nobility with exquisite taste is helpless in its embrace!

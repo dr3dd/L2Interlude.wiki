@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|11;26;39|
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-81199.0;151904.0;-3118.0|
 |Start npc 🗨️|Galatea [30634]|
 > Summoning magic requires the user to make contact with a high-level and intelligent spirit it.  Once contact is made, the user must then control the spirit.  The Testimonies of Summoning is a competition between users of such magic.

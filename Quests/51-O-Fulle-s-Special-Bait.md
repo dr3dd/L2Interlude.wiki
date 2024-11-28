@@ -5,7 +5,7 @@
 |Level limit|36 - 38|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|80512.0;147712.0;-3502.0|
 |Start npc 🗨️|O'Fulle [31572]|
 > Lanosco asks you to obtain special materials that he needs to make a special bait that will be used to recover a lost box. According to Lanosco, this bait doesn't catch fish, but it can be used to catch a special treasure chest!

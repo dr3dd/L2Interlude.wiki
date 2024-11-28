@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|1;45|
 |Requirement|Warrior, Orc Raider|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|79253.0;147049.0;-3529.0|
 |Start npc 🗨️|Ascalon [30624]|
 > These chaotic times are the best times for Warriors. Everything from mud and gore to love and romance is but for the taking!

@@ -5,7 +5,7 @@
 |Level limit|60 - 75|
 |Class limit||
 |Requirement|This quest can only be fulfilled while a character is in a sub-class.  In addition, a character must have also completed  "Possessor of a Precious Soul – 1."|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|32960.0;-48224.0;1780.0|
 |Start npc 🗨️|Virgil [31742]|
 > Virgil, a Dwarf who worships the Lady of the Lake, asks you to help his granddaughter who has been tormented by a strange nightmare...

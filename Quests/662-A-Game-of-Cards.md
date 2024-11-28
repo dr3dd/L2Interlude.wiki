@@ -5,7 +5,7 @@
 |Level limit|61 - 80|
 |Class limit||
 |Requirement|No requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|148960.0;26145.0;-2218.0|
 |Start npc 🗨️|Klump [30845]|
 > Warehouse Chief Klump of Aden Castle Town spends most of his time playing cards. The word is that anyone who can beat him will win a generous prize.

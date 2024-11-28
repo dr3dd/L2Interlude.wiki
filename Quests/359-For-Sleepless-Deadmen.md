@@ -5,7 +5,7 @@
 |Level limit|60 - 67|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|147456.0;22576.0;-1989.0|
 |Start npc 🗨️|Orven [30857]|
 > The king's bitterness at his defeat was so great that it even transcended his death! To this day, he wanders his ruined castle...

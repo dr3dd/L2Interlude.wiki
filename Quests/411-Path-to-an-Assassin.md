@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|31|
 |Requirement|Dark Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-12506.0;123405.0;-3111.0|
 |Start npc 🗨️|Triskel [30416]|
 > A Warrior of Darkness is a ruthless, silent assassin. Find Arkenia at the altar of coming-of-age ceremony and prove yourself to her.

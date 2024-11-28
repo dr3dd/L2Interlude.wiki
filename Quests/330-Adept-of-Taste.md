@@ -5,7 +5,7 @@
 |Level limit|24 - 34|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|21040.0;144608.0;-3069.0|
 |Start npc 🗨️|Jonas [30469]|
 > Chef Jonas' dream has always been to return to his hometown a world-class chef. He plans to enter a royal competition, which will be judged by none other than Magister Mirien, a notoriously finicky eater!... What ever shall he prepare...?

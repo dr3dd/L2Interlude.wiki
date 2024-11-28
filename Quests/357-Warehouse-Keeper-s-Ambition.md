@@ -5,7 +5,7 @@
 |Level limit|47 - 57|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|115435.0;76541.0;-2649.0|
 |Start npc 🗨️|Silva [30686]|
 > Warehouse Chief Baxt recently announced retirement, and the competition to replace him has already grown fierce among the freightmen.

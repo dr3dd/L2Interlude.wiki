@@ -5,7 +5,7 @@
 |Level limit|11 - 18|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|12009.0;15704.0;-4554.0|
 |Start npc 🗨️|Minaless [30138]|
 > A bit of ground-up corpse skin is essential for growing nightshade...

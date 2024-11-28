@@ -5,7 +5,7 @@
 |Level limit|4 - 9|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|50592.0;54896.0;-3376.0|
 |Start npc 🗨️|Treant Bremec [31853]|
 > Treant Bremec, a spirit of the forest, is being tormented by wicked little goblins who recently invaded and began logging his forest. He asks for help in restoring peace to his beloved woods.

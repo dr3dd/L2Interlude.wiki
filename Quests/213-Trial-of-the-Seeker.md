@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit|7;22;35|
 |Requirement|Rogue, Elven Scout, Assassin|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|85234.0;146634.0;-3399.0|
 |Start npc 🗨️|Dufner [30106]|
 > The peace of the kingdom is threatened by mutant evil spirits. The Seeker Guild wants to conduct secret reconnaissance to find out what they're up to. It's a tough, dangerous job. Are you certain that you're prepared to follow the Path of the Seeker?

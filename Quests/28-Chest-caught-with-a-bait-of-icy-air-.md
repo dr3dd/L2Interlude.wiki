@@ -5,7 +5,7 @@
 |Level limit|36 - 38|
 |Class limit||
 |Requirement|Completion of "O'Fulle's Special Bait" quest|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|80512.0;147712.0;-3502.0|
 |Start npc 🗨️|O'Fulle [31572]|
 > You've gotten a strange piece of bait from O'Fulle, a Giran Fishing Guild Member. I wonder what's in the box he wants you to recover?

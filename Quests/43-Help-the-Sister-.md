@@ -5,7 +5,7 @@
 |Level limit|26 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|81100.0;145840.0;-3531.0|
 |Start npc 🗨️|Cooper [30829]|
 > Planning to move to a quiet place, Cooper gets a letter from his younger sister one day. The letter says she wants to become an Adventurer and help her brother! Cooper wants to get a dagger for her!

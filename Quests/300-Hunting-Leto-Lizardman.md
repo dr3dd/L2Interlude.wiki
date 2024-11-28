@@ -5,7 +5,7 @@
 |Level limit|34 - 39|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|84064.0;141438.0;-3526.0|
 |Start npc 🗨️|Rath [30126]|
 > Repulse the Leto Lizardmen that suddenly gained power!

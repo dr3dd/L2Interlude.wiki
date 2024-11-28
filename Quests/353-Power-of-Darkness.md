@@ -5,7 +5,7 @@
 |Level limit|55 - 60|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|122904.0;110828.0;-3728.0|
 |Start npc 🗨️|Galman [31044]|
 > Galman spends his time alone in Dragon Valley... Nobody wants to go near him, but he has a story to tell...

@@ -5,7 +5,7 @@
 |Level limit|37 +|
 |Class limit|19;22;26;29|
 |Requirement|Elven Knight, Elven Scout, Elven Wizard, Elven Oracle|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19472.0;144334.0;-3088.0|
 |Start npc 🗨️|Cardien [30460]|
 > The Mother Tree, the mother and final resting place of all Elves, is dying! To avoid another costly sacrifice, she must have tears from the purest creature, the water of life!

@@ -5,7 +5,7 @@
 |Level limit|25 - 37|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-79557.0;150982.0;-3043.0|
 |Start npc 🗨️|Nell [30376]|
 > Magister Nell wants to know the connection between the soul stone found at the Elven Ruins on Talking Island and the one found at the Forgotten Temple... And that's not her only question!

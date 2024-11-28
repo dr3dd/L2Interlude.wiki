@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|5|
 |Requirement|Paladin|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|149216.0;24960.0;-2122.0|
 |Start npc 🗨️|Sedrick [30849]|
 > You've lost as many people as you've tried to save. Learn your limits and then go beyond them!

@@ -5,7 +5,7 @@
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|113520.0;-153744.0;-1533.0|
 |Start npc 🗨️|Obi [32052]|
 > Railroad Worker Obi in the Plunderous Plains is plagued by incessant bandit attacks. Help him!

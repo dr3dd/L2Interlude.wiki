@@ -5,7 +5,7 @@
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|146046.0;27293.0;-2189.0|
 |Start npc 🗨️|Woodley [30838]|
 > While making formal wear, Leikar asks you to go to Trader Woodley get some dress shoes. Woodley doesn't make them, however.

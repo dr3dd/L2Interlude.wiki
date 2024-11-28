@@ -5,7 +5,7 @@
 |Level limit|12 - 16|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-46808.0;-113184.0;-112.0|
 |Start npc 🗨️|Hatos [30568]|
 > The exiled traitor Baranka schemes to overthrow the kingdom of the Orcs! Reveal his wicked plot and destroy him! Dejakar Oroka!

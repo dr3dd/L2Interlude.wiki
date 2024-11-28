@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|Star of Destiny|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|84985.0;15991.0;-1769.0|
 |Start npc 🗨️|Ladd [30721]|
 > The star of destiny changes the fate of anyone who holds it! What is the secret of the ancient giants? 

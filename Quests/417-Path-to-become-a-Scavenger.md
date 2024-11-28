@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|53|
 |Requirement|Dwarven Fighter|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|115618.0;-183265.0;-1483.0|
 |Start npc 🗨️|Pippi [30524]|
 > Master Toma, teacher of the way of scavenger, is missing! You must find him!

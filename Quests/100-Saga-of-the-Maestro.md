@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|57|
 |Requirement|Warsmith|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|45184.0;-48624.0;-800.0|
 |Start npc 🗨️|Telson [31592]|
 > These ancient stone tablets are engraved with the very language of the gods! The knowledge contained on these Tablets of Vision could make a mortal into a Maestro with the power to make metals pour like honey!

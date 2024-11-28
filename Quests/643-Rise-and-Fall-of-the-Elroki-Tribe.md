@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|10304.0;-25024.0;-3680.0|
 |Start npc 🗨️|Singsing [32106]|
 > Powerful primitive creatures called dinosaurs abound on Primeval Isle. The magicians want dinosaur bones for their research, while the native Elrokians need dinosaur bones to help restore the tribe to its former glory. Both groups need an adventurer willing to defeat the dinosaurs and return with the needed bones. 

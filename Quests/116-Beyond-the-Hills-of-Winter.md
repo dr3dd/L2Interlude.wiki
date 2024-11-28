@@ -5,7 +5,7 @@
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116103.0;-178407.0;-948.0|
 |Start npc 🗨️|Filaur [30535]|
 > The Dwarven Village is frozen. If you travel along the route of the southbound railroad and over the icy hill, you will come to the Plunderous Plains.

@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|50|
 |Requirement|Orc Shaman|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19924.0;143196.0;-3040.0|
 |Start npc 🗨️|Somak [30510]|
 > One of the highest posts a Shaman can hope to achieve is Warcryer. The Warcryer calls on the spirits of his ancestors who died in battle. To become a Warcryer you must retrieve the ashes of a great ancestor!

@@ -5,7 +5,7 @@
 |Level limit|34 - 40|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|20609.0;145993.0;-3123.0|
 |Start npc 🗨️|Emily [30620]|
 > To make a special pie for this weekend's banquet, help Emily collect honey from bees.

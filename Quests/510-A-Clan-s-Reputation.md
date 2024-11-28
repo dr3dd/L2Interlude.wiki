@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 5 and above|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|36256.0;-49536.0;-1104.0|
 |Start npc 🗨️|Valdis [31331]|
 > Grand Magister Valdis of Rune Township needs a special ingredient in order to craft weapons and armor for his guards.

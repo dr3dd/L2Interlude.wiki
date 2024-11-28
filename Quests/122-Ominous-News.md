@@ -5,7 +5,7 @@
 |Level limit|20 - 36|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|89988.0;-143176.0;-1519.0|
 |Start npc 🗨️|Moira [31979]|
 > Moira received a revelation from Pa'agrio that a journey to the Crypts of Disgrace is destined. 

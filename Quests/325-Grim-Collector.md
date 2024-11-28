@@ -5,7 +5,7 @@
 |Level limit|15 - 26|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-14005.0;126542.0;-3148.0|
 |Start npc 🗨️|Curtis [30336]|
 > Legend says that there is someone who collects bits and pieces of undead things... What could he be thinking?

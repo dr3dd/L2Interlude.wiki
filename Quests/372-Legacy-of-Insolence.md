@@ -5,7 +5,7 @@
 |Level limit|59 - 75|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|148155.0;26254.0;-2217.0|
 |Start npc 🗨️|Walderal [30844]|
 > The Tower of Insolence is definitely one of the most marvelous structures in history! The Gray Pillar Guild, expert architects, felt they had to reclaim the inheritance of their Dwarven ancestors' technology.

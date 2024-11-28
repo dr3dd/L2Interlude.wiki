@@ -5,7 +5,7 @@
 |Level limit|28 - 42|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-16895.0;194229.0;-4207.0|
 |Start npc 🗨️|Casian [30612]|
 > The forbidden spellbook, used to protect against the devil Beleth, immediately transformed the once-fertile land south of Aden into a barren wasteland. Now, at last, Elder Casian has hopes of rekindling life there.

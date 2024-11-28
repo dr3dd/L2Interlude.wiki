@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|4;19;15;29|
 |Requirement|Human Knight, Elven Knight, Cleric, Oracle|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|85829.0;148365.0;-3392.0|
 |Start npc 🗨️|Bandellos [30473]|
 > The mark of the healer is only bestowed upon those who recognize the power of purifying light. Prophecies speak of a female who will save the world from darkness and chaos! The conspiracy begins with her..

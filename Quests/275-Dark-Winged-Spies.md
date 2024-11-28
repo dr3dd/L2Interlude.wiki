@@ -5,7 +5,7 @@
 |Level limit|11 - 15|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-46247.0;-113866.0;-21.0|
 |Start npc 🗨️|Tantus [30567]|
 > The time has come for the traitor Baranka to pay for his crimes. Destroy the darkwing bats who spy on the tribes of the kingdom.

@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84057.0;242832.0;-3729.0|
 |Start npc 🗨️|Elias [30050]|
 > The students of Einhovant's School of Magic have come down with a mysterious fever. Their teacher, Elias, is quite concerned.

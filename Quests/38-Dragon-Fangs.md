@@ -5,7 +5,7 @@
 |Level limit|19 - 29|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-77989.0;156475.0;-3187.0|
 |Start npc 🗨️|Luis [30386]|
 > The primitive tribe of Langk Lizardmen in the southern part of Gludio Territory have been using a spell unknown to even the Mystics of the Ivory Tower.

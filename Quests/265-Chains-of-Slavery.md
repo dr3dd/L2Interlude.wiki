@@ -5,7 +5,7 @@
 |Level limit|6 - 11|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|7644.0;18048.0;-4377.0|
 |Start npc 🗨️|Kristin [30357]|
 > Our former slaves, the Imps, managed to escape while we were distracted by the war. It's time we teach those ungrateful wretches that no one escapes the Dark Elves!

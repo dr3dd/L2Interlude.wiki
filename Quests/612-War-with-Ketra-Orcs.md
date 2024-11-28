@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Mark of Varka's Alliance – Level 1 or higher.|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|106880.0;-53792.0;-2278.0|
 |Start npc 🗨️|Ashas Varka Durai [31377]|
 > Ashas Varka Durai, Varka Silenos' Chief is looking for a fighter who will defeat Ketra Orcs, the sworn enemy of Varka Silenos...

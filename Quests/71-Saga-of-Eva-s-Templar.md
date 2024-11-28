@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|20|
 |Requirement|Temple Knight|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|148960.0;25408.0;-2121.0|
 |Start npc 🗨️|Sinden [30852]|
 > Oh, Mother Tree Guardian! Why are you restrained? Break free of your bonds and become a true Knight of the goddess!

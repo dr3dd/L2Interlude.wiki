@@ -5,7 +5,7 @@
 |Level limit| +|
 |Class limit||
 |Requirement|Level appropriate group.  Only available during SSQ Competition Period.|
-|Start location|179|
+|Area|Border [179]|
 |Start position|-|
 |Start npc 🗨️| -|
 > Kill as many evil creatures as possible within 18 minutes!

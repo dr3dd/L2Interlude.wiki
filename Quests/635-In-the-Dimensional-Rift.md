@@ -5,7 +5,7 @@
 |Level limit|20 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|179|
+|Area|Border [179]|
 |Start position|-|
 |Start npc 🗨️| -|
 > Destroy all of the monsters within the Dimensional Rift.  The number of teleports are limited, so you must work quickly!

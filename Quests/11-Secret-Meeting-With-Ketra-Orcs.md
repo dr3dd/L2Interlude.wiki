@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|147920.0;-59424.0;-2982.0|
 |Start npc 🗨️|Cadmon [31296]|
 > The hostile Ketra Orcs possess a very great influence in Goddard Territory. Guard Cadmon tells you that he will give you an opportunity to approach the Ketra tribe and proposes a mission to you...

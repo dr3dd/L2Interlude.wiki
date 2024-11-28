@@ -5,7 +5,7 @@
 |Level limit|3 - 7|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|17306.0;13592.0;-3724.0|
 |Start npc 🗨️|Nelsya [30348]|
 > The Mass of Darkness in honor of Shilen is about to begin. Prepare for the Hunt of Glory! Take your bows and arrows and find offerings for the Mother of Abyss! 

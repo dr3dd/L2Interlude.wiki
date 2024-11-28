@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|180352.0;-111888.0;-5826.0|
 |Start npc 🗨️|Vulcan [31539]|
 > Vulcan is collecting flames in the lower level of the Forge of the Gods. He'll give you a special reward if you defeat all the monsters there and bring him the flames that you collect.

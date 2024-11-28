@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|18|
 |Requirement|Elven Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-13693.0;122583.0;-3103.0|
 |Start npc 🗨️|Reisa [30328]|
 > Elven Scouts are the most dextrous and elegant of all Elves! To become Scouts they must first prove their worth in battle...

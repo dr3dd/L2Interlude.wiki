@@ -5,7 +5,7 @@
 |Level limit|27 - 29|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19539.0;145987.0;-3068.0|
 |Start npc 🗨️|Lanosco [31570]|
 > Lanosco asks you to obtain special materials that he needs to make a special bait that will be used to recover a lost box. According to Lanosco, this bait doesn't catch fish, but it can be used to catch a special treasure chest!

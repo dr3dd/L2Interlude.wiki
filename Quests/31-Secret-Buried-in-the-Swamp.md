@@ -5,7 +5,7 @@
 |Level limit|66 - 76|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|69348.0;-50408.0;-3288.0|
 |Start npc 🗨️|Abercrombie [31555]|
 > Mercenary Supplier Abercrombie of the Golden Ram Mercenary Force asks you to find a researcher who went missing while he was exploring for relics of an ancient empire that lay hidden in the Swamp of Screams...

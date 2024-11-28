@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-114685.0;222291.0;-2925.0|
 |Start npc 🗨️|Edmond [30497]|
 > Edmond and Marius dream of building a successful ranch on Talking Island, but certain eight-legged monsters stand in their way...

@@ -5,7 +5,7 @@
 |Level limit|2 - 5|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|112656.0;-174864.0;-611.0|
 |Start npc 🗨️|Bolter [30554]|
 > The guildsmen of the Gray Pillar Guild are hard at work in the Strip Mine. Miner Bolter is concerned that no one is available to gather the supplies the village needs.

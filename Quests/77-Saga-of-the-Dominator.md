@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|51|
 |Requirement|Overlord|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|38432.0;-49184.0;-1105.0|
 |Start npc 🗨️|Rahorakti [31336]|
 > If an Overlord is a King, then what is a King but one who seizes the authority to rule?

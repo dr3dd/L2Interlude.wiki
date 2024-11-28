@@ -5,7 +5,7 @@
 |Level limit|60 - 62|
 |Class limit||
 |Requirement|Completion of "Linnaeus' Special Bait" quest|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|149072.0;28736.0;-2253.0|
 |Start npc 🗨️|Linnaeus [31577]|
 > You've got a strange bait from Linnaeus. What's inside the box?

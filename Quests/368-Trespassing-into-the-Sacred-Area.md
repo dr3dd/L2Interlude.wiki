@@ -5,7 +5,7 @@
 |Level limit|36 - 48|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|111053.0;224148.0;-3549.0|
 |Start npc 🗨️|Restina [30926]|
 > The Garden of Eva is the holy sanctuary of the Goddess of Water! What are all those evil creatures doing there?!

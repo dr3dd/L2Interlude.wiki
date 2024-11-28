@@ -5,7 +5,7 @@
 |Level limit|39 - 44|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|110605.0;219495.0;-3672.0|
 |Start npc 🗨️|Rood [31067]|
 > Could it be true that a beautiful, noble pet has been discovered in the silent field of reeds?

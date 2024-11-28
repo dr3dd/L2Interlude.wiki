@@ -5,7 +5,7 @@
 |Level limit|20 - 28|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-16621.0;124330.0;-3118.0|
 |Start npc 🗨️|Babenco [30334]|
 > The red eyes of the Maille Lizardmen behold the dark shadows cast by war-ravaged Gludio Castle.

@@ -5,7 +5,7 @@
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|Faded Visitor's Mark|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|36432.0;-51296.0;720.0|
 |Start npc 🗨️|Flauron [32010]|
 > The Priest Flauron seems like he has something to ask the person who bears the Faded Visitor's Mark.

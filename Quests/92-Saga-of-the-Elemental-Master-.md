@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|28|
 |Requirement|Elemental Summoner|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-2285.0|
 |Start npc 🗨️|Arkenias [30174]|
 > In order to become an Elemental Master, an Elemental Summoner must receive the visions of six stone tablets.

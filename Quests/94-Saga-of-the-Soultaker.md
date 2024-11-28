@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|13|
 |Requirement|Necromancer|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|105745.0;114255.0;-3136.0|
 |Start npc 🗨️|Hardin [30832]|
 > Hardin asks you to investigate Necromancer Hindemith, who has been spotted lurking around the Tablets of Vision.

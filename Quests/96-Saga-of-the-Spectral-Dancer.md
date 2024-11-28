@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|34|
 |Requirement|Bladedancer|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|104840.0;113260.0;-3190.0|
 |Start npc 🗨️|Mordred [31582]|
 > Mordred, The Dark Knight picks only the finest soldiers to search for the ancient secrets. To make matters worse, the Lord of Purgatory, Death Lord Hallate, also has his eye on the ancient knowledge.

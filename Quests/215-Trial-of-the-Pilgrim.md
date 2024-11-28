@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit|15;29;42;50|
 |Requirement|Cleric, Elven Oracle, Shillien Oracle, Orc Shaman|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-85002.0;105749.0;-3593.0|
 |Start npc 🗨️|Santiago [30648]|
 > To understand the power of a deity, you must first understand its nature. Open your mind to new patterns of thought. True enlightenment comes to all who seek it.

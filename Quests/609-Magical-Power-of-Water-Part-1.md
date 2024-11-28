@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Ketra Orc's Alliance – Level 2 or Higher|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|146980.0;-67483.0;-3656.0|
 |Start npc 🗨️|Wahkan [31371]|
 > Ketra's Messenger Wahkan has given you the assignment to steal the source of the magical power from the shaman of Varka Silenos, their enemy...

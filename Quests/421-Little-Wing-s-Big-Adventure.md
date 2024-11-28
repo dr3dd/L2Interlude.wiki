@@ -5,7 +5,7 @@
 |Level limit|45 +|
 |Class limit||
 |Requirement|At least Hatchling Level 55, One Dragonflute|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117866.0;76483.0;-2692.0|
 |Start npc 🗨️|Cronos [30610]|
 > Raising a fat, lazy hatchling isn't an easy task! You shall now reap the harvest of your hard work!

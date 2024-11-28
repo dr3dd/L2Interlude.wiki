@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|53|
 |Requirement|Dwarven Fighter|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|115271.0;-182692.0;-1445.0|
 |Start npc 🗨️|Silvera [30527]|
 > Dwarven Artisans are consummate craftsmen. They must pass tests from three blacksmiths.

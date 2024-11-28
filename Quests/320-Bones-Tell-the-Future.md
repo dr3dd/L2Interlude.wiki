@@ -5,7 +5,7 @@
 |Level limit|10 - 18|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|11235.0;14078.0;-4242.0|
 |Start npc 🗨️|Kaitar [30359]|
 > Tetrarch Kaitar predicts the future with dead men's bones. He foresees an approaching darkness that threatens to destroy all the races! He needs a secret ingredient containing awesome death energy to fully understand the prophecy...

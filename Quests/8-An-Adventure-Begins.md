@@ -5,7 +5,7 @@
 |Level limit|3 - 10|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|9670.0;15537.0;-4574.0|
 |Start npc 🗨️|Jasmine [30134]|
 > One road is open to all who wish to see the world!

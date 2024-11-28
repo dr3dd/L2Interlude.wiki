@@ -5,7 +5,7 @@
 |Level limit|20 - 36|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45864.0;-112540.0;-199.0|
 |Start npc 🗨️|Livina [30572]|
 > Livina feels negative energy from the direction of the Crypts of Disgrace.

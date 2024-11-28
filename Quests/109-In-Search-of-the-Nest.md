@@ -5,7 +5,7 @@
 |Level limit|66 +|
 |Class limit||
 |Requirement|Golden Ram Badge – Recruit or Golden Ram Badge - Soldier|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|69248.0;-50160.0;-3288.0|
 |Start npc 🗨️|Pierce [31553]|
 > According to the information gathered by the Golden Ram Mercenary Army, the Stakatos have a vile nest where they live and breed. Pierce is trying to find the entrance of the nest.

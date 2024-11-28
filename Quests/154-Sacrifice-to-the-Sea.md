@@ -5,7 +5,7 @@
 |Level limit|2 - 7|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-78939.0;240305.0;-3443.0|
 |Start npc 🗨️|Rockswell [30312]|
 > Lighthouse Keeper Rockswell plans a ritual sacrifice to calm the storms that have been battering the island. This time he intends to use a doll instead of a live virgin.

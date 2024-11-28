@@ -5,7 +5,7 @@
 |Level limit|12 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|115315.0;-182155.0;-1444.0|
 |Start npc 🗨️|Brunon [30526]|
 > Isn't it said that insanity always lies at the heart of genius? Blacksmith Brunon dreams of being first to visit the moon, but must have something first...

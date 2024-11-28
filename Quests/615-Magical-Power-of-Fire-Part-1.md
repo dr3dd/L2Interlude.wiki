@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Varka Silenos' Alliance – Level 2 or Higher|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|125440.0;-40944.0;-3701.0|
 |Start npc 🗨️|Naran Ashanuk [31378]|
 > Varka's Messenger Naran Ashanuk has given you the assignment to steal the source of the magical power from the shaman of Ketra Orcs, their enemy...

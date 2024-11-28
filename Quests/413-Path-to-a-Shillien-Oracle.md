@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|38|
 |Requirement|Dark Mystic|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-12503.0;123054.0;-3102.0|
 |Start npc 🗨️|Sidra [30330]|
 > Shillien Oracles seek truth and enlightenment in the darkness that surrounds us. Not all are worthy of such a noble profession.

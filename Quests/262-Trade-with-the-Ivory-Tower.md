@@ -5,7 +5,7 @@
 |Level limit|8 - 16|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|11951.0;15661.0;-4554.0|
 |Start npc 🗨️|Vollodos [30137]|
 > Trader Vollodos reports an increased demand for special spores produced only in the Dark Elven Forest. He promises a reward to whoever brings him these special spores...

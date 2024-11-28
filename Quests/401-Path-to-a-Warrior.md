@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|0|
 |Requirement|Human Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-81861.0;149197.0;-3125.0|
 |Start npc 🗨️|Auron [30010]|
 > All warriors must be courageous and tenacious. Do you possess these qualities?

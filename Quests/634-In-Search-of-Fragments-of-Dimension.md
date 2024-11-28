@@ -5,7 +5,7 @@
 |Level limit|20 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|179|
+|Area|Border [179]|
 |Start position|-|
 |Start npc 🗨️| -|
 > You need a Dimensional Fragment in order to temporarily stay within the Dimensional Rift. Get as many Dimensional Fragments as possible. 

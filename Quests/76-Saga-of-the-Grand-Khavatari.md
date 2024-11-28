@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|48|
 |Requirement|Tyrant|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|37728.0;-49216.0;-1127.0|
 |Start npc 🗨️|Hakran [31339]|
 > Khavatari Hierarch, Hubay, has been murdered! Prime suspects are his followers, Kashu and Uruz! The journey of Khavatari to catch the criminal begins now!

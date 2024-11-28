@@ -5,7 +5,7 @@
 |Level limit|17 - 23|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84204.0;240403.0;-3717.0|
 |Start npc 🗨️|Katerina [30004]|
 > Hidden deep within the Elven Ruins are rare relics, once used in rituals honoring the ancient spirits of water and fire!... Destroy the evil that guards them and retrieve the priceless relics!

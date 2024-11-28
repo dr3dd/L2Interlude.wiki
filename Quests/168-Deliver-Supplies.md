@@ -5,7 +5,7 @@
 |Level limit|3 - 6|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|17102.0;13002.0;-3743.0|
 |Start npc 🗨️|Jenna [30349]|
 > Tetrarch Kaitar is known to see the future. He has forseen that the village will soon come under attack.

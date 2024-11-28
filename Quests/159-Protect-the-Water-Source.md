@@ -5,7 +5,7 @@
 |Level limit|12 - 18|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|44692.0;52261.0;-2795.0|
 |Start npc 🗨️|Asterios [30154]|
 > Someone has intentionally poisoned the water supply of Elven Village! Hierarch Asterios is seeking a young volunteer to find and destroy this evil-doer to save the Mother Tree! 

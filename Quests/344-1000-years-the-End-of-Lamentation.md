@@ -5,7 +5,7 @@
 |Level limit|48 - 55|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|73211.0;118492.0;-3693.0|
 |Start npc 🗨️|Gilmore [30754]|
 > Long ago, brave, sword-wielding warriors left to slay the land dragon, Antharas. Their shining armor and beautiful white horses gleaming in the sun, they headed off into the sunset to confront the beast, never to return...

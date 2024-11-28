@@ -5,7 +5,7 @@
 |Level limit|20 - 75|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|179|
+|Area|Border [179]|
 |Start position|-|
 |Start npc 🗨️| -|
 > The Gate Keeper Ziggurat, who longs to become Human again, asks you to slay the guardians and collect the scrolls of ancient magic.

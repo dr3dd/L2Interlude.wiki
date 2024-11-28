@@ -5,7 +5,7 @@
 |Level limit|10 - 15|
 |Class limit|0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;88;89;90;91;92;93;94;95;96;97;98;99|
 |Requirement|Human|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-91008.0;248016.0;-3568.0|
 |Start npc 🗨️|Gallint [30017]|
 > Three Spirits of Mirror have escaped from Magister Gallint's laboratory on Talking Island! Capture and seal these spirits!

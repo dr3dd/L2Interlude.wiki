@@ -5,7 +5,7 @@
 |Level limit|5 - 9|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-81512.0;243424.0;-3720.0|
 |Start npc 🗨️|Wilford [30005]|
 > Warehouse Keeper Wilford is breaking the trade embargo against Gracia that was imposed after the recent war. He should be careful...

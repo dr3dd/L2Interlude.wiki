@@ -5,7 +5,7 @@
 |Level limit|50 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|150608.0;28510.0;-2247.0|
 |Start npc 🗨️|Wilbert [30846]|
 > Blacksmith Wilbert of Aden Castle Town is looking for people to play a game very popular among the blacksmiths.

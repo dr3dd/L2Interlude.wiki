@@ -5,7 +5,7 @@
 |Level limit|60 - 74|
 |Class limit||
 |Requirement|Mysterious Stone|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|80399.0;144496.0;-3520.0|
 |Start npc 🗨️|Manakia [30515]|
 > Seer Manakia is not able to adequately foresee the coming darkness. He asks for help in acquiring better materials.

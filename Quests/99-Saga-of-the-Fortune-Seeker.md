@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|55|
 |Requirement|Bounty Hunter|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|43556.0;-48864.0;-800.0|
 |Start npc 🗨️|Mond [31594]|
 > The legendary grail of splendor symbolizes the knowledge of the gods. It's part of the absolute geometry that Dwarven Centurions have long sought. This knowledge allows one to become a Fortune Seeker, controlling wealth and destiny!

@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|9|
 |Requirement|Hawkeye|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|
 |Start npc 🗨️|Bernard [30702]|
 > Third Occupation Change - Quest for a Hawkeye become a Sagittarius

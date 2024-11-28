@@ -5,7 +5,7 @@
 |Level limit|62 +|
 |Class limit||
 |Requirement|Completion of the "Light and Darkness" quest|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|-|
 |Start npc 🗨️|Hierarch [31517]|
 > The Hierarch says that you must pass a trial to be recognized as a member of his group.

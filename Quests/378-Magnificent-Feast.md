@@ -5,7 +5,7 @@
 |Level limit|20 - 30|
 |Class limit||
 |Requirement|Fantasy Wine, adept of Taste, Bring out the Flavor of Ingredients Quest has been fulfilled|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|21017.0;144481.0;-3065.0|
 |Start npc 🗨️|Ranspo [30594]|
 > Chief Warehouse Keeper Lansfo has taken care of the warehouse at Dion for 40 years. Now he's been offered the promotion of a lifetime!

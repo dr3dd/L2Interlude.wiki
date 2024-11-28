@@ -5,7 +5,7 @@
 |Level limit|3 - 9|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-86385.0;243267.0;-3717.0|
 |Start npc 🗨️|Lector [30001]|
 > Sir Windawood has ordered the newly-appointed Archon to form a militia to improve security on the island. He has placed a large order for leather armor from Trader Lector. Gather wolf pelts to help secure peace on Talking Island!  

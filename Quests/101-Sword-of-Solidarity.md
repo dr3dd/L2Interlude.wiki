@@ -5,7 +5,7 @@
 |Level limit|9 - 16|
 |Class limit|0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;88;89;90;91;92;93;94;95;96;97;98;99|
 |Requirement|Human|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-71384.0;258304.0;-3109.0|
 |Start npc 🗨️|Roien [30008]|
 > The Sword of Solidarity has long symbolized the friendship between Elves and Humans. The disappearance of the sword has coincided with the deterioration of that friendship. Grand Master Roien is seeking a warrior to restore the sword to its place of honor.

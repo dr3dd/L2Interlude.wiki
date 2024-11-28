@@ -5,7 +5,7 @@
 |Level limit|63 +|
 |Class limit||
 |Requirement|Completion of "Hidden Truth" quest.|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|38464.0;-49920.0;-1105.0|
 |Start npc 🗨️|Tifaren [31334]|
 > The Priest requested necromancy. What is the tragedy of Hellmann Forest? Some die and some are made quite wealthy.

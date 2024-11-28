@@ -5,7 +5,7 @@
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|35416.0;-48076.0;899.0|
 |Start npc 🗨️|Dominic [31350]|
 > Priest Dominic of the Rune Township is trying to obtain something hidden in the Monastery of Silence.

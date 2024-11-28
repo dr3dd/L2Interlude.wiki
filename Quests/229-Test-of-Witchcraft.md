@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|11;26;39|
 |Requirement|Human Knight, Wizard, Palus Knight|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|69976.0;109692.0;-3702.0|
 |Start npc 🗨️|Orim [30630]|
 > The box contains the soul of the Dark Mage Aklantoth, from the time of the Elmoreden Empire! Before you can open it, you must answer his riddle.. What is the secret hidden in the riddle?

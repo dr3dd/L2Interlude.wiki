@@ -5,7 +5,7 @@
 |Level limit|50 - 75|
 |Class limit||
 |Requirement|This quest can only be fulfilled while a character is in a sub-class.|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|147792.0;26368.0;-2107.0|
 |Start npc 🗨️|Talien [31739]|
 > Talien is a bard who wanders around Aden Castle Town. He asks you to help him collect the stories of ancient heroes...

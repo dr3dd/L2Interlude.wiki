@@ -5,7 +5,7 @@
 |Level limit|52 - 59|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|147727.0;32126.0;-2471.0|
 |Start npc 🗨️|Coleman [30873]|
 > Kings, nobles and heroes are buried in the National Cemetery. Since the collapse of the kingdom, this holy place has been overrun with monsters! There are evil forces behind this.

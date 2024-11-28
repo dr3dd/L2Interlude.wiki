@@ -5,7 +5,7 @@
 |Level limit|31 - 36|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19034.0;146249.0;-3072.0|
 |Start npc 🗨️|Octavia [31043]|
 > The beautiful weather has inspired Melody Maestro Octavia to finish a musical birthday piece.  Will you help her to store it?

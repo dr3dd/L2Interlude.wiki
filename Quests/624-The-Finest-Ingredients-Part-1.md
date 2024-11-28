@@ -5,7 +5,7 @@
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149520.0;-112704.0;-2065.0|
 |Start npc 🗨️|Jeremy [31521]|
 > Chef Jeremy asks you to gather ingredients to attract Icicle Emperor Bumbalump, the king of yetis, so you can get some excellent yeti meat.

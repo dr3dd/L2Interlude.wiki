@@ -5,7 +5,7 @@
 |Level limit|57 - 75|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85655.0;16767.0;-4271.0|
 |Start npc 🗨️|Wesley [30166]|
 > The Ivory Tower is the crowning achievement of our civilization! Research done here will benefit future generations! Magic is the way of the future!

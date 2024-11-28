@@ -5,7 +5,7 @@
 |Level limit|50 - 58|
 |Class limit||
 |Requirement|Completion of the "Resurrection of an Old Manager" quest|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|90336.0;-107264.0;-3323.0|
 |Start npc 🗨️|Suspicious-Looking Pile of Stones [32046]|
 > The old relics have been awakened by mistake. Enormous energy is flowing in. Stop the approaching danger!

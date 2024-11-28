@@ -5,7 +5,7 @@
 |Level limit|21 - 26|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|10315.0;14293.0;-4242.0|
 |Start npc 🗨️|Vellior [30305]|
 > The dreams of Tetrarch Vellior are constantly haunted by a mysterious, beautiful woman! Discover the truth of her origin in the ruins of the School of Dark Arts!

@@ -5,7 +5,7 @@
 |Level limit|26 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-|
 |Start npc 🗨️|Ivan  [32014]|
 > When you meet a Fisherman's son who ran away because he didn't want to be part of the family business, convince him to return home.

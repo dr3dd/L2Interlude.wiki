@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|37|
 |Requirement|Phantom Ranger|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|
 |Start npc 🗨️|Bernard [30702]|
 > Third Occupation Change - Quest for a Phantom Ranger become a Ghost Sentinel

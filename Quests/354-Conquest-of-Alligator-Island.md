@@ -5,7 +5,7 @@
 |Level limit|38 - 49|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|109623.0;220091.0;-3520.0|
 |Start npc 🗨️|Kluck [30895]|
 > After being driven from their trade routes from Giran to Innadril by the Humans, the Dwarven guild authorities agreed to establish new markets for their goods. However, they may get more than they bargained for...

@@ -5,7 +5,7 @@
 |Level limit|66 +|
 |Class limit||
 |Requirement|Completion of the In Search of the Nest Quest|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|70000.0;-50064.0;-3264.0|
 |Start npc 🗨️|Kahman [31554]|
 > The Mercenary Captain Pierce located the Stakato Nest and commited all his troops there in order to finish the arduous battle.

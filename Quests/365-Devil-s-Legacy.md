@@ -5,7 +5,7 @@
 |Level limit|39 - 56|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|82405.0;149905.0;-3520.0|
 |Start npc 🗨️|Randolf [30095]|
 > Pirate Captain Zaken searched for treasure all his life. While he died an untimely death, his curse lives on, on Devil's Isle!

@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|115072.0;-178176.0;-906.0|
 |Start npc 🗨️|Wirphy [30540]|
 > Since Gatekeeper Wirphy began using the technology of the ancient Titans, he's had more business than he can handle! Now he's in need of some special ingredients to recharge his energy source...

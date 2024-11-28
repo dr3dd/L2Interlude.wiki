@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|27|
 |Requirement|Spellsinger|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-2285.0|
 |Start npc 🗨️|Arkenias [30174]|
 > A Spellsinger must obtain the power sealed in the Tablets of Vision to become a Mystic Muse.

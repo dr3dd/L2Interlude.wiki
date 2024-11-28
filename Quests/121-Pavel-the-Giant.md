@@ -5,7 +5,7 @@
 |Level limit|46 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|88416.0;-139776.0;-1536.0|
 |Start npc 🗨️|Newyear [31961]|
 > The Pavel Ruins are near Schuttgart Village. What's going on there?

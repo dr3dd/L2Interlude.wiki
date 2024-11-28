@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|21|
 |Requirement|Swordsinger|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|149488.0;25504.0;-2121.0|
 |Start npc 🗨️|Raien [30853]|
 > Oh, singer of the sword... Who taught you and who are you singing for?

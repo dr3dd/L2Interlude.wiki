@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|31|
 |Requirement|Dark Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-12791.0;123259.0;-3102.0|
 |Start npc 🗨️|Virgil [30329]|
 > Dark Elven Knights must pass two trials to become an elite Palus Knight. Are you worthy to join them?

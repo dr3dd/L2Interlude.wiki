@@ -5,7 +5,7 @@
 |Level limit|63 - 67|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|143776.0;23936.0;-2118.0|
 |Start npc 🗨️|Oltlin [30862]|
 > Dark Elves think of Shilen as their mother, as she may well be, but children born of such lunacy are bound to cast a dark shadow...

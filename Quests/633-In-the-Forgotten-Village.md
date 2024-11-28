@@ -5,7 +5,7 @@
 |Level limit|65 - 73|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|59617.0;-41591.0;-3003.0|
 |Start npc 🗨️|Mina [31388]|
 > The Forgotten Village inside the Forest of the Dead. The people here are constantly harassed by undead and Dark Mages. Help them!

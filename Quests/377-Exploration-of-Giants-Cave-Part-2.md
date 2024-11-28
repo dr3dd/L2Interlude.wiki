@@ -5,7 +5,7 @@
 |Level limit|57 - 69|
 |Class limit||
 |Requirement|Dictionary of Ancient Languages: Intermediate Level|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|174473.0;52854.0;-4360.0|
 |Start npc 🗨️|Sobling [31147]|
 > Sobling's efforts are finally starting to pay off. However, he says that there is still room for improvement.

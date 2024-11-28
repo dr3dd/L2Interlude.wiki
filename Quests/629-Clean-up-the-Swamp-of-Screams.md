@@ -5,7 +5,7 @@
 |Level limit|66 - 80|
 |Class limit||
 |Requirement|Golden Ram Badge – Recruit or Golden Ram Badge - Soldier|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|69248.0;-50160.0;-3288.0|
 |Start npc 🗨️|Pierce [31553]|
 > Pierce, captain of the Golden Ram Mercenary Force has assigned the task of driving out stakatos to you. You must go to the Swamp of Screams to carry out this mission...

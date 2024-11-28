@@ -5,7 +5,7 @@
 |Level limit|37 +|
 |Class limit|54;56|
 |Requirement|Scavenger, Artisan|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|83263.0;146736.0;-3464.0|
 |Start npc 🗨️|Parman [30104]|
 > Dwarves understand the virtue of abundance above all others. True Dwarves study the teachings of Maphr in order to better grasp the concept of plenty!

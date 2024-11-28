@@ -5,7 +5,7 @@
 |Level limit|48 - 58|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|86359.0;152970.0;-3494.0|
 |Start npc 🗨️|Dieter [30111]|
 > Devil's Isle is home to the restless spirits of Pirate Captain Zaken and his men. That island holds some ghastly secrets...

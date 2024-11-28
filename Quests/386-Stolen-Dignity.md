@@ -5,7 +5,7 @@
 |Level limit|58 - 75|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|148859.0;27258.0;-2216.0|
 |Start npc 🗨️|Romp [30843]|
 > The Iron Gate Guild is furious that the infernium ore that it needs to construct a warehouse has been stolen by monsters! They have asked for assistance in recovering the ore.

@@ -5,7 +5,7 @@
 |Level limit|66 +|
 |Class limit||
 |Requirement|Completion of the "Inhabitants of the Forest of the Dead" quest.|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|35408.0;-48368.0;899.0|
 |Start npc 🗨️|Benedict [31349]|
 > The conspiracy has been exposed. What would have been a complete tragedy was only saved by the fact that she survived because of the experiment.

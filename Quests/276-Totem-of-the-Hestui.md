@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45863.0;-112621.0;-200.0|
 |Start npc 🗨️|Tanapi [30571]|
 > The gray bear totem, longtime guardian of the Hestui Tribe, is under attack from the forces of the evil spirit Kasha! Save the gray bear totem from its grisly fate!

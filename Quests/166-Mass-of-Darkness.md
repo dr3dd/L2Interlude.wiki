@@ -5,7 +5,7 @@
 |Level limit|2 - 5|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|25856.0;10832.0;-3724.0|
 |Start npc 🗨️|Undrias [30130]|
 > The Mass of Darkness is performed in honor of Shilen, the mother of all Dark Elves. Let's all work together to make this the best festival ever!

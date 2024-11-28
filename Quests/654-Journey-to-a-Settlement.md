@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Completion of the "Last Imperial Prince" quest|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|178292.0;-85577.0;-7200.0|
 |Start npc 🗨️|Nameless Spirit [31453]|
 > The Nameless Spirit at the entrance to the 4th Sepulcher needs somebody to put its double to sleep.

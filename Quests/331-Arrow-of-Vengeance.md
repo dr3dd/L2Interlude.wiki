@@ -5,7 +5,7 @@
 |Level limit|32 - 39|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|83705.0;141439.0;-3530.0|
 |Start npc 🗨️|Belton [30125]|
 > The land dragon Antharas has been ravaging the kingdom of Aden for the past several years. There is one person in particular who seeks to avenge his tyranny...

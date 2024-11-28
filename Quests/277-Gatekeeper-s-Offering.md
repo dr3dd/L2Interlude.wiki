@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45264.0;-112512.0;-235.0|
 |Start npc 🗨️|Tamil [30576]|
 > Gatekeeper Tamil must make an offering to a totem of spider in order to complete his teleportation studies at the Ivory Tower. 

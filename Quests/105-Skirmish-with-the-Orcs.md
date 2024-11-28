@@ -5,7 +5,7 @@
 |Level limit|10 - 15|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|47595.0;51569.0;-2996.0|
 |Start npc 🗨️|Kendell [30218]|
 > Kaboo Orcs from the Misty Mountains have invaded the Elven Forest again. Help Sentinel Kendell and the Elven Fighters defeat the invaders and take the head of the Orc Captain! 

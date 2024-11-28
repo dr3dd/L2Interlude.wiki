@@ -5,7 +5,7 @@
 |Level limit|10 - 14|
 |Class limit|53;54;55;56;57;117;118|
 |Requirement|Dwarf|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|115717.0;-183488.0;-1483.0|
 |Start npc 🗨️|Gouph [30523]|
 > The Star Diamond is one of only 12 on the entire continent! The Dwarves are planning a Jumble, Tumble, Diamond Fuss! 

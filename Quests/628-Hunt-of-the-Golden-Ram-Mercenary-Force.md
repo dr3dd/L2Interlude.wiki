@@ -5,7 +5,7 @@
 |Level limit|66 - 78|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|70000.0;-50064.0;-3264.0|
 |Start npc 🗨️|Kahman [31554]|
 > The Golden Ram Mercenary Force is currently recruiting! This prestigious mercenary force is currently carrying out the mission of subjugating/driving out stakatos from the Swamp of Screams...

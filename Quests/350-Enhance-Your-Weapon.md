@@ -5,7 +5,7 @@
 |Level limit|40 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|179|
+|Area|Border [179]|
 |Start position|-|
 |Start npc 🗨️| -|
 > A great, unknown darkness looms on the horizon... Sensing the coming chaos, the Magisters and Maestros are preparing secret ways to counter the threat.

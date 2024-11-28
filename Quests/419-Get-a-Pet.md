@@ -5,7 +5,7 @@
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84624.0;150832.0;-3129.0|
 |Start npc 🗨️|Martin [30731]|
 > A pet will be your friend in the most difficult of times. It's not easy to acquire one, however.

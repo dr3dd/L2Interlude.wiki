@@ -5,7 +5,7 @@
 |Level limit|6 - 16|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|42812.0;51138.0;-2996.0|
 |Start npc 🗨️|Rayen [30221]|
 > Kaboo Orcs from the Misty Mountains have begun invading the Elven Forest. They've even infiltrated the village under the very eyes of the guards! All brave Elves who can help are asked to report to Sentinel Rayen!

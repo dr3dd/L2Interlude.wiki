@@ -5,7 +5,7 @@
 |Level limit|3 - 10|
 |Class limit|0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;88;89;90;91;92;93;94;95;96;97;98;99|
 |Requirement|Human|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84108.0;244604.0;-3729.0|
 |Start npc 🗨️|Roxxy [30006]|
 > Gatekeeper Roxxy speaks of the wonders of the world beyond Talking Island. She fills your heart with hope for adventure!

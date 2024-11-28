@@ -5,7 +5,7 @@
 |Level limit|65 +|
 |Class limit||
 |Requirement|Completion of "Lidia's Heart" quest.|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|60162.0;-42069.0;-3003.0|
 |Start npc 🗨️|Dorian [31389]|
 > Something horrible happened in what is now known as the Cursed Village. Was the Lady Lidia responsible for these tragic events? What or who was behind the tragedy of the Hellmann Forest if not her?

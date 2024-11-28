@@ -5,7 +5,7 @@
 |Level limit|73 - 78|
 |Class limit||
 |Requirement|Completion of "Daimon the White-Eyed - Part 1" quest. Unfinished Bead of Summoning|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|183584.0;-53552.0;-1903.0|
 |Start npc 🗨️|Eye of Argos [31683]|
 > The Eye of Argos gives you a bead of summoning and asks you to destroy Daimon the White-Eyed.

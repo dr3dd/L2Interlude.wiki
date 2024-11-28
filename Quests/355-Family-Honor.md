@@ -5,7 +5,7 @@
 |Level limit|36 - 49|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|79451.0;54877.0;-1542.0|
 |Start npc 🗨️|Galibredo [30181]|
 > Trader Galibredo claims to have royal blood in his veins.  He claims to be a descendant of a distinguished aristocratic family of the ancient Elmoreden Empire. He seeks to regain the glory of the past and restore himself to his rightful place of honor… 

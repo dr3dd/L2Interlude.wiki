@@ -5,7 +5,7 @@
 |Level limit|19 - 40|
 |Class limit||
 |Requirement|A Sponsored Member of the Clan Academy|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|88416.0;-139776.0;-1536.0|
 |Start npc 🗨️|Newyear [31961]|
 > Head Blacksmith Newyear of the Town of Schuttgart makes armor that only members of the Clan Academy can wear.

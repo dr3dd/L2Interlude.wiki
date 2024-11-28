@@ -5,7 +5,7 @@
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|20175.0;145480.0;-3114.0|
 |Start npc 🗨️|Barbado [30959]|
 > Somebody said music is the most beautiful way to show yourself... The musician who loves music and calls himself the master of the melody, is looking for someone who can play with him...

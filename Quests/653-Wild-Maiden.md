@@ -5,7 +5,7 @@
 |Level limit|36 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|-|
 |Start npc 🗨️|Suki [32013]|
 > If you meet Suki, who ran away because she fell in love with a vagabond, convince her to go back home.

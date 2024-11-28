@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|81100.0;145840.0;-3531.0|
 |Start npc 🗨️|Cooper [30829]|
 > Hatchlings are, quite honestly, ugly little creatures! But how else are you to get a strider and wyvern?

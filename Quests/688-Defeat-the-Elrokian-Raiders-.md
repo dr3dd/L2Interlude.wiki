@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|11952.0;-24016.0;-3644.0|
 |Start npc 🗨️|Dinn [32105]|
 > Trader Dinn of the Primeval Isle Wharf is anxious because Elrokian raiders are stealing items from the merchants. He promises to give you a reward if you capture the raiders and bring back their necklaces as proof.

@@ -5,7 +5,7 @@
 |Level limit|65 - 75|
 |Class limit||
 |Requirement|This quest can only be fulfilled while a character is in a sub-class.  In addition, a character must have also completed  "Possessor of a Precious Soul – 2."|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|150144.0;-57920.0;-2979.0|
 |Start npc 🗨️|Caradine [31740]|
 > Caradine asks you to help the Lady of the Lake recover her lost strength...

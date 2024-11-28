@@ -5,7 +5,7 @@
 |Level limit|18 - 23|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|45610.0;49008.0;-3059.0|
 |Start npc 🗨️|Rizraell [30361]|
 > Lireins are wind spirits, and can quickly stir up quite a storm! Within their bodies you'll find soulstone wind shards, good for a variety of purposes! 

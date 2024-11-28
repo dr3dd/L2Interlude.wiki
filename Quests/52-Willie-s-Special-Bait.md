@@ -5,7 +5,7 @@
 |Level limit|48 - 50|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|79774.0;54746.0;-1545.0|
 |Start npc 🗨️|Willie [31574]|
 > Fishing Guild Member Willie of Oren asks you to bring him the ingredients he needs to make his special bait. It doesn't catch fish, it doesn't make you popular, but it does find treasure chests!

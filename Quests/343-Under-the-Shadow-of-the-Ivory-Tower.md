@@ -5,7 +5,7 @@
 |Level limit|40 - 47|
 |Class limit|11;26;39;12;13;14;27;28;40;41|
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard, SOrcerer/ss, Necromancer, Warlock, Spellsinger, Elemental Summoner, Spellhowler, Phantom Summoner|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|105792.0;114290.0;-3136.0|
 |Start npc 🗨️|Cema [30834]|
 > The long-sought-after mineral, Nebulite, was used by the ancient giants as a magic amplifier. A secret mission is underway to secure a supply of it...

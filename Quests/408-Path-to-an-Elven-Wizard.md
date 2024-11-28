@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|25|
 |Requirement|Elven Mystic|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|43673.0;49683.0;-3046.0|
 |Start npc 🗨️|Rosella [30414]|
 > Elven Wizards have a way with spirits... But first, they must perform a ritual for Eva...

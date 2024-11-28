@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit|11;26;39|
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|16427.0;142131.0;-2688.0|
 |Start npc 🗨️|Mirien [30461]|
 > Every Magus must pass the Trial of the Scholar. Passion and humility are essential to success.

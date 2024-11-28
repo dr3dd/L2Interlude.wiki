@@ -5,7 +5,7 @@
 |Level limit|53 - 63|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|113808.0;-109344.0;-846.0|
 |Start npc 🗨️|Rafforty [32020]|
 > Rafforty is recruiting adventurers to help the Zinnia Guild. 

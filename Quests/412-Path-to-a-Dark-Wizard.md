@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|38|
 |Requirement|Dark Mystic|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|-44225.0;79721.0;-3652.0|
 |Start npc 🗨️|Varika [30421]|
 > Shilen is the mother of the dark arts. To become a Dark Wizard, one must prove capable of controlling the spirits with her power.

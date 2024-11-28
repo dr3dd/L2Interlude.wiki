@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|18|
 |Requirement|Elven Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-13440.0;122643.0;-3103.0|
 |Start npc 🗨️|Sorius [30327]|
 > For millenia Elven warriors have traveled either the path of the sword or the path of the arrow. Both paths inevitably lead through Eva and Einhasad...

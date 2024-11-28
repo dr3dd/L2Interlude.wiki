@@ -5,7 +5,7 @@
 |Level limit|75 - 80|
 |Class limit||
 |Requirement| Mark of Ketra's Alliance – Level 2 or Higher. In addition, only a character who has fulfilled the "Magical Power of Water - Part 1" quest can pursue this quest.|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149056.0;-81008.0;-5648.0|
 |Start npc 🗨️|Asefa [31372]|
 > You must use the totem you stole from the shaman of Varka Silenos to summon the Spirit of Water and slay it...

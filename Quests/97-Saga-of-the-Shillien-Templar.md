@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|33|
 |Requirement|Shillien Knight|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|106608.0;113296.0;-3193.0|
 |Start npc 🗨️|Galadrid [31580]|
 > Galadrid asks you to join his project as a way to advance yourself within the guild. He thinks Shiken has it in for him.

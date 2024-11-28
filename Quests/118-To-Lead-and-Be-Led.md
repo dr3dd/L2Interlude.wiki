@@ -5,7 +5,7 @@
 |Level limit|19 - 40|
 |Class limit||
 |Requirement|A Sponsored Member of the Clan Academy|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-15349.0;124763.0;-3113.0|
 |Start npc 🗨️|Pinter [30298]|
 > Blacksmith Pinter of the Town of Gludio makes armor that only members of the Clan Academy can wear.

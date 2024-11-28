@@ -5,7 +5,7 @@
 |Level limit|20 - 25|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|16937.0;144041.0;-3014.0|
 |Start npc 🗨️|Harlan [30074]|
 > Fathers would brave the fires of hell for their daughters! Guard Harlan of Dion is no exception.

@@ -5,7 +5,7 @@
 |Level limit|23 - 36|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|47641.0;-115977.0;-3748.0|
 |Start npc 🗨️|Karuda [32017]|
 > The vengeful spirits are increasing because of the grave robbers' activities, and Karuda needs help preventing something evil from happening.

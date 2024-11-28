@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|0|
 |Requirement|Human Fighter|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-85019.0;152887.0;-3178.0|
 |Start npc 🗨️|Bezique [30379]|
 > Speak first with Guard Bezique if you wish to follow the Path to a Rogue.

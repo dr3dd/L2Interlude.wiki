@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit||
 |Requirement|Completion of "Meeting the Elroki" Quest|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|6568.0;-2500.0;-2944.0|
 |Start npc 🗨️|Mushika [32114]|
 > Thanks to the miraculous medicine, Mushika recovers from his illness. But he is more worried about the strange events occurring on the island than about his own health. He asks for your help in obtaining the epitaph he needs to discover the cause.  It may be found at the ancient stone monument located near the Lost Nest.

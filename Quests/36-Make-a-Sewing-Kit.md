@@ -5,7 +5,7 @@
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|150337.0;28398.0;-2246.0|
 |Start npc 🗨️|Ferris [30847]|
 > Leikar asks you to visit Ferris in Aden Castle Town and make a sewing kit. You'll need an extraordinary ingredient to make it.

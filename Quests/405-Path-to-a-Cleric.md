@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|10|
 |Requirement|Human Mystic|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-79256.0;150676.0;-3043.0|
 |Start npc 🗨️|Zigaunt [30022]|
 > Potential Clerics should confiscate subversive books and take them to Priest Zigaunt... He'll be very impressed!

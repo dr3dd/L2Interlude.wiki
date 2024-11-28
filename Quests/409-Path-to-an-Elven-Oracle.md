@@ -5,7 +5,7 @@
 |Level limit|19 +|
 |Class limit|25|
 |Requirement|Elven Mystic|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-13487.0;121541.0;-2966.0|
 |Start npc 🗨️|Manuel [30293]|
 > The revelation of flame has been passed down among Elven priests for centuries. Rumors persist that a girl of revelation has appeared recently...

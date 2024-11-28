@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|52|
 |Requirement|Warcryer|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|38432.0;-49184.0;-1105.0|
 |Start npc 🗨️|Rahorakti [31336]|
 > The warnings of the ancestors echo down through the centuries. You must gather many more noble souls if you're to survive!

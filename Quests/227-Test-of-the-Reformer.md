@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|15;42|
 |Requirement|Cleric, Shillien Oracle|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|86485.0;148384.0;-3392.0|
 |Start npc 🗨️|Pupina [30118]|
 > Seekers of the true faith, whoever wishes to become a bridge between this world and the next as a Priest, should speak to an exiled preacher named Sla, a true man of faith.

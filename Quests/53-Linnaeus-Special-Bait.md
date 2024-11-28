@@ -5,7 +5,7 @@
 |Level limit|60 - 62|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|149072.0;28736.0;-2253.0|
 |Start npc 🗨️|Linnaeus [31577]|
 > Fishing Guild Member Linnaeus of Oren asks you to bring him the ingredients he needs to make his special bait. It doesn't catch fish, it doesn't make you popular, but it does find treasure chests!

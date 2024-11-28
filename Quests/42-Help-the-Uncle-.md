@@ -5,7 +5,7 @@
 |Level limit|25 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|19276.0;142864.0;-3032.0|
 |Start npc 🗨️|Waters [30828]|
 > One day his uncle left to start a ranch in the north, and Waters recently got a letter from him! He wants to help his uncle start a new life...

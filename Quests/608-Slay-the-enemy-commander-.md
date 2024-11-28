@@ -5,7 +5,7 @@
 |Level limit|75 - 80|
 |Class limit||
 |Requirement|Mark of Ketra's Alliance – Level 4|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|149980.0;-82204.0;-5579.0|
 |Start npc 🗨️|Kadun Zu Ketra [31370]|
 > You heard the news that Kadun Zu Hestui, the elder of Ketra Orcs is looking for a warrior who can defeat Shadith, the hero of the Varka Silenos tribe.

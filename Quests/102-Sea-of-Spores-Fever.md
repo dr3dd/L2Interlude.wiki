@@ -5,7 +5,7 @@
 |Level limit|12 - 18|
 |Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
 |Requirement|Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|45727.0;51721.0;-2803.0|
 |Start npc 🗨️|Alberius [30284]|
 > Sentinels who were conducting experiments in the Sea of Spores have all come down with a bad fever. Sentinel Knight Alberius is seeking someone to visit Master Cobendell to obtain the cure.

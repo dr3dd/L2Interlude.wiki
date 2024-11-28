@@ -5,7 +5,7 @@
 |Level limit|73 - 78|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|183584.0;-53552.0;-1903.0|
 |Start npc 🗨️|Eye of Argos [31683]|
 > The Eye of Argos asks you to destroy the gigantic eye born of his dark side.

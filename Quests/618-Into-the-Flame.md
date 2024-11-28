@@ -5,7 +5,7 @@
 |Level limit|60 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|183664.0;-114944.0;-3335.0|
 |Start npc 🗨️|Klein [31540]|
 > You'll need a set of floating stones to enter the Flame Pass within the Forge of the Gods.

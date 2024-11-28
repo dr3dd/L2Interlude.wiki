@@ -5,7 +5,7 @@
 |Level limit|66 - 76|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|43560.0;-48912.0;-800.0|
 |Start npc 🗨️|Donal [31314]|
 > Warehouse Chief Donald asks you to deliver war supplies to the Golden Ram Mercenary Force that was dispatched to the Swamp of Screams. He asks you to first go meet Warehouse Freightman Daisy, his niece...

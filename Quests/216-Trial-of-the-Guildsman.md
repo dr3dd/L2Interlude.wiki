@@ -5,7 +5,7 @@
 |Level limit|35 +|
 |Class limit|54;56|
 |Requirement|Scavenger, Artisan|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|83264.0;146602.0;-3464.0|
 |Start npc 🗨️|Valkon [30103]|
 > In order to become a full-fledged member of Dwarven society, a Dwarven apprentice must first prove himself worthy by creating 7 journeyman rings.

@@ -5,7 +5,7 @@
 |Level limit|40 - 60|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|115271.0;76705.0;-2650.0|
 |Start npc 🗨️|Sorint [30232]|
 > Who would have thought that coin collecting could lead to such horrific chaos throughout the kingdom? It seems impossible to control now! Can you get the Coin Collector Membership 1?

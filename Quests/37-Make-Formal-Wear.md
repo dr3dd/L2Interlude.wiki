@@ -5,7 +5,7 @@
 |Level limit|60 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|148142.0;28986.0;-2253.0|
 |Start npc 🗨️|Alexis [30842]|
 > You visited Alexis to have some formal wear made, but learned that her maid, Leikar, makes it better than she does. Go and see Leikar.

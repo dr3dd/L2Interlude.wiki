@@ -5,7 +5,7 @@
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|80510.0;149250.0;-3508.0|
 |Start npc 🗨️|Ellie [30091]|
 > Leikar asks you to go to Ellie and get the gem from her, but Ellie says that she didn't finish because her delivery didn't arrive.

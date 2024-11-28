@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|40|
 |Requirement|Spellhowler|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-1769.0|
 |Start npc 🗨️|Fairen [30175]|
 > A Spellhowler must obtain the power sealed in the Tablets of Vision to become a Storm Screamer.

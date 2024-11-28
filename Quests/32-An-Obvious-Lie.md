@@ -5,7 +5,7 @@
 |Level limit|45 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|87058.0;148634.0;-3392.0|
 |Start npc 🗨️|Maximilian [30120]|
 > High Priest Maximilian asked Gentler to make him some medicine, but the process was interrupted and has been delayed. He asks you to help Gentler.

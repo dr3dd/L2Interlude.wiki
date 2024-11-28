@@ -5,7 +5,7 @@
 |Level limit|21 - 26|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-84516.0;245449.0;-3714.0|
 |Start npc 🗨️|Biotin [30031]|
 > Evil has spawned in the long-abandoned Elven Ruins! High Priest Biotin was warned of this menace in a dream and is gathering forces to fight the evil.

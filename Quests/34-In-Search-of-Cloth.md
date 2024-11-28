@@ -5,7 +5,7 @@
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|79654.0;150788.0;-3520.0|
 |Start npc 🗨️|Radia [30088]|
 > Radia says that the ingredients she needs haven't arrived yet. She asks you to go to the Town of Gludio and check on her delivery.

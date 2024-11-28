@@ -5,7 +5,7 @@
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|36476.0;-49032.0;-1104.0|
 |Start npc 🗨️|Innocentin [31328]|
 > High Priest Innocentin of the Rune Township is trying to prevent the pagans from capturing the Grail of Splendor.

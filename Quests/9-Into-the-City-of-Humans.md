@@ -5,7 +5,7 @@
 |Level limit|3 - 10|
 |Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
 |Requirement|Orc|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|-45731.0;-113844.0;-237.0|
 |Start npc 🗨️|Petukai [30583]|
 > Centurion Petukai seeks the true meaning of power. The place to go to learn about the history of your defeats is...

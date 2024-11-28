@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|45859.0;50827.0;-3058.0|
 |Start npc 🗨️|Alshupes [30222]|
 > Alshupes, an amateur zoologist, has a particular interest in the skins and claws of rare animals. He pays a reward to whoever brings him the legs of the giant mutant spiders that lurk near the village.

@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|125440.0;-40944.0;-3701.0|
 |Start npc 🗨️|Naran Ashanuk [31378]|
 > Naran Ashanuk, Varka's Messenger asks you to become a friend of Varka Silenos and join them in fighting against Ketra Orcs their sworn enemy...

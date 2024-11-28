@@ -5,7 +5,7 @@
 |Level limit|46 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|-|
 |Start npc 🗨️|Tantan [32012]|
 > The aged ex-adventurer left home for some excitement and found serious trouble. If you encounter him during the adventure, help him out.  

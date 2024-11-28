@@ -5,7 +5,7 @@
 |Level limit|8 - 16|
 |Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
 |Requirement|Dark Elf|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|6532.0;19903.0;-3693.0|
 |Start npc 🗨️|Kayleen [30346]|
 > Our former slaves, the Balor Orcs, have dared to defy us! Now they're hiding in the mountains! Arise, warriors of Shilen, and teach our former slaves a lesson!

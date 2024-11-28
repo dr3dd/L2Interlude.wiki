@@ -5,7 +5,7 @@
 |Level limit|43 - 51|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|85332.0;16592.0;-2285.0|
 |Start npc 🗨️|Gauen [30717]|
 > The Wizards of the Ivory Tower have sought to stem the spread of the Sea of Spores since ancient times. Now they want a permanent solution to this problem.

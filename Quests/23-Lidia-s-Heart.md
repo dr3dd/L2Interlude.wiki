@@ -5,7 +5,7 @@
 |Level limit|64 +|
 |Class limit||
 |Requirement|Completion of "Tragedy of the Hellmann Forest" quest.|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|36476.0;-49032.0;-1104.0|
 |Start npc 🗨️|Innocentin [31328]|
 > A girl knows the truth. The night she became a vampire, a tragedy befell the von Hellmann family.

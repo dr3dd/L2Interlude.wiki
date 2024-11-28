@@ -5,7 +5,7 @@
 |Level limit|46 - 54|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|91316.0;-116927.0;-3920.0|
 |Start npc 🗨️|Gutenhagen [32069]|
 > The Collector Gutenhagen wants to clear the Pavel Ruins of Golems in order to research them.

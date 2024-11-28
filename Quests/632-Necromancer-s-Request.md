@@ -5,7 +5,7 @@
 |Level limit|63 - 77|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|51878.0;-54796.0;-3167.0|
 |Start npc 🗨️|Mysterious Wizard [31522]|
 > The Necromancer in the Forest of the Dead asks you to destroy the vampires that are interfering with his collection of magic materials.

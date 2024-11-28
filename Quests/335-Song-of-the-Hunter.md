@@ -5,7 +5,7 @@
 |Level limit|35 - 59|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|117980.0;76704.0;-2597.0|
 |Start npc 🗨️|Grey [30744]|
 > The Hunters Guild has a long, romantic history, and has always been in the dreams of youths who seek adventure... Whether they choose to hunt criminals or monsters! It's definitely not an easy task to join the Hunters Guild.

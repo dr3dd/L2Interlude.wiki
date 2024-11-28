@@ -5,7 +5,7 @@
 |Level limit|76 +|
 |Class limit|16|
 |Requirement|Bishop|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|83634.0;52927.0;-1443.0|
 |Start npc 🗨️|Hollint [30191]|
 > Hollint asks you to verify whether or not the one claiming to be the Saint of Light in the Town of Goddard is authentic.

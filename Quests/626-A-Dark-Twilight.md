@@ -5,7 +5,7 @@
 |Level limit|60 - 71|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|-|
 |Start npc 🗨️|Hierarch [31517]|
 > The Hierarch in charge of the Evil Altar asks you to eliminate those who interfere with the activities of his followers.

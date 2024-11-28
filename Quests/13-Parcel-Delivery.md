@@ -5,7 +5,7 @@
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|180|
+|Area|Goddard Territory [180]|
 |Start position|146688.0;-59008.0;-2972.0|
 |Start npc 🗨️|Fundin [31274]|
 > Mineral Trader Fundin in the Town of Goddard asks you to make an immediate delivery to Vulcan in the lower region of Forge of the Gods.

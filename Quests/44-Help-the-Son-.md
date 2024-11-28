@@ -5,7 +5,7 @@
 |Level limit|24 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-13908.0;123322.0;-3116.0|
 |Start npc 🗨️|Lundy [30827]|
 > Pet Manager Lundy has a son who is about to become an Adventurer. He says that he'll give you a marvelous gift if you get him a work hammer.

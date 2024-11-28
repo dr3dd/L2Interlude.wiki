@@ -5,7 +5,7 @@
 |Level limit|77 +|
 |Class limit||
 |Requirement|Completion of "The Name of Evil – 2" Quest|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|23664.0;-8464.0;-1345.0|
 |Start npc 🗨️|Shilen's Stone Statue [32109]|
 > At the Elroki chief's camp on Primeval Isle, Asamah asks you to help save the Elroki tribe from an impending danger. To do so, you must defeat the Siren, a fearsome dinosaur of incredible power.

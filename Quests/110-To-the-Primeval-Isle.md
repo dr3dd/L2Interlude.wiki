@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|37008.0;-49200.0;-1127.0|
 |Start npc 🗨️|Anton [31338]|
 > Anton of the Rune Township library gives you an ancient book and asks you to deliver it to Marquez on the Primeval Isle Wharf.

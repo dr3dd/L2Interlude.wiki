@@ -5,7 +5,7 @@
 |Level limit|3 - 9|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|10823.0;18013.0;-4554.0|
 |Start npc 🗨️|Payne [30136]|
 > Trader Payne has developed a unique arrow that uses a wolf claw as its arrowhead! It is most effective in siege situations. Payne is paying rewards to whoever brings him wolf claws to fill the huge order of Kiel Nighthawk.

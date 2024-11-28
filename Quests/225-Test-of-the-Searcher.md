@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|7;22;35;54|
 |Requirement|Rogue, Elven Scout, Assassin, Scavenger|
-|Start location|97|
+|Area|Aden Territory [97]|
 |Start position|119472.0;77835.0;-2243.0|
 |Start npc 🗨️|Luther [30690]|
 > Searchers find things which are hidden. To obtain the mark of the searcher, speak with Alex in Floran Village. He was once known as the best scout in the kingdom!

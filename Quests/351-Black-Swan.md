@@ -5,7 +5,7 @@
 |Level limit|32 - 36|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|121|
+|Area|Innadril Territory [121]|
 |Start position|106942.0;218040.0;-3664.0|
 |Start npc 🗨️|Gosta [30916]|
 > Tasaba lizardmen have stolen cargo belonging to Iason Heine, owner of the the most successful commercial guild in Heine! Kill the lizardmen and recover the cargo! 

@@ -5,7 +5,7 @@
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|Ring of Racoon or Ring of Firefly|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116268.0;-177524.0;-914.0|
 |Start npc 🗨️|Mion [30519]|
 > The Silver Scale Guild has received a special order for 20 spider silk outfits from the King of Elmore! They are for the emissaries to Aden and must be of the highest quality! Mion, a tailor at the guild, is frantic... He's short of both time and materials!

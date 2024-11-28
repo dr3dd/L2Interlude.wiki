@@ -5,7 +5,7 @@
 |Level limit|10 - 16|
 |Class limit|53;54;55;56;57;117;118|
 |Requirement|Dwarf|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116190.0;-178615.0;-948.0|
 |Start npc 🗨️|Keef [30534]|
 > The Bronze Key Guild has dealt in rare ingredients for millenia. They're looking for someone to hunt bats for an important client.

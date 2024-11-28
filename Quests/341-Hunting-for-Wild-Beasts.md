@@ -5,7 +5,7 @@
 |Level limit|20 - 24|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|1|
+|Area|Dion Territory [1]|
 |Start position|16970.0;170391.0;-3496.0|
 |Start npc 🗨️|Pano [30078]|
 > The salmon returned to the river as quick as lightning! Grocer Pano rushed to sell fishing supplies, but unforseen problems threaten his very existence...

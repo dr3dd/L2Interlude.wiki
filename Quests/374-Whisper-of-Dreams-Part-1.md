@@ -5,7 +5,7 @@
 |Level limit|56 - 66|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|16|
+|Area|Giran Territory [16]|
 |Start position|80399.0;144496.0;-3520.0|
 |Start npc 🗨️|Manakia [30515]|
 > A dark chaos is about to descend upon the world! Seer Manakia received a warning in a dream, and is planning a ceremony to try and better understand the coming darkness...

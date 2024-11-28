@@ -5,7 +5,7 @@
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|36528.0;-49024.0;-1104.0|
 |Start npc 🗨️|Eliyah [31329]|
 > The Priest Eliyah in the Rune Township knows how to get into the Temple of the Pagans.

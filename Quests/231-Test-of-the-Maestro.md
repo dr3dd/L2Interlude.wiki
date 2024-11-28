@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit|56|
 |Requirement|Artisan|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|116226.0;-178529.0;-948.0|
 |Start npc 🗨️|Lockirin [30531]|
 > In order to become a maestro, you must pass the Test of Maestro. Lockrin of the Iron Gate who administers the test says that you must obtain and bring back recommendations from three other elders. Will you indeed be able to obtain recommendations from the three Dwarven elders who are known to have very high standards?

@@ -5,7 +5,7 @@
 |Level limit|39 +|
 |Class limit||
 |Requirement|Come in the afternoon|
-|Start location|138|
+|Area|Schuttgart Territory [138]|
 |Start position|113504.0;-155264.0;-1533.0|
 |Start npc 🗨️|Abey [32053]|
 > The railroad worker is haunted by a ghost who appears every night. What is the reason for the ghost's appearances? What is the Dwarf's dream?

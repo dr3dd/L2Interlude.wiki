@@ -5,7 +5,7 @@
 |Level limit|21 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|30|
+|Area|Gludio Territory [30]|
 |Start position|-81857.0;153545.0;-3171.0|
 |Start npc 🗨️|Norman [30210]|
 > Secure the Fellmere Harvesting Grounds so the masons can work safely.

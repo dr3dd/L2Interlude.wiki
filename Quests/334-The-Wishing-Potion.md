@@ -5,7 +5,7 @@
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|
-|Start location|67|
+|Area|Oren Territory [67]|
 |Start position|69836.0;18108.0;-3664.0|
 |Start npc 🗨️|Matild [30738]|
 > Alchemist Matild has long tried to create a mysterious potion. She recently discovered a book containing the recipe and asks you to bring it to her. She gives you a book of alchemy and gives you directions to the secret keeper tree.

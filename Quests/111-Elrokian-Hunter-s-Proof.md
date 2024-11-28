@@ -5,7 +5,7 @@
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|
-|Start location|200|
+|Area|Rune Territory [200]|
 |Start position|11712.0;-23616.0;-3644.0|
 |Start npc 🗨️|Marquez [32113]|
 > On Primeval Isle, where primitive creatures abound, the natives are said to have a special skill for hunting dinosaurs. To learn it, you must first win the trust of these natives...
