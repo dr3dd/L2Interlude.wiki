@@ -1,9 +1,9 @@
 ﻿## Info
 |75|Saga of the Titan|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|46|
+|Class limit|**Destroyer** [46], |
 |Requirement|Destroyer|
 |Area|Rune Territory [200]|
 |Start position|37648.0;-46920.0;-1135.0|

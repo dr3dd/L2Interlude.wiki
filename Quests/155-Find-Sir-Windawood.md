@@ -1,7 +1,7 @@
 ﻿## Info
 |155|Find Sir Windawood|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 6|
 |Class limit||
 |Requirement|No Requirements|

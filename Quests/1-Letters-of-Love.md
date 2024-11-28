@@ -1,7 +1,7 @@
 ﻿## Info
 |1|Letters of Love|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|2 - 5|
 |Class limit||
 |Requirement|No Requirements|

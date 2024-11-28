@@ -1,7 +1,7 @@
 ﻿## Info
 |352|Help Rood Raise A New Pet!|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|39 - 44|
 |Class limit||
 |Requirement|No Requirements|

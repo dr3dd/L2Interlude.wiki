@@ -1,9 +1,9 @@
 ﻿## Info
 |72|Saga of the Sword Muse|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|21|
+|Class limit|**Swordsinger** [21], |
 |Requirement|Swordsinger|
 |Area|Aden Territory [97]|
 |Start position|149488.0;25504.0;-2121.0|

@@ -1,7 +1,7 @@
 ﻿## Info
 |368|Trespassing into the Sacred Area|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|36 - 48|
 |Class limit||
 |Requirement|No Requirements|

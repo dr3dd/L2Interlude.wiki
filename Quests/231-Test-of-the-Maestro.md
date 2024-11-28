@@ -1,9 +1,9 @@
 ﻿## Info
 |231|Test of the Maestro|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|56|
+|Class limit|**Artisan** [56], |
 |Requirement|Artisan|
 |Area|Schuttgart Territory [138]|
 |Start position|116226.0;-178529.0;-948.0|

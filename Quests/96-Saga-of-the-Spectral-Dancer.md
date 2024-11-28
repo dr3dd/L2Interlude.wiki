@@ -1,9 +1,9 @@
 ﻿## Info
 |96|Saga of the Spectral Dancer|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|34|
+|Class limit|**Bladedancer** [34], |
 |Requirement|Bladedancer|
 |Area|Giran Territory [16]|
 |Start position|104840.0;113260.0;-3190.0|

@@ -1,7 +1,7 @@
 ﻿## Info
 |641|Attack the Siren!|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|77 +|
 |Class limit||
 |Requirement|Completion of "The Name of Evil – 2" Quest|

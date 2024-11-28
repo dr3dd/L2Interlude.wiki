@@ -1,9 +1,9 @@
 ﻿## Info
 |220|Testimony of Glory|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|37 +|
-|Class limit|45;47;50|
+|Class limit|**Raider** [45], **Monk** [47], **Shaman** [50], |
 |Requirement|Orc Raider, Orc Monk, Orc Shaman|
 |Area|Giran Territory [16]|
 |Start position|80399.0;144254.0;-3520.0|

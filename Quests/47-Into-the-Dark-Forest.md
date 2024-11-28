@@ -1,7 +1,7 @@
 ﻿## Info
 |47|Into the Dark Forest|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 10|
 |Class limit||
 |Requirement|Traveler's Mark, Completion of the Beginning of Adventure Quest|

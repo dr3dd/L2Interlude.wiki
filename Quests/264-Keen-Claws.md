@@ -1,7 +1,7 @@
 ﻿## Info
 |264|Keen Claws|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|3 - 9|
 |Class limit||
 |Requirement|No Requirements|

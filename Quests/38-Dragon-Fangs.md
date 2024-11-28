@@ -1,7 +1,7 @@
 ﻿## Info
 |38|Dragon Fangs|
 |-|-|
-|Type|1|
+|Type|Одноразовый [1]|
 |Level limit|19 - 29|
 |Class limit||
 |Requirement|No Requirements|

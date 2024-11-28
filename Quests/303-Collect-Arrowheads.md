@@ -1,7 +1,7 @@
 ﻿## Info
 |303|Collect Arrowheads|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|10 - 14|
 |Class limit||
 |Requirement|No Requirements|

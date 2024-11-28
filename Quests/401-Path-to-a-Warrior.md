@@ -1,9 +1,9 @@
 ﻿## Info
 |401|Path to a Warrior|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|0|
+|Class limit|**Human Fighter** [0], |
 |Requirement|Human Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-81861.0;149197.0;-3125.0|

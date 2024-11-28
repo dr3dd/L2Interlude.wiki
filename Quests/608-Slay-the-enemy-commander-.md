@@ -1,7 +1,7 @@
 ﻿## Info
 |608|Slay the enemy commander!|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|75 - 80|
 |Class limit||
 |Requirement|Mark of Ketra's Alliance – Level 4|

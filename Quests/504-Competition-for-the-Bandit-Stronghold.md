@@ -1,7 +1,7 @@
 ﻿## Info
 |504|Competition for the Bandit Stronghold|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Over Clan Level 4, 1hour before the Clan Hall War|

@@ -1,9 +1,9 @@
 ﻿## Info
 |228|Test of Magus|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|11;26;39|
+|Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], |
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard|
 |Area|Dion Territory [1]|
 |Start position|16680.0;142368.0;-2688.0|

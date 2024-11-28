@@ -1,7 +1,7 @@
 ﻿## Info
 |259|Rancher's Plea|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|

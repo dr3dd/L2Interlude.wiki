@@ -1,9 +1,9 @@
 ﻿## Info
 |227|Test of the Reformer|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|15;42|
+|Class limit|**Cleric** [15], **Shillien Oracle** [42], |
 |Requirement|Cleric, Shillien Oracle|
 |Area|Giran Territory [16]|
 |Start position|86485.0;148384.0;-3392.0|

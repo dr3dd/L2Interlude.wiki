@@ -1,7 +1,7 @@
 ﻿## Info
 |117|The Ocean of Distant Stars|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
 |Class limit||
 |Requirement|Come in the afternoon|

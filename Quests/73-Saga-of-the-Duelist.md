@@ -1,9 +1,9 @@
 ﻿## Info
 |73|Saga of the Duelist|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|2|
+|Class limit|**Gladiator** [2], |
 |Requirement|Gladiator|
 |Area|Aden Territory [97]|
 |Start position|149216.0;24960.0;-2122.0|

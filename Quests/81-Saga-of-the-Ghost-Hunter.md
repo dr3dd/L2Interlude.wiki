@@ -1,9 +1,9 @@
 ﻿## Info
 |81|Saga of the Ghost Hunter|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|36|
+|Class limit|**Abyss Walker** [36], |
 |Requirement|Abyssal Walker|
 |Area|Aden Territory [97]|
 |Start position|117536.0;77264.0;-2592.0|

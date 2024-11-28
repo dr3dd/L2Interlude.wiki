@@ -1,7 +1,7 @@
 ﻿## Info
 |626|A Dark Twilight|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|60 - 71|
 |Class limit||
 |Requirement|No Requirements|

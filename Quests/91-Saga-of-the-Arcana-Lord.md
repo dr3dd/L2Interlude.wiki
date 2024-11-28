@@ -1,9 +1,9 @@
 ﻿## Info
 |91|Saga of the Arcana Lord|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|14|
+|Class limit|**Warlock** [14], |
 |Requirement|Warlock|
 |Area|Oren Territory [67]|
 |Start position|85728.0;16416.0;-2802.0|

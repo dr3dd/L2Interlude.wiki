@@ -1,7 +1,7 @@
 ﻿## Info
 |158|Seed of Evil|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|21 - 26|
 |Class limit||
 |Requirement|No Requirements|

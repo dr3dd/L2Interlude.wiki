@@ -1,9 +1,9 @@
 ﻿## Info
 |90|Saga of the Storm Screamer|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|40|
+|Class limit|**Spell Howler** [40], |
 |Requirement|Spellhowler|
 |Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-1769.0|

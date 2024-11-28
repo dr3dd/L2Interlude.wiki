@@ -1,9 +1,9 @@
 ﻿## Info
 |76|Saga of the Grand Khavatari|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|48|
+|Class limit|**Tyrant** [48], |
 |Requirement|Tyrant|
 |Area|Rune Territory [200]|
 |Start position|37728.0;-49216.0;-1127.0|

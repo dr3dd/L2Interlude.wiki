@@ -1,9 +1,9 @@
 ﻿## Info
 |232|Test of the Lord|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|50|
+|Class limit|**Shaman** [50], |
 |Requirement|Orc Shaman|
 |Area|Schuttgart Territory [138]|
 |Start position|-46768.0;-113610.0;-3.0|

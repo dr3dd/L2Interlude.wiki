@@ -1,7 +1,7 @@
 ﻿## Info
 |377|Exploration of Giants Cave, Part 2|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|57 - 69|
 |Class limit||
 |Requirement|Dictionary of Ancient Languages: Intermediate Level|

@@ -1,7 +1,7 @@
 ﻿## Info
 |17|Light and Darkness|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|61 +|
 |Class limit||
 |Requirement|Completion of the "Sweet Whispers" quest|

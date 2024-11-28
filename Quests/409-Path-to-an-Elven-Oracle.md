@@ -1,9 +1,9 @@
 ﻿## Info
 |409|Path to an Elven Oracle|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|25|
+|Class limit|**Elf Mage** [25], |
 |Requirement|Elven Mystic|
 |Area|Gludio Territory [30]|
 |Start position|-13487.0;121541.0;-2966.0|

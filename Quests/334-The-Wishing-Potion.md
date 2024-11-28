@@ -1,7 +1,7 @@
 ﻿## Info
 |334|The Wishing Potion|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|

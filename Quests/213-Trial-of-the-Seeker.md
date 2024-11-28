@@ -1,9 +1,9 @@
 ﻿## Info
 |213|Trial of the Seeker|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|35 +|
-|Class limit|7;22;35|
+|Class limit|**Rogue** [7], **Scout** [22], **Assassin** [35], |
 |Requirement|Rogue, Elven Scout, Assassin|
 |Area|Giran Territory [16]|
 |Start position|85234.0;146634.0;-3399.0|

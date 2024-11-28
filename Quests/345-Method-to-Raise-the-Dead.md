@@ -1,7 +1,7 @@
 ﻿## Info
 |345|Method to Raise the Dead|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|35 - 42|
 |Class limit||
 |Requirement|No Requirements|

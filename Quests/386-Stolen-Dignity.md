@@ -1,7 +1,7 @@
 ﻿## Info
 |386|Stolen Dignity|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|58 - 75|
 |Class limit||
 |Requirement|No Requirements|

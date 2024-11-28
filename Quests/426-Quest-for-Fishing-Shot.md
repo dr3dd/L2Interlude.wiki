@@ -1,7 +1,7 @@
 ﻿## Info
 |426|Quest for Fishing Shot|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|1 - 80|
 |Class limit||
 |Requirement|No Requirements|

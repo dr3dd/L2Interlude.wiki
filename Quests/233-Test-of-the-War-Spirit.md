@@ -1,9 +1,9 @@
 ﻿## Info
 |233|Test of the War Spirit|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|50|
+|Class limit|**Shaman** [50], |
 |Requirement|Orc Shaman|
 |Area|Dion Territory [1]|
 |Start position|19924.0;143196.0;-3040.0|

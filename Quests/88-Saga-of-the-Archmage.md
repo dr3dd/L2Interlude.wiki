@@ -1,9 +1,9 @@
 ﻿## Info
 |88|Saga of the Archmage|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|12|
+|Class limit|**Sorcerer** [12], |
 |Requirement|Sorcerer|
 |Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-2799.0|

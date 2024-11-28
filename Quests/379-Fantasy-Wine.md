@@ -1,7 +1,7 @@
 ﻿## Info
 |379|Fantasy Wine|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|20 - 25|
 |Class limit||
 |Requirement|No Requirements|

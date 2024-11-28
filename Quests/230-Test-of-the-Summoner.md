@@ -1,9 +1,9 @@
 ﻿## Info
 |230|Test of the Summoner|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|11;26;39|
+|Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], |
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard|
 |Area|Gludio Territory [30]|
 |Start position|-81199.0;151904.0;-3118.0|

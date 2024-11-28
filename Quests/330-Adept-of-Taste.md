@@ -1,7 +1,7 @@
 ﻿## Info
 |330|Adept of Taste|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|24 - 34|
 |Class limit||
 |Requirement|No Requirements|

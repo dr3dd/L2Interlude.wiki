@@ -1,7 +1,7 @@
 ﻿## Info
 |609|Magical Power of Water - Part 1|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Ketra Orc's Alliance – Level 2 or Higher|

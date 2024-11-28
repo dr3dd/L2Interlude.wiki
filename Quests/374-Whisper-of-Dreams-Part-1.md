@@ -1,7 +1,7 @@
 ﻿## Info
 |374|Whisper of Dreams, Part 1|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|56 - 66|
 |Class limit||
 |Requirement|No Requirements|

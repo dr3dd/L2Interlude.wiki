@@ -1,9 +1,9 @@
 ﻿## Info
 |225|Test of the Searcher|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|7;22;35;54|
+|Class limit|**Rogue** [7], **Scout** [22], **Assassin** [35], **Scavenger** [54], |
 |Requirement|Rogue, Elven Scout, Assassin, Scavenger|
 |Area|Aden Territory [97]|
 |Start position|119472.0;77835.0;-2243.0|

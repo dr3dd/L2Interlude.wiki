@@ -1,9 +1,9 @@
 ﻿## Info
 |415|Path to a Monk|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|44|
+|Class limit|**Orc Fighter** [44], |
 |Requirement|Orc Fighter|
 |Area|Schuttgart Territory [138]|
 |Start position|-44624.0;-111873.0;-238.0|

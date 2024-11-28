@@ -1,7 +1,7 @@
 ﻿## Info
 |354|Conquest of Alligator Island|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|38 - 49|
 |Class limit||
 |Requirement|No Requirements|

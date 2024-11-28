@@ -1,7 +1,7 @@
 ﻿## Info
 |20|Bring Up With Love|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|65 +|
 |Class limit||
 |Requirement|No Requirements|

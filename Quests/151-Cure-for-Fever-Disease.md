@@ -1,7 +1,7 @@
 ﻿## Info
 |151|Cure for Fever Disease|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|

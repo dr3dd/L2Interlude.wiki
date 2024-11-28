@@ -1,7 +1,7 @@
 ﻿## Info
 |375|Whisper of Dreams, Part 2|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|60 - 74|
 |Class limit||
 |Requirement|Mysterious Stone|

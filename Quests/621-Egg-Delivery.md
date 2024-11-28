@@ -1,7 +1,7 @@
 ﻿## Info
 |621|Egg Delivery|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|68 - 73|
 |Class limit||
 |Requirement|No Requirements|

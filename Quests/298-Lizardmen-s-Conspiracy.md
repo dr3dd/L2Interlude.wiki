@@ -1,7 +1,7 @@
 ﻿## Info
 |298|Lizardmen's Conspiracy|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|25 - 34|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |112|Walk of Fate|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|20 - 36|
 |Class limit||
 |Requirement|No Requirements|

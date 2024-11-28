@@ -1,7 +1,7 @@
 ﻿## Info
 |604|Daimon the White-Eyed - Part 2|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|73 - 78|
 |Class limit||
 |Requirement|Completion of "Daimon the White-Eyed - Part 1" quest. Unfinished Bead of Summoning|

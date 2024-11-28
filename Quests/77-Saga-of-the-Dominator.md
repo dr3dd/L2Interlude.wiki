@@ -1,9 +1,9 @@
 ﻿## Info
 |77|Saga of the Dominator|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|51|
+|Class limit|**Overlord** [51], |
 |Requirement|Overlord|
 |Area|Rune Territory [200]|
 |Start position|38432.0;-49184.0;-1105.0|

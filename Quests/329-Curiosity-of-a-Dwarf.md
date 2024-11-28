@@ -1,7 +1,7 @@
 ﻿## Info
 |329|Curiosity of a Dwarf|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|33 - 38|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |33|Make a Pair of Dress Shoes|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|

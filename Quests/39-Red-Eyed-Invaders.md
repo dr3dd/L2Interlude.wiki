@@ -1,7 +1,7 @@
 ﻿## Info
 |39|Red-Eyed Invaders|
 |-|-|
-|Type|1|
+|Type|Одноразовый [1]|
 |Level limit|20 - 28|
 |Class limit||
 |Requirement|No Requirements|

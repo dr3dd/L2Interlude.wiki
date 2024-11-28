@@ -1,9 +1,9 @@
 ﻿## Info
 |74|Saga of the Dreadnoughts|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|3|
+|Class limit|**Warlord** [3], |
 |Requirement|Warlord|
 |Area|Aden Territory [97]|
 |Start position|148960.0;25120.0;-2121.0|

@@ -1,7 +1,7 @@
 ﻿## Info
 |655|A Grand Plan for Taming Wild Beasts|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Over Clan Level 4, 1hour before the Clan Hall War|

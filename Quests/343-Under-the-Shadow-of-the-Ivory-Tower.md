@@ -1,9 +1,9 @@
 ﻿## Info
 |343|Under the Shadow of the Ivory Tower|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|40 - 47|
-|Class limit|11;26;39;12;13;14;27;28;40;41|
+|Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], **Sorcerer** [12], **Necromancer** [13], **Warlock** [14], **Spellsinger** [27], **Elemental Summoner** [28], **Spell Howler** [40], **Phantom Summoner** [41], |
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard, SOrcerer/ss, Necromancer, Warlock, Spellsinger, Elemental Summoner, Spellhowler, Phantom Summoner|
 |Area|Giran Territory [16]|
 |Start position|105792.0;114290.0;-3136.0|

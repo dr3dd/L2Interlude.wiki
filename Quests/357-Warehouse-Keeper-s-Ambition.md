@@ -1,7 +1,7 @@
 ﻿## Info
 |357|Warehouse Keeper's Ambition|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|47 - 57|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |602|Shadow of Light|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|68 - 75|
 |Class limit||
 |Requirement|No Requirements|

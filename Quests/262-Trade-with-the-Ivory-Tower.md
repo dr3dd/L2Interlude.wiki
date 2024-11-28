@@ -1,7 +1,7 @@
 ﻿## Info
 |262|Trade with the Ivory Tower|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|8 - 16|
 |Class limit||
 |Requirement|No Requirements|

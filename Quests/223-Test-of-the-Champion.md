@@ -1,9 +1,9 @@
 ﻿## Info
 |223|Test of the Champion|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|1;45|
+|Class limit|**Warrior** [1], **Raider** [45], |
 |Requirement|Warrior, Orc Raider|
 |Area|Giran Territory [16]|
 |Start position|79253.0;147049.0;-3529.0|

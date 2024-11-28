@@ -1,9 +1,9 @@
 ﻿## Info
 |95|Saga of the Hell Knight|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|6|
+|Class limit|**Dark Avenger** [6], |
 |Requirement|Dark Avenger|
 |Area|Giran Territory [16]|
 |Start position|104840.0;113260.0;-3190.0|

@@ -1,7 +1,7 @@
 ﻿## Info
 |123|The Leader and the Follower|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 - 40|
 |Class limit||
 |Requirement|A Sponsored Member of the Clan Academy|

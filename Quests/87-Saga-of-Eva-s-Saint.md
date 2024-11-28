@@ -1,9 +1,9 @@
 ﻿## Info
 |87|Saga of Eva's Saint|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|30|
+|Class limit|**Elder** [30], |
 |Requirement|Elven Elder|
 |Area|Oren Territory [67]|
 |Start position|83634.0;52927.0;-1443.0|

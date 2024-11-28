@@ -1,7 +1,7 @@
 ﻿## Info
 |385|Yoke of the Past|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|20 - 75|
 |Class limit||
 |Requirement|No Requirements|

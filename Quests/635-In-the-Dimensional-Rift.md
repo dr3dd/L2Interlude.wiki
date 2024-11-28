@@ -1,7 +1,7 @@
 ﻿## Info
 |635|In the Dimensional Rift|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|20 +|
 |Class limit||
 |Requirement|No Requirements|

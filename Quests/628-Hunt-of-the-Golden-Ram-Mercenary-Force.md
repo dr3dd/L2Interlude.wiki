@@ -1,7 +1,7 @@
 ﻿## Info
 |628|Hunt of the Golden Ram Mercenary Force|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|66 - 78|
 |Class limit||
 |Requirement|No Requirements|

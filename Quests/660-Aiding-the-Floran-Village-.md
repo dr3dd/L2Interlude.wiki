@@ -1,7 +1,7 @@
 ﻿## Info
 |660|Aiding the Floran Village.|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|

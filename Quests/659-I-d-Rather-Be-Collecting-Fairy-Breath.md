@@ -1,7 +1,7 @@
 ﻿## Info
 |659|I'd Rather Be Collecting Fairy Breath|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|26 +|
 |Class limit||
 |Requirement|No Requirements|

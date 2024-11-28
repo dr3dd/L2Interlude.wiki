@@ -1,9 +1,9 @@
 ﻿## Info
 |222|Test of the Duelist|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|1;19;32;47|
+|Class limit|**Warrior** [1], **Elf Knight** [19], **Palus Knight** [32], **Monk** [47], |
 |Requirement|Warrior, Elven Knight, Palus Knight, Orc Monk|
 |Area|Oren Territory [67]|
 |Start position|79610.0;56717.0;-1510.0|

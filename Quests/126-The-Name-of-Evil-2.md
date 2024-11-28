@@ -1,7 +1,7 @@
 ﻿## Info
 |126|The Name of Evil – 2|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|77 +|
 |Class limit||
 |Requirement|Completion of "The Name of Evil – 1" Quest|

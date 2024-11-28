@@ -1,7 +1,7 @@
 ﻿## Info
 |338|Alligator  Hunter|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|40 - 47|
 |Class limit||
 |Requirement|No Requirements|

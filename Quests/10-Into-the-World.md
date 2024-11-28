@@ -1,9 +1,9 @@
 ﻿## Info
 |10|Into the World|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 10|
-|Class limit|53;54;55;56;57;117;118|
+|Class limit|**Dwarf Fighter** [53], **Scavenger** [54], **Bounty Hunter** [55], **Artisan** [56], **Warsmith** [57], **Fortune Seeker** [117], **Maestro** [118], |
 |Requirement|Dwarf|
 |Area|Schuttgart Territory [138]|
 |Start position|116016.0;-178615.0;-948.0|

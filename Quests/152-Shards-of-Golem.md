@@ -1,7 +1,7 @@
 ﻿## Info
 |152|Shards of Golem|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|10 - 17|
 |Class limit||
 |Requirement|No Requirements|

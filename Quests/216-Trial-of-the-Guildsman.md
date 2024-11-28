@@ -1,9 +1,9 @@
 ﻿## Info
 |216|Trial of the Guildsman|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|35 +|
-|Class limit|54;56|
+|Class limit|**Scavenger** [54], **Artisan** [56], |
 |Requirement|Scavenger, Artisan|
 |Area|Giran Territory [16]|
 |Start position|83264.0;146602.0;-3464.0|

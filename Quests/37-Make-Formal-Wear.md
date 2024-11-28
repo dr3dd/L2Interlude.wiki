@@ -1,7 +1,7 @@
 ﻿## Info
 |37|Make Formal Wear|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|60 +|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |110|To the Primeval Isle|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|

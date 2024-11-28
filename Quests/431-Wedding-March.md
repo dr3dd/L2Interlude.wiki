@@ -1,7 +1,7 @@
 ﻿## Info
 |431|Wedding March|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|38 - 43|
 |Class limit||
 |Requirement|No Requirements|

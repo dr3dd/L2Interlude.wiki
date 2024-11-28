@@ -1,9 +1,9 @@
 ﻿## Info
 |212|Trial of Duty|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|35 +|
-|Class limit|4;19;32|
+|Class limit|**Human Knight** [4], **Elf Knight** [19], **Palus Knight** [32], |
 |Requirement|Human Knight, Elven Knight, Palus Knight|
 |Area|Giran Territory [16]|
 |Start position|85655.0;146471.0;-3399.0|

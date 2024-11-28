@@ -1,7 +1,7 @@
 ﻿## Info
 |653|Wild Maiden|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|36 +|
 |Class limit||
 |Requirement|No Requirements|

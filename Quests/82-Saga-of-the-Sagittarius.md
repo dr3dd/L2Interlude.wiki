@@ -1,9 +1,9 @@
 ﻿## Info
 |82|Saga of the Sagittarius|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|9|
+|Class limit|**Hawkeye** [9], |
 |Requirement|Hawkeye|
 |Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|

@@ -1,7 +1,7 @@
 ﻿## Info
 |297|Gatekeeper's Favor|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|15 - 21|
 |Class limit||
 |Requirement|No Requirements|

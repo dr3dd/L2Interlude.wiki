@@ -1,9 +1,9 @@
 ﻿## Info
 |71|Saga of Eva's Templar|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|20|
+|Class limit|**Temple Knight** [20], |
 |Requirement|Temple Knight|
 |Area|Aden Territory [97]|
 |Start position|148960.0;25408.0;-2121.0|

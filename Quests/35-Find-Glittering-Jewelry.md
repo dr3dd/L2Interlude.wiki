@@ -1,7 +1,7 @@
 ﻿## Info
 |35|Find Glittering Jewelry|
 |-|-|
-|Type|1|
+|Type|Одноразовый [1]|
 |Level limit|60 +|
 |Class limit||
 |Requirement|The character must have the "Make Formal Wear" quest.|

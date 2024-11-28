@@ -1,7 +1,7 @@
 ﻿## Info
 |171|Acts of Evil|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|27 - 32|
 |Class limit||
 |Requirement|No Requirements|

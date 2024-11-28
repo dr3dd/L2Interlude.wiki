@@ -1,7 +1,7 @@
 ﻿## Info
 |661|Making the Harvest Grounds Safe|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|21 +|
 |Class limit||
 |Requirement|No Requirements|

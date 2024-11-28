@@ -1,9 +1,9 @@
 ﻿## Info
 |78|Saga of the Doomcryer|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|52|
+|Class limit|**Warcryer** [52], |
 |Requirement|Warcryer|
 |Area|Rune Territory [200]|
 |Start position|38432.0;-49184.0;-1105.0|

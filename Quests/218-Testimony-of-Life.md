@@ -1,9 +1,9 @@
 ﻿## Info
 |218|Testimony of Life|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|37 +|
-|Class limit|19;22;26;29|
+|Class limit|**Elf Knight** [19], **Scout** [22], **Elf Wizard** [26], **Oracle** [29], |
 |Requirement|Elven Knight, Elven Scout, Elven Wizard, Elven Oracle|
 |Area|Dion Territory [1]|
 |Start position|19472.0;144334.0;-3088.0|

@@ -1,9 +1,9 @@
 ﻿## Info
 |407|Path to an Elven Scout|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|18|
+|Class limit|**Elf Fighter** [18], |
 |Requirement|Elven Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-13693.0;122583.0;-3103.0|

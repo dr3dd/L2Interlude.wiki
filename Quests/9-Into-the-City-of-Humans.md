@@ -1,9 +1,9 @@
 ﻿## Info
 |9|Into the City of Humans|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 10|
-|Class limit|44;45;46;47;48;49;50;51;52;113;114;115;116|
+|Class limit|**Orc Fighter** [44], **Raider** [45], **Destroyer** [46], **Monk** [47], **Tyrant** [48], **Orc Mage** [49], **Shaman** [50], **Overlord** [51], **Warcryer** [52], **Titan** [113], **Grand Khauatari** [114], **Dominator** [115], **Doomcryer** [116], |
 |Requirement|Orc|
 |Area|Schuttgart Territory [138]|
 |Start position|-45731.0;-113844.0;-237.0|

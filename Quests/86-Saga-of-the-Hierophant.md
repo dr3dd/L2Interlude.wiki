@@ -1,9 +1,9 @@
 ﻿## Info
 |86|Saga of the Hierophant|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|17|
+|Class limit|**Human Prophet** [17], |
 |Requirement|Prophet|
 |Area|Oren Territory [67]|
 |Start position|83634.0;52927.0;-1443.0|

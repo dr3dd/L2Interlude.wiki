@@ -1,7 +1,7 @@
 ﻿## Info
 |31|Secret Buried in the Swamp|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|66 - 76|
 |Class limit||
 |Requirement|No Requirements|

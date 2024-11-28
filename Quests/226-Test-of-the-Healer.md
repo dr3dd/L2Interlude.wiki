@@ -1,9 +1,9 @@
 ﻿## Info
 |226|Test of the Healer|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|4;19;15;29|
+|Class limit|**Human Knight** [4], **Elf Knight** [19], **Cleric** [15], **Oracle** [29], |
 |Requirement|Human Knight, Elven Knight, Cleric, Oracle|
 |Area|Giran Territory [16]|
 |Start position|85829.0;148365.0;-3392.0|

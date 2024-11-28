@@ -1,7 +1,7 @@
 ﻿## Info
 |28|Chest caught with a bait of icy air.|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|36 - 38|
 |Class limit||
 |Requirement|Completion of "O'Fulle's Special Bait" quest|

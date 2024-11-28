@@ -1,9 +1,9 @@
 ﻿## Info
 |221|Testimony of Prosperity|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|37 +|
-|Class limit|54;56|
+|Class limit|**Scavenger** [54], **Artisan** [56], |
 |Requirement|Scavenger, Artisan|
 |Area|Giran Territory [16]|
 |Start position|83263.0;146736.0;-3464.0|

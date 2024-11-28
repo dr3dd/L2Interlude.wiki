@@ -1,9 +1,9 @@
 ﻿## Info
 |79|Saga of the Adventurer|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|8|
+|Class limit|**Treasure Hunter** [8], |
 |Requirement|No Requirements|
 |Area|Aden Territory [97]|
 |Start position|117536.0;77264.0;-2592.0|

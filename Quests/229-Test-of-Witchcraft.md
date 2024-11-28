@@ -1,9 +1,9 @@
 ﻿## Info
 |229|Test of Witchcraft|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|11;26;39|
+|Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], |
 |Requirement|Human Knight, Wizard, Palus Knight|
 |Area|Giran Territory [16]|
 |Start position|69976.0;109692.0;-3702.0|

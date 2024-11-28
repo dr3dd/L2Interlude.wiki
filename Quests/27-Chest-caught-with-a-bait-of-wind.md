@@ -1,7 +1,7 @@
 ﻿## Info
 |27|Chest caught with a bait of wind|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|27 - 29|
 |Class limit||
 |Requirement|Completion of "Lanosco's Special Bait" quest.|

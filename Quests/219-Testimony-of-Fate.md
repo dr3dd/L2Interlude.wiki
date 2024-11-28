@@ -1,9 +1,9 @@
 ﻿## Info
 |219|Testimony of Fate|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|37 +|
-|Class limit|32;35;39;42|
+|Class limit|**Palus Knight** [32], **Assassin** [35], **DarkElf Wizard** [39], **Shillien Oracle** [42], |
 |Requirement|Palus Knight, Assassin, Dark Wizard, Shillien Oracle|
 |Area|Giran Territory [16]|
 |Start position|78928.0;149041.0;-3596.0|

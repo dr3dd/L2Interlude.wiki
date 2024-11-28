@@ -1,9 +1,9 @@
 ﻿## Info
 |214|Trial of the Scholar|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|35 +|
-|Class limit|11;26;39|
+|Class limit|**Human Wizard** [11], **Elf Wizard** [26], **DarkElf Wizard** [39], |
 |Requirement|Human Wizard, Elven Wizard, Dark Wizard|
 |Area|Dion Territory [1]|
 |Start position|16427.0;142131.0;-2688.0|

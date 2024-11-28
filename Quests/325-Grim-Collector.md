@@ -1,7 +1,7 @@
 ﻿## Info
 |325|Grim Collector|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|15 - 26|
 |Class limit||
 |Requirement|No Requirements|

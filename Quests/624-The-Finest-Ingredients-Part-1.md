@@ -1,7 +1,7 @@
 ﻿## Info
 |624|The Finest Ingredients - Part 1|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|

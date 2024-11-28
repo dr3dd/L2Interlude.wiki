@@ -1,9 +1,9 @@
 ﻿## Info
 |83|Saga of the Moonlight Sentinel|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|24|
+|Class limit|**Silver Ranger** [24], |
 |Requirement|Silver Ranger|
 |Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|

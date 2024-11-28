@@ -1,7 +1,7 @@
 ﻿## Info
 |43|Help the Sister!|
 |-|-|
-|Type|1|
+|Type|Одноразовый [1]|
 |Level limit|26 +|
 |Class limit||
 |Requirement|No Requirements|

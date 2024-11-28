@@ -1,7 +1,7 @@
 ﻿## Info
 |295|Dreaming of the Skies|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|11 - 15|
 |Class limit||
 |Requirement|No Requirements|

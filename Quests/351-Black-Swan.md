@@ -1,7 +1,7 @@
 ﻿## Info
 |351|Black Swan|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|32 - 36|
 |Class limit||
 |Requirement|No Requirements|

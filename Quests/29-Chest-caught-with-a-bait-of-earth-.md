@@ -1,7 +1,7 @@
 ﻿## Info
 |29|Chest caught with a bait of earth. |
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|48 - 50|
 |Class limit||
 |Requirement|Completion of "Willie's Special Bait" quest|

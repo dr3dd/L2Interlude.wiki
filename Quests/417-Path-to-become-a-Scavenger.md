@@ -1,9 +1,9 @@
 ﻿## Info
 |417|Path to become a Scavenger|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|53|
+|Class limit|**Dwarf Fighter** [53], |
 |Requirement|Dwarven Fighter|
 |Area|Schuttgart Territory [138]|
 |Start position|115618.0;-183265.0;-1483.0|

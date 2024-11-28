@@ -1,7 +1,7 @@
 ﻿## Info
 |625|The Finest Ingredients - Part 2|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|Completion of the "The Finest Ingredients - Part 1" quest.|

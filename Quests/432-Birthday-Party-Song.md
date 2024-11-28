@@ -1,7 +1,7 @@
 ﻿## Info
 |432|Birthday Party Song|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|31 - 36|
 |Class limit||
 |Requirement|No Requirements|

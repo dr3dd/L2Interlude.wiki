@@ -1,7 +1,7 @@
 ﻿## Info
 |372|Legacy of Insolence|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|59 - 75|
 |Class limit||
 |Requirement|No Requirements|

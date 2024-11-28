@@ -1,9 +1,9 @@
 ﻿## Info
 |94|Saga of the Soultaker|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|13|
+|Class limit|**Necromancer** [13], |
 |Requirement|Necromancer|
 |Area|Giran Territory [16]|
 |Start position|105745.0;114255.0;-3136.0|

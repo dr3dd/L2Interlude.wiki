@@ -1,7 +1,7 @@
 ﻿## Info
 |156|Millennium Love|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|15 - 19|
 |Class limit||
 |Requirement|No Requirements|

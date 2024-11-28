@@ -1,9 +1,9 @@
 ﻿## Info
 |6|Step into the Future|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 10|
-|Class limit|0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;88;89;90;91;92;93;94;95;96;97;98;99|
+|Class limit|**Human Fighter** [0], **Warrior** [1], **Gladiator** [2], **Warlord** [3], **Human Knight** [4], **Paladin** [5], **Dark Avenger** [6], **Rogue** [7], **Treasure Hunter** [8], **Hawkeye** [9], **Human Mage** [10], **Human Wizard** [11], **Sorcerer** [12], **Necromancer** [13], **Warlock** [14], **Cleric** [15], **Bishop** [16], **Human Prophet** [17], **Duelist** [88], **DreadNought** [89], **Phoenix Knight** [90], **Hell Knight** [91], **Sagittarius** [92], **Adventurer** [93], **Archmage** [94], **Soultaker** [95], **Arcana Lord** [96], **Cardinal** [97], **Hierophant** [98], **Eva Templar** [99], |
 |Requirement|Human|
 |Area|Gludio Territory [30]|
 |Start position|-84108.0;244604.0;-3729.0|

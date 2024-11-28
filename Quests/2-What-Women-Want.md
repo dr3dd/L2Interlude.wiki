@@ -1,9 +1,9 @@
 ﻿## Info
 |2|What Women Want|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|2 - 5|
-|Class limit|0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;88;89;90;91;92;93;94;95;96;97;98;99;18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
+|Class limit|**Human Fighter** [0], **Warrior** [1], **Gladiator** [2], **Warlord** [3], **Human Knight** [4], **Paladin** [5], **Dark Avenger** [6], **Rogue** [7], **Treasure Hunter** [8], **Hawkeye** [9], **Human Mage** [10], **Human Wizard** [11], **Sorcerer** [12], **Necromancer** [13], **Warlock** [14], **Cleric** [15], **Bishop** [16], **Human Prophet** [17], **Duelist** [88], **DreadNought** [89], **Phoenix Knight** [90], **Hell Knight** [91], **Sagittarius** [92], **Adventurer** [93], **Archmage** [94], **Soultaker** [95], **Arcana Lord** [96], **Cardinal** [97], **Hierophant** [98], **Eva Templar** [99], **Elf Fighter** [18], **Elf Knight** [19], **Temple Knight** [20], **Swordsinger** [21], **Scout** [22], **Plains Walker** [23], **Silver Ranger** [24], **Elf Mage** [25], **Elf Wizard** [26], **Spellsinger** [27], **Elemental Summoner** [28], **Oracle** [29], **Elder** [30], **Sword Muse** [100], **Wind Rider** [101], **Moonlight Sentinel** [102], **Mystic Muse** [103], **Elemental Master** [104], **Eva Saint** [105], |
 |Requirement|Elf, Human|
 |Area|Oren Territory [67]|
 |Start position|42978.0;49115.0;-2994.0|

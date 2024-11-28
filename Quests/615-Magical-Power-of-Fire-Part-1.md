@@ -1,7 +1,7 @@
 ﻿## Info
 |615|Magical Power of Fire - Part 1|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Varka Silenos' Alliance – Level 2 or Higher|

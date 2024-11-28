@@ -1,7 +1,7 @@
 ﻿## Info
 |24|Inhabitants of the Forest of the Dead|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|65 +|
 |Class limit||
 |Requirement|Completion of "Lidia's Heart" quest.|

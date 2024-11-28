@@ -1,9 +1,9 @@
 ﻿## Info
 |215|Trial of the Pilgrim|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|35 +|
-|Class limit|15;29;42;50|
+|Class limit|**Cleric** [15], **Oracle** [29], **Shillien Oracle** [42], **Shaman** [50], |
 |Requirement|Cleric, Elven Oracle, Shillien Oracle, Orc Shaman|
 |Area|Gludio Territory [30]|
 |Start position|-85002.0;105749.0;-3593.0|

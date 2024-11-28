@@ -1,9 +1,9 @@
 ﻿## Info
 |406|Path to an Elven Knight|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|18|
+|Class limit|**Elf Fighter** [18], |
 |Requirement|Elven Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-13440.0;122643.0;-3103.0|

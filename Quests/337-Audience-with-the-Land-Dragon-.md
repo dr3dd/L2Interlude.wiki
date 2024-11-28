@@ -1,7 +1,7 @@
 ﻿## Info
 |337|Audience with the Land Dragon |
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|50 - 64|
 |Class limit||
 |Requirement|No Requirements|

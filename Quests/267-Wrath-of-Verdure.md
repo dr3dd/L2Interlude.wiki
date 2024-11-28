@@ -1,9 +1,9 @@
 ﻿## Info
 |267|Wrath of Verdure|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|4 - 9|
-|Class limit|18;19;20;21;22;23;24;25;26;27;28;29;30;100;101;102;103;104;105|
+|Class limit|**Elf Fighter** [18], **Elf Knight** [19], **Temple Knight** [20], **Swordsinger** [21], **Scout** [22], **Plains Walker** [23], **Silver Ranger** [24], **Elf Mage** [25], **Elf Wizard** [26], **Spellsinger** [27], **Elemental Summoner** [28], **Oracle** [29], **Elder** [30], **Sword Muse** [100], **Wind Rider** [101], **Moonlight Sentinel** [102], **Mystic Muse** [103], **Elemental Master** [104], **Eva Saint** [105], |
 |Requirement|Elf|
 |Area|Oren Territory [67]|
 |Start position|50592.0;54896.0;-3376.0|

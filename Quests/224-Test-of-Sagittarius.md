@@ -1,9 +1,9 @@
 ﻿## Info
 |224|Test of Sagittarius|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|39 +|
-|Class limit|7;22;35|
+|Class limit|**Rogue** [7], **Scout** [22], **Assassin** [35], |
 |Requirement|Rogue, Elven Scout, Assassin|
 |Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|

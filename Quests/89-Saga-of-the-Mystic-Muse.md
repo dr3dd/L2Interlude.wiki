@@ -1,9 +1,9 @@
 ﻿## Info
 |89|Saga of the Mystic Muse|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|27|
+|Class limit|**Spellsinger** [27], |
 |Requirement|Spellsinger|
 |Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-2285.0|

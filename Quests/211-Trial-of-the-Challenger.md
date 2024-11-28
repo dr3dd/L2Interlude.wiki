@@ -1,9 +1,9 @@
 ﻿## Info
 |211|Trial of the Challenger|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|35 +|
-|Class limit|1;19;32;47;45|
+|Class limit|**Warrior** [1], **Elf Knight** [19], **Palus Knight** [32], **Monk** [47], **Raider** [45], |
 |Requirement|Warrior, Elven Knight, Palus Knight, Orc Monk, Orc Raider |
 |Area|Dion Territory [1]|
 |Start position|19831.0;144514.0;-3098.0|

@@ -1,9 +1,9 @@
 ﻿## Info
 |418|Path to an Artisan|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|53|
+|Class limit|**Dwarf Fighter** [53], |
 |Requirement|Dwarven Fighter|
 |Area|Schuttgart Territory [138]|
 |Start position|115271.0;-182692.0;-1445.0|

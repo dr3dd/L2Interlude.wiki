@@ -1,9 +1,9 @@
 ﻿## Info
 |410|Path to a Palus Knight|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|31|
+|Class limit|**DarkElf Fighter** [31], |
 |Requirement|Dark Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-12791.0;123259.0;-3102.0|

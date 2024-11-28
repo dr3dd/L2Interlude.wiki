@@ -1,7 +1,7 @@
 ﻿## Info
 |328|Sense for Business|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|21 - 32|
 |Class limit||
 |Requirement|No Requirements|

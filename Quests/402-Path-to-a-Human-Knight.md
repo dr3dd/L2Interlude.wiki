@@ -1,9 +1,9 @@
 ﻿## Info
 |402|Path to a Human Knight|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|0|
+|Class limit|**Human Fighter** [0], |
 |Requirement|Human Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-82437.0;150282.0;-3129.0|

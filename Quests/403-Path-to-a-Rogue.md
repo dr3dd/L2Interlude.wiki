@@ -1,9 +1,9 @@
 ﻿## Info
 |403|Path to a Rogue|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|0|
+|Class limit|**Human Fighter** [0], |
 |Requirement|Human Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-85019.0;152887.0;-3178.0|

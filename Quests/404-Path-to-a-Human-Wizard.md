@@ -1,9 +1,9 @@
 ﻿## Info
 |404|Path to a Human Wizard|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|10|
+|Class limit|**Human Mage** [10], |
 |Requirement|Human Mystic|
 |Area|Gludio Territory [30]|
 |Start position|-80430.0;150694.0;-3040.0|

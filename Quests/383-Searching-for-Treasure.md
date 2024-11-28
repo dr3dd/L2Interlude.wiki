@@ -1,7 +1,7 @@
 ﻿## Info
 |383|Searching for Treasure|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|42 - 50|
 |Class limit||
 |Requirement|Pirate's Treasure Map|

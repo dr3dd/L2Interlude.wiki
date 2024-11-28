@@ -1,7 +1,7 @@
 ﻿## Info
 |503|Pursuit of Clan Ambition!|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit| +|
 |Class limit||
 |Requirement|Clan Leader, Clan Level 4|

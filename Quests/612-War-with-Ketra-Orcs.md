@@ -1,7 +1,7 @@
 ﻿## Info
 |612|War with Ketra Orcs|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Mark of Varka's Alliance – Level 1 or higher.|

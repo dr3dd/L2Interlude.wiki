@@ -1,7 +1,7 @@
 ﻿## Info
 |116|Beyond the Hills of Winter|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|30 +|
 |Class limit||
 |Requirement|No Requirements|

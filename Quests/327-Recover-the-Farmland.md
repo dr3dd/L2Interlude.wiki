@@ -1,7 +1,7 @@
 ﻿## Info
 |327|Recover the Farmland|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|25 - 34|
 |Class limit||
 |Requirement|No Requirements|

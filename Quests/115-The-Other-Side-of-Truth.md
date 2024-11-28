@@ -1,7 +1,7 @@
 ﻿## Info
 |115|The Other Side of Truth|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|53 - 63|
 |Class limit||
 |Requirement|No Requirements|

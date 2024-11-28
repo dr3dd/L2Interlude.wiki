@@ -1,7 +1,7 @@
 ﻿## Info
 |359|For Sleepless Deadmen|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|60 - 67|
 |Class limit||
 |Requirement|No Requirements|

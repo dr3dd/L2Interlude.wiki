@@ -1,9 +1,9 @@
 ﻿## Info
 |408|Path to an Elven Wizard|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|25|
+|Class limit|**Elf Mage** [25], |
 |Requirement|Elven Mystic|
 |Area|Oren Territory [67]|
 |Start position|43673.0;49683.0;-3046.0|

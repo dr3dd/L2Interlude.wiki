@@ -1,7 +1,7 @@
 ﻿## Info
 |652|An Aged Ex-Adventurer|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|46 +|
 |Class limit||
 |Requirement|No Requirements|

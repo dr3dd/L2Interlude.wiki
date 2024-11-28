@@ -1,9 +1,9 @@
 ﻿## Info
 |92|Saga of the Elemental Master |
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|28|
+|Class limit|**Elemental Summoner** [28], |
 |Requirement|Elemental Summoner|
 |Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-2285.0|

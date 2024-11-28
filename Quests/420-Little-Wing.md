@@ -1,7 +1,7 @@
 ﻿## Info
 |420|Little Wing|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|35 +|
 |Class limit||
 |Requirement|No Requirements|

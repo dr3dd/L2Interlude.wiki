@@ -1,9 +1,9 @@
 ﻿## Info
 |168|Deliver Supplies|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 6|
-|Class limit|31;32;33;34;35;36;37;38;39;40;41;42;43;106;107;108;109;110;111;112|
+|Class limit|**DarkElf Fighter** [31], **Palus Knight** [32], **Shillien Knight** [33], **Bladedancer** [34], **Assassin** [35], **Abyss Walker** [36], **Phantom Ranger** [37], **DarkElf Mage** [38], **DarkElf Wizard** [39], **Spell Howler** [40], **Phantom Summoner** [41], **Shillien Oracle** [42], **Shillien Elder** [43], **Shillien Templar** [106], **Spectral Dancer** [107], **Ghost Hunter** [108], **Ghost Sentinel** [109], **Storm Screamer** [110], **Spectral Master** [111], **Shillen Saint** [112], |
 |Requirement|Dark Elf|
 |Area|Oren Territory [67]|
 |Start position|17102.0;13002.0;-3743.0|

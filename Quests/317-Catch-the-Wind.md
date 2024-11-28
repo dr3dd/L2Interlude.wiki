@@ -1,7 +1,7 @@
 ﻿## Info
 |317|Catch the Wind|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|18 - 23|
 |Class limit||
 |Requirement|No Requirements|

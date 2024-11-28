@@ -1,7 +1,7 @@
 ﻿## Info
 |643|Rise and Fall of the Elroki Tribe|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|75 +|
 |Class limit||
 |Requirement|No requirements|

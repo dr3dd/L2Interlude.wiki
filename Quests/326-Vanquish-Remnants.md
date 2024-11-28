@@ -1,7 +1,7 @@
 ﻿## Info
 |326|Vanquish Remnants|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|21 - 30|
 |Class limit||
 |Requirement|No Requirements|

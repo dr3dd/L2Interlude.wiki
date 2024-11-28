@@ -1,9 +1,9 @@
 ﻿## Info
 |217|Testimony of Trust|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|37 +|
-|Class limit|1;4;7;11;15|
+|Class limit|**Warrior** [1], **Human Knight** [4], **Rogue** [7], **Human Wizard** [11], **Cleric** [15], |
 |Requirement|Warrior, Human Knight, Rogue, Human Wizard, Cleric|
 |Area|Oren Territory [67]|
 |Start position|83634.0;52927.0;-1443.0|

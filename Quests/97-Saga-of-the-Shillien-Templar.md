@@ -1,9 +1,9 @@
 ﻿## Info
 |97|Saga of the Shillien Templar|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|33|
+|Class limit|**Shillien Knight** [33], |
 |Requirement|Shillien Knight|
 |Area|Giran Territory [16]|
 |Start position|106608.0;113296.0;-3193.0|

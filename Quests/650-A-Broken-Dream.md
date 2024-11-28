@@ -1,7 +1,7 @@
 ﻿## Info
 |650|A Broken Dream|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|39 +|
 |Class limit||
 |Requirement|Completion of the "Ocean of Distant Stars" quest|

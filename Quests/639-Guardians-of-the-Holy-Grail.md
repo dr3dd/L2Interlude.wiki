@@ -1,7 +1,7 @@
 ﻿## Info
 |639|Guardians of the Holy Grail|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|73 - 80|
 |Class limit||
 |Requirement|No Requirements|

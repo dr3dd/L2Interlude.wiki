@@ -1,7 +1,7 @@
 ﻿## Info
 |606|War with Varka Silenos|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|Mark of Ketra's Alliance – Level 1 or higher.|

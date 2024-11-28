@@ -1,9 +1,9 @@
 ﻿## Info
 |84|Saga of the Ghost Sentinel|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|37|
+|Class limit|**Phantom Ranger** [37], |
 |Requirement|Phantom Ranger|
 |Area|Aden Territory [97]|
 |Start position|117598.0;77264.0;-2585.0|

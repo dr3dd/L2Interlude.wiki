@@ -1,7 +1,7 @@
 ﻿## Info
 |360|Plunder Their Supplies|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|52 - 59|
 |Class limit||
 |Requirement|No Requirements|

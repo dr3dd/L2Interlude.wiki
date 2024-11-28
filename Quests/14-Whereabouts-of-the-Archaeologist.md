@@ -1,7 +1,7 @@
 ﻿## Info
 |14|Whereabouts of the Archaeologist|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|

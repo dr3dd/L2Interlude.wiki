@@ -1,9 +1,9 @@
 ﻿## Info
 |100|Saga of the Maestro|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|57|
+|Class limit|**Warsmith** [57], |
 |Requirement|Warsmith|
 |Area|Rune Territory [200]|
 |Start position|45184.0;-48624.0;-800.0|

@@ -1,7 +1,7 @@
 ﻿## Info
 |11|Secret Meeting With Ketra Orcs|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|

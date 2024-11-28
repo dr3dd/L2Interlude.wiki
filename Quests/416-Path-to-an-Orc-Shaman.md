@@ -1,9 +1,9 @@
 ﻿## Info
 |416|Path to an Orc Shaman|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|49|
+|Class limit|**Orc Mage** [49], |
 |Requirement|Orc Mystic|
 |Area|Schuttgart Territory [138]|
 |Start position|-45328.0;-114736.0;-237.0|

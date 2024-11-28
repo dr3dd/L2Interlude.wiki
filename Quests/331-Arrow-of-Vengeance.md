@@ -1,7 +1,7 @@
 ﻿## Info
 |331|Arrow of Vengeance|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|32 - 39|
 |Class limit||
 |Requirement|No Requirements|

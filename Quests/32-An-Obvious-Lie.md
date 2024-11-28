@@ -1,7 +1,7 @@
 ﻿## Info
 |32|An Obvious Lie|
 |-|-|
-|Type|1|
+|Type|Одноразовый [1]|
 |Level limit|45 +|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |125|The Name of Evil – 1|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
 |Class limit||
 |Requirement|Completion of "Meeting the Elroki" Quest|

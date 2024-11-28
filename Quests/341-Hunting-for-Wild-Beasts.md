@@ -1,7 +1,7 @@
 ﻿## Info
 |341|Hunting for Wild Beasts|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|20 - 24|
 |Class limit||
 |Requirement|No Requirements|

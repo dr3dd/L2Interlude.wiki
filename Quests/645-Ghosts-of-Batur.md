@@ -1,7 +1,7 @@
 ﻿## Info
 |645|Ghosts of Batur|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|23 - 36|
 |Class limit||
 |Requirement|No Requirements|

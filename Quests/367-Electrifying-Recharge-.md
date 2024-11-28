@@ -1,7 +1,7 @@
 ﻿## Info
 |367|Electrifying Recharge!|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|37 - 47|
 |Class limit||
 |Requirement|No Requirements|

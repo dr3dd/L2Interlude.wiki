@@ -1,7 +1,7 @@
 ﻿## Info
 |114|Resurrection of an Old Manager|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|49 - 58|
 |Class limit||
 |Requirement|Completion of the "Pavel the Giant" quest|

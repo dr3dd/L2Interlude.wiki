@@ -1,7 +1,7 @@
 ﻿## Info
 |336|Coins of Magic|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|40 - 60|
 |Class limit||
 |Requirement|No Requirements|

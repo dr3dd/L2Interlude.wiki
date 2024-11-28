@@ -1,7 +1,7 @@
 ﻿## Info
 |49|The Road Home|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|3 - 10|
 |Class limit||
 |Requirement|Traveler's Mark, Completion of the Into the World Quest|

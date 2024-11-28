@@ -1,9 +1,9 @@
 ﻿## Info
 |93|Saga of the Spectral Master|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|41|
+|Class limit|**Phantom Summoner** [41], |
 |Requirement|Phantom Summoner|
 |Area|Oren Territory [67]|
 |Start position|85675.0;15994.0;-1769.0|

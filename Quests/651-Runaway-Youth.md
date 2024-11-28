@@ -1,7 +1,7 @@
 ﻿## Info
 |651|Runaway Youth|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|26 +|
 |Class limit||
 |Requirement|No Requirements|

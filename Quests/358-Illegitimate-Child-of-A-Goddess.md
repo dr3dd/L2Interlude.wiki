@@ -1,7 +1,7 @@
 ﻿## Info
 |358|Illegitimate Child of A Goddess|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|63 - 67|
 |Class limit||
 |Requirement|No Requirements|

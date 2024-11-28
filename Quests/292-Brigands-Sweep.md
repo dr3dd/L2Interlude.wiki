@@ -1,9 +1,9 @@
 ﻿## Info
 |292|Brigands Sweep|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|5 - 18|
-|Class limit|53;54;55;56;57;117;118|
+|Class limit|**Dwarf Fighter** [53], **Scavenger** [54], **Bounty Hunter** [55], **Artisan** [56], **Warsmith** [57], **Fortune Seeker** [117], **Maestro** [118], |
 |Requirement|Dwarf|
 |Area|Schuttgart Territory [138]|
 |Start position|116190.0;-178441.0;-948.0|

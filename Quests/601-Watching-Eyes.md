@@ -1,7 +1,7 @@
 ﻿## Info
 |601|Watching Eyes|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|71 - 78|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,9 +1,9 @@
 ﻿## Info
 |412|Path to a Dark Wizard|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|38|
+|Class limit|**DarkElf Mage** [38], |
 |Requirement|Dark Mystic|
 |Area|Oren Territory [67]|
 |Start position|-44225.0;79721.0;-3652.0|

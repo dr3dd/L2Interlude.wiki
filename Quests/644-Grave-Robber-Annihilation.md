@@ -1,7 +1,7 @@
 ﻿## Info
 |644|Grave Robber Annihilation|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|20 - 33|
 |Class limit||
 |Requirement|No Requirements|

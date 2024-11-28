@@ -1,7 +1,7 @@
 ﻿## Info
 |605|Alliance with Ketra Orcs|
 |-|-|
-|Type|0|
+|Type|Повторяющийся [0]|
 |Level limit|74 - 80|
 |Class limit||
 |Requirement|No Requirements|

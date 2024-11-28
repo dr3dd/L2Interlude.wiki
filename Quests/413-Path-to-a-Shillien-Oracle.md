@@ -1,9 +1,9 @@
 ﻿## Info
 |413|Path to a Shillien Oracle|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|38|
+|Class limit|**DarkElf Mage** [38], |
 |Requirement|Dark Mystic|
 |Area|Gludio Territory [30]|
 |Start position|-12503.0;123054.0;-3102.0|

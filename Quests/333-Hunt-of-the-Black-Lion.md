@@ -1,7 +1,7 @@
 ﻿## Info
 |333|Hunt of the Black Lion|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|25 - 39|
 |Class limit||
 |Requirement|Black Lion Mark|

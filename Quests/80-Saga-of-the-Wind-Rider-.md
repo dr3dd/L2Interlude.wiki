@@ -1,9 +1,9 @@
 ﻿## Info
 |80|Saga of the Wind Rider |
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|23|
+|Class limit|**Plains Walker** [23], |
 |Requirement|Plains Walker|
 |Area|Aden Territory [97]|
 |Start position|117536.0;77264.0;-2592.0|

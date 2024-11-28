@@ -1,7 +1,7 @@
 ﻿## Info
 |113|Status of the Beacon Tower|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|40 - 51|
 |Class limit||
 |Requirement|No Requirements|

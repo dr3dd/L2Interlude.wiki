@@ -1,9 +1,9 @@
 ﻿## Info
 |405|Path to a Cleric|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|10|
+|Class limit|**Human Mage** [10], |
 |Requirement|Human Mystic|
 |Area|Gludio Territory [30]|
 |Start position|-79256.0;150676.0;-3043.0|

@@ -1,9 +1,9 @@
 ﻿## Info
 |70|Saga of the Phoenix Knight|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|5|
+|Class limit|**Paladin** [5], |
 |Requirement|Paladin|
 |Area|Aden Territory [97]|
 |Start position|149216.0;24960.0;-2122.0|

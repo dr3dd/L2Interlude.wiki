@@ -1,9 +1,9 @@
 ﻿## Info
 |411|Path to an Assassin|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|19 +|
-|Class limit|31|
+|Class limit|**DarkElf Fighter** [31], |
 |Requirement|Dark Fighter|
 |Area|Gludio Territory [30]|
 |Start position|-12506.0;123405.0;-3111.0|

@@ -1,9 +1,9 @@
 ﻿## Info
 |99|Saga of the Fortune Seeker|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|55|
+|Class limit|**Bounty Hunter** [55], |
 |Requirement|Bounty Hunter|
 |Area|Rune Territory [200]|
 |Start position|43556.0;-48864.0;-800.0|

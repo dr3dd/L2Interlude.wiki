@@ -1,7 +1,7 @@
 ﻿## Info
 |419|Get a Pet|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|15 +|
 |Class limit||
 |Requirement|No Requirements|

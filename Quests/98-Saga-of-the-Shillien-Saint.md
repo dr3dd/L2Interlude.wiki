@@ -1,9 +1,9 @@
 ﻿## Info
 |98|Saga of the Shillien Saint|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|76 +|
-|Class limit|43|
+|Class limit|**Shillien Elder** [43], |
 |Requirement|Shillien Elder|
 |Area|Giran Territory [16]|
 |Start position|106636.0;113392.0;-3193.0|

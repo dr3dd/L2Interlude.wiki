@@ -1,7 +1,7 @@
 ﻿## Info
 |257|The Guard is Busy|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|6 - 16|
 |Class limit||
 |Requirement|No Requirements|

@@ -1,7 +1,7 @@
 ﻿## Info
 |291|Revenge of the Redbonnet|
 |-|-|
-|Type|2|
+|Type|Повторяющийся [2]|
 |Level limit|4 - 8|
 |Class limit||
 |Requirement|No Requirements|

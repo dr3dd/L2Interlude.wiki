@@ -1,9 +1,9 @@
 ﻿## Info
 |108|Jumble, Tumble, Diamond Fuss|
 |-|-|
-|Type|3|
+|Type|Одноразовый [3]|
 |Level limit|10 - 14|
-|Class limit|53;54;55;56;57;117;118|
+|Class limit|**Dwarf Fighter** [53], **Scavenger** [54], **Bounty Hunter** [55], **Artisan** [56], **Warsmith** [57], **Fortune Seeker** [117], **Maestro** [118], |
 |Requirement|Dwarf|
 |Area|Schuttgart Territory [138]|
 |Start position|115717.0;-183488.0;-1483.0|
