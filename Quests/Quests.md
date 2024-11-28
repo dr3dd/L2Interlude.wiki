@@ -116,7 +116,7 @@
 |157|[Recover Smuggled Goods](157-Recover-Smuggled-Goods)|⚠️|
 |158|[Seed of Evil](158-Seed-of-Evil)|⚠️|
 |159|[Protect the Water Source](159-Protect-the-Water-Source)|⚠️|
-|160|[Nerupa's Request](160-Nerupa-s-Request)|⚠️|
+|160|[Nerupa's Request](160-Nerupa-s-Request)|🚧☑️|
 |161|[Fruit of the Mothertree](161-Fruit-of-the-Mothertree)|⚠️|
 |162|[Curse of the Underground Fortress](162-Curse-of-the-Underground-Fortress)|⚠️|
 |163|[Legacy of the Poet](163-Legacy-of-the-Poet)|⚠️|
